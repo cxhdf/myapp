@@ -1,0 +1,37 @@
+{
+  "id": "english-pep-g3t2",
+  "subject": "english",
+  "grade": 3,
+  "term": 2,
+  "edition": "pep",
+  "editionName": "人教版 PEP",
+  "units": [
+    { "id": "u1", "title": "Unit 1 Welcome back to school", "focus": "国家与身份" },
+    { "id": "u2", "title": "Unit 2 My family", "focus": "家庭成员" },
+    { "id": "u3", "title": "Unit 3 At the zoo", "focus": "形容词与动物" },
+    { "id": "u4", "title": "Unit 4 Where is my car?", "focus": "方位介词" },
+    { "id": "u5", "title": "Unit 5 Do you like pears?", "focus": "水果与喜好" },
+    { "id": "u6", "title": "Unit 6 How many?", "focus": "数字 11~20" }
+  ],
+  "questions": [
+    { "id": "en-pep-3b-u1-01", "unit": "u1", "skill": "国家", "type": "single", "stem": "「中国」的英文是：", "options": ["China", "Canada", "the UK"], "answer": ["China"], "explain": "China 中国，Canada 加拿大，the UK 英国。", "difficulty": 1 },
+    { "id": "en-pep-3b-u1-02", "unit": "u1", "skill": "身份", "type": "single", "stem": "「学生」的英文是：", "options": ["student", "teacher", "friend"], "answer": ["student"], "explain": "student 学生，teacher 老师，friend 朋友。", "difficulty": 1 },
+    { "id": "en-pep-3b-u1-03", "unit": "u1", "skill": "听力", "type": "listen", "audio": "I am from China.", "stem": "听一听，选出你听到的国家", "options": ["China", "Canada", "the USA"], "answer": ["China"], "explain": "录音说 I am from China.（我来自中国。）", "difficulty": 2 },
+    { "id": "en-pep-3b-u2-01", "unit": "u2", "skill": "家庭", "type": "single", "stem": "「妈妈」的英文是：", "options": ["mother", "father", "brother"], "answer": ["mother"], "explain": "mother 妈妈，father 爸爸，brother 兄弟。", "difficulty": 1 },
+    { "id": "en-pep-3b-u2-02", "unit": "u2", "skill": "家庭", "type": "match", "stem": "把家庭成员和中文配起来", "pairs": [["grandma", "奶奶"], ["sister", "姐妹"], ["family", "家庭"]], "answer": ["grandma→奶奶", "sister→姐妹", "family→家庭"], "explain": "grandma 奶奶/外婆，sister 姐妹，family 家庭。", "difficulty": 2 },
+    { "id": "en-pep-3b-u2-03", "unit": "u2", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["This", "is", "my", "father", "."], "answer": ["This", "is", "my", "father", "."], "explain": "This is my father. 这是我的爸爸。", "difficulty": 2 },
+    { "id": "en-pep-3b-u3-01", "unit": "u3", "skill": "形容词", "type": "single", "stem": "「高的」的英文是：", "options": ["tall", "short", "thin"], "answer": ["tall"], "explain": "tall 高的，short 矮的/短的，thin 瘦的。", "difficulty": 1 },
+    { "id": "en-pep-3b-u3-02", "unit": "u3", "skill": "听力", "type": "listen", "audio": "The giraffe is tall.", "stem": "听一听，选出你听到的动物", "options": ["giraffe", "deer", "elephant"], "answer": ["giraffe"], "explain": "录音说 The giraffe is tall.（长颈鹿很高。）", "difficulty": 2 },
+    { "id": "en-pep-3b-u3-03", "unit": "u3", "skill": "反义词", "type": "match", "stem": "把意思相反的词配起来", "pairs": [["big", "small"], ["long", "short"], ["fat", "thin"]], "answer": ["big→small", "long→short", "fat→thin"], "explain": "big/small 大小，long/short 长短，fat/thin 胖瘦。", "difficulty": 2 },
+    { "id": "en-pep-3b-u4-01", "unit": "u4", "skill": "方位", "type": "single", "stem": "「在……里面」的英文是：", "options": ["in", "on", "under"], "answer": ["in"], "explain": "in 在里面，on 在上面，under 在下面。", "difficulty": 1 },
+    { "id": "en-pep-3b-u4-02", "unit": "u4", "skill": "方位", "type": "single", "stem": "The ball is ___ the chair.（球在椅子下面）", "options": ["under", "in", "on"], "answer": ["under"], "explain": "在椅子下面用 under。", "difficulty": 2 },
+    { "id": "en-pep-3b-u4-03", "unit": "u4", "skill": "听力", "type": "listen", "audio": "Where is my cap?", "stem": "听一听，选出你听到的物品", "options": ["cap", "car", "map"], "answer": ["cap"], "explain": "录音说 cap（帽子）。", "difficulty": 2 },
+    { "id": "en-pep-3b-u5-01", "unit": "u5", "skill": "水果", "type": "single", "stem": "「西瓜」的英文是：", "options": ["watermelon", "strawberry", "grape"], "answer": ["watermelon"], "explain": "watermelon 西瓜，strawberry 草莓，grape 葡萄。", "difficulty": 1 },
+    { "id": "en-pep-3b-u5-02", "unit": "u5", "skill": "句型", "type": "single", "stem": "别人问 Do you like pears? 你喜欢梨，应回答：", "options": ["Yes, I do.", "No, I don't.", "Yes, I am."], "answer": ["Yes, I do."], "explain": "Do you like...? 的肯定回答是 Yes, I do.", "difficulty": 2 },
+    { "id": "en-pep-3b-u5-03", "unit": "u5", "skill": "水果", "type": "match", "stem": "把水果和中文配起来", "pairs": [["apple", "苹果"], ["banana", "香蕉"], ["orange", "橙子"]], "answer": ["apple→苹果", "banana→香蕉", "orange→橙子"], "explain": "apple 苹果，banana 香蕉，orange 橙子。", "difficulty": 1 },
+    { "id": "en-pep-3b-u6-01", "unit": "u6", "skill": "数字", "type": "single", "stem": "「十五」的英文是：", "options": ["fifteen", "fifty", "fourteen"], "answer": ["fifteen"], "explain": "fifteen 15，fifty 50，fourteen 14。", "difficulty": 2 },
+    { "id": "en-pep-3b-u6-02", "unit": "u6", "skill": "数字", "type": "fill", "input": "letters", "stem": "补全数字：twelve = ___（写阿拉伯数字）", "answer": ["12"], "explain": "twelve 就是 12。", "difficulty": 2 },
+    { "id": "en-pep-3b-u6-03", "unit": "u6", "skill": "听力", "type": "listen", "audio": "How many kites? Twenty.", "stem": "听一听，选出听到的数量", "options": ["20", "12", "21"], "answer": ["20"], "explain": "录音说 Twenty（20）。", "difficulty": 2 }
+  ],
+  "templates": []
+}

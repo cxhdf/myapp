@@ -1,0 +1,42 @@
+{
+  "id": "math-g3t2",
+  "subject": "math",
+  "grade": 3,
+  "term": 2,
+  "edition": "人教",
+  "units": [
+    { "id": "u1", "title": "第一单元 位置与方向（一）", "focus": "东南西北" },
+    { "id": "u2", "title": "第二单元 除数是一位数的除法", "focus": "笔算除法" },
+    { "id": "u3", "title": "第三单元 复式统计表", "focus": "读表" },
+    { "id": "u4", "title": "第四单元 两位数乘两位数", "focus": "笔算乘法" },
+    { "id": "u5", "title": "第五单元 面积", "focus": "面积单位与计算" },
+    { "id": "u6", "title": "第六单元 年、月、日", "focus": "平年闰年" },
+    { "id": "u7", "title": "第七单元 小数的初步认识", "focus": "元角与小数" },
+    { "id": "u8", "title": "第八单元 数学广角——搭配（二）", "focus": "排列组合" }
+  ],
+  "questions": [
+    { "id": "math-g3t2-u1-s1", "unit": "u1", "skill": "方向", "type": "single", "stem": "早晨面向太阳，你的后面是哪个方向？", "options": ["东", "西", "南"], "answer": ["西"], "explain": "早晨太阳在东，面向东时后面就是西。", "difficulty": 1 },
+    { "id": "math-g3t2-u1-s2", "unit": "u1", "skill": "方向", "type": "single", "stem": "广州塔在花城广场的北边，花城广场在广州塔的哪个方向？", "options": ["北边", "南边", "东边"], "answer": ["南边"], "explain": "南北相对，广州塔在北，广场就在它的南边。", "difficulty": 2 },
+    { "id": "math-g3t2-u2-s1", "unit": "u2", "skill": "笔算除法", "type": "fill", "input": "number", "stem": "96 ÷ 4 = ?", "answer": ["24"], "explain": "9 个十除以 4 商 2 余 1，16 ÷ 4 = 4，所以是 24。", "difficulty": 2 },
+    { "id": "math-g3t2-u3-s1", "unit": "u3", "skill": "统计表", "type": "fill", "input": "number", "stem": "统计表里男生 18 人、女生 16 人，全班一共多少人？", "answer": ["34"], "explain": "18 + 16 = 34（人）", "difficulty": 1 },
+    { "id": "math-g3t2-u4-s1", "unit": "u4", "skill": "两位数乘法", "type": "fill", "input": "number", "stem": "23 × 12 = ?", "answer": ["276"], "explain": "23 × 10 = 230，23 × 2 = 46，230 + 46 = 276。", "difficulty": 3 },
+    { "id": "math-g3t2-u5-s1", "unit": "u5", "skill": "面积", "type": "fill", "input": "number", "stem": "1 平方米 = ? 平方分米", "answer": ["100"], "explain": "1 米 = 10 分米，面积是 10 × 10 = 100 平方分米。", "difficulty": 2 },
+    { "id": "math-g3t2-u5-s2", "unit": "u5", "skill": "面积", "type": "fill", "input": "number", "stem": "长 6 米、宽 4 米的长方形，面积是多少平方米？", "answer": ["24"], "explain": "长方形面积 = 长 × 宽 = 6 × 4 = 24（平方米）", "difficulty": 2 },
+    { "id": "math-g3t2-u6-s1", "unit": "u6", "skill": "年月日", "type": "single", "stem": "下面哪一年是闰年？", "options": ["2024 年", "2025 年", "2026 年"], "answer": ["2024 年"], "explain": "2024 ÷ 4 = 506，能被 4 整除且不是整百年，是闰年。", "difficulty": 2 },
+    { "id": "math-g3t2-u7-s1", "unit": "u7", "skill": "小数", "type": "single", "stem": "3 元 5 角用小数表示是多少元？", "options": ["3.5 元", "35 元", "0.35 元"], "answer": ["3.5 元"], "explain": "5 角 = 0.5 元，3 元 + 0.5 元 = 3.5 元。", "difficulty": 2 },
+    { "id": "math-g3t2-u8-s1", "unit": "u8", "skill": "搭配", "type": "fill", "input": "number", "stem": "用 1、2、3 三个数字组成没有重复数字的两位数，一共能组成几个？", "answer": ["6"], "explain": "十位有 3 种选法，个位剩 2 种，3 × 2 = 6（个）。", "difficulty": 3 },
+    { "id": "math-g3t2-u1-s3", "unit": "u1", "skill": "方向", "type": "single", "stem": "地图上通常是「上北下南」，那么左边是哪个方向？", "options": ["西", "东", "南"], "answer": ["西"], "explain": "上北下南、左西右东，左边是西。", "difficulty": 2 }
+  ],
+  "templates": [
+    { "id": "t-u2", "unit": "u2", "skill": "一位数除法", "gen": "arith", "count": 10, "params": { "op": "÷" }, "difficulty": 2 },
+    { "id": "t-u3", "unit": "u3", "skill": "补未知数", "gen": "missing", "count": 5, "params": { "max": 500 }, "difficulty": 2 },
+    { "id": "t-u4", "unit": "u4", "skill": "两位数乘法", "gen": "arith", "count": 8, "params": { "op": "×", "factorMin": 2, "factorMax": 9 }, "difficulty": 3 },
+    { "id": "t-u5", "unit": "u5", "skill": "面积单位", "gen": "unit", "count": 6, "params": { "pairs": [["平方米", "平方分米", 100], ["平方分米", "平方厘米", 100]] }, "difficulty": 2 },
+    { "id": "t-u5b", "unit": "u5", "skill": "面积计算", "gen": "perimeter", "count": 6, "params": { "shape": "rect" }, "difficulty": 2 },
+    { "id": "t-u6", "unit": "u6", "skill": "时间换算", "gen": "unit", "count": 5, "params": { "pairs": [["日", "时", 24], ["时", "分", 60]] }, "difficulty": 2 },
+    { "id": "t-u7", "unit": "u7", "skill": "倍数", "gen": "multiple", "count": 6, "params": { "maxBase": 9, "maxTimes": 9 }, "difficulty": 2 },
+    { "id": "t-u8", "unit": "u8", "skill": "搭配", "gen": "word", "count": 5, "params": { "variant": "share" }, "difficulty": 3 },
+    { "id": "t-w1", "unit": "u4", "skill": "应用题", "gen": "word", "count": 6, "params": { "variant": "dimsum" }, "difficulty": 3 },
+    { "id": "t-w2", "unit": "u2", "skill": "应用题", "gen": "word", "count": 5, "params": { "variant": "metro" }, "difficulty": 2 }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "english-pep-g3t1",
+  "subject": "english",
+  "grade": 3,
+  "term": 1,
+  "edition": "pep",
+  "editionName": "人教版 PEP",
+  "units": [
+    { "id": "u1", "title": "Unit 1 Hello!", "focus": "打招呼与自我介绍" },
+    { "id": "u2", "title": "Unit 2 Colours", "focus": "颜色" },
+    { "id": "u3", "title": "Unit 3 Look at me!", "focus": "身体部位" },
+    { "id": "u4", "title": "Unit 4 We love animals", "focus": "动物" },
+    { "id": "u5", "title": "Unit 5 Let's eat!", "focus": "食物与饮料" },
+    { "id": "u6", "title": "Unit 6 Happy birthday!", "focus": "数字 1~10 与年龄" }
+  ],
+  "questions": [
+    { "id": "en-pep-3a-u1-01", "unit": "u1", "skill": "问候语", "type": "single", "stem": "早上见到老师，应该说：", "options": ["Good morning!", "Good night!", "Goodbye!"], "answer": ["Good morning!"], "explain": "早上问好用 Good morning!；Good night 是晚安，Goodbye 是再见。", "difficulty": 1 },
+    { "id": "en-pep-3a-u1-02", "unit": "u1", "skill": "自我介绍", "type": "fill", "input": "letters", "stem": "补全句子：I ___ Amy.（我是艾米）", "answer": ["am"], "explain": "I 后面用 am：I am Amy.", "difficulty": 1 },
+    { "id": "en-pep-3a-u1-03", "unit": "u1", "skill": "听力", "type": "listen", "audio": "Hello, I am Mike.", "stem": "听一听，选出你听到的句子", "options": ["Hello, I am Mike.", "Goodbye, Mike.", "Hello, I am Amy."], "answer": ["Hello, I am Mike."], "explain": "录音说：Hello, I am Mike.", "difficulty": 2 },
+    { "id": "en-pep-3a-u2-01", "unit": "u2", "skill": "颜色", "type": "single", "stem": "「红色」的英文是：", "options": ["red", "blue", "green"], "answer": ["red"], "explain": "red 红色，blue 蓝色，green 绿色。", "difficulty": 1 },
+    { "id": "en-pep-3a-u2-02", "unit": "u2", "skill": "颜色配对", "type": "match", "stem": "把颜色和中文配起来", "pairs": [["yellow", "黄色"], ["black", "黑色"], ["white", "白色"]], "answer": ["yellow→黄色", "black→黑色", "white→白色"], "explain": "yellow 黄色，black 黑色，white 白色。", "difficulty": 2 },
+    { "id": "en-pep-3a-u2-03", "unit": "u2", "skill": "听力", "type": "listen", "audio": "Show me your red crayon.", "stem": "听一听，选出你听到的颜色", "options": ["red", "yellow", "brown"], "answer": ["red"], "explain": "录音说 red crayon（红色蜡笔）。", "difficulty": 2 },
+    { "id": "en-pep-3a-u3-01", "unit": "u3", "skill": "身体部位", "type": "single", "stem": "「眼睛」的英文是：", "options": ["eye", "ear", "nose"], "answer": ["eye"], "explain": "eye 眼睛，ear 耳朵，nose 鼻子。", "difficulty": 1 },
+    { "id": "en-pep-3a-u3-02", "unit": "u3", "skill": "身体部位", "type": "match", "stem": "把英文和身体部位配起来", "pairs": [["hand", "手"], ["foot", "脚"], ["mouth", "嘴"]], "answer": ["hand→手", "foot→脚", "mouth→嘴"], "explain": "hand 手，foot 脚，mouth 嘴。", "difficulty": 2 },
+    { "id": "en-pep-3a-u3-03", "unit": "u3", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["Look", "at", "me", "!"], "answer": ["Look", "at", "me", "!"], "explain": "Look at me! 看我！", "difficulty": 2 },
+    { "id": "en-pep-3a-u4-01", "unit": "u4", "skill": "动物", "type": "single", "stem": "「熊猫」的英文是：", "options": ["panda", "monkey", "tiger"], "answer": ["panda"], "explain": "panda 熊猫，monkey 猴子，tiger 老虎。", "difficulty": 1 },
+    { "id": "en-pep-3a-u4-02", "unit": "u4", "skill": "听力", "type": "listen", "audio": "Look at the elephant.", "stem": "听一听，选出你听到的动物", "options": ["elephant", "duck", "bird"], "answer": ["elephant"], "explain": "录音说 elephant（大象）。", "difficulty": 2 },
+    { "id": "en-pep-3a-u4-03", "unit": "u4", "skill": "动物", "type": "match", "stem": "把动物和中文配起来", "pairs": [["duck", "鸭子"], ["cat", "猫"], ["dog", "狗"]], "answer": ["duck→鸭子", "cat→猫", "dog→狗"], "explain": "duck 鸭子，cat 猫，dog 狗。", "difficulty": 1 },
+    { "id": "en-pep-3a-u5-01", "unit": "u5", "skill": "食物", "type": "single", "stem": "「牛奶」的英文是：", "options": ["milk", "rice", "bread"], "answer": ["milk"], "explain": "milk 牛奶，rice 米饭，bread 面包。", "difficulty": 1 },
+    { "id": "en-pep-3a-u5-02", "unit": "u5", "skill": "句型", "type": "single", "stem": "别人给你食物，你想说「不用了，谢谢」，应说：", "options": ["No, thanks.", "Here you are.", "You're welcome."], "answer": ["No, thanks."], "explain": "No, thanks. 表示不用了谢谢；Here you are 是给你；You're welcome 是不客气。", "difficulty": 2 },
+    { "id": "en-pep-3a-u5-03", "unit": "u5", "skill": "食物", "type": "match", "stem": "把食物和中文配起来", "pairs": [["egg", "鸡蛋"], ["cake", "蛋糕"], ["juice", "果汁"]], "answer": ["egg→鸡蛋", "cake→蛋糕", "juice→果汁"], "explain": "egg 鸡蛋，cake 蛋糕，juice 果汁。", "difficulty": 2 },
+    { "id": "en-pep-3a-u6-01", "unit": "u6", "skill": "数字", "type": "single", "stem": "「七」的英文是：", "options": ["seven", "six", "nine"], "answer": ["seven"], "explain": "seven 七，six 六，nine 九。", "difficulty": 1 },
+    { "id": "en-pep-3a-u6-02", "unit": "u6", "skill": "年龄", "type": "single", "stem": "想知道对方几岁，应该问：", "options": ["How old are you?", "How are you?", "What's your name?"], "answer": ["How old are you?"], "explain": "How old are you? 你几岁了？", "difficulty": 2 },
+    { "id": "en-pep-3a-u6-03", "unit": "u6", "skill": "听力", "type": "listen", "audio": "I am eight years old.", "stem": "听一听，选出听到的数字", "options": ["8", "7", "9"], "answer": ["8"], "explain": "录音说 eight，也就是 8。", "difficulty": 2 }
+  ],
+  "templates": []
+}

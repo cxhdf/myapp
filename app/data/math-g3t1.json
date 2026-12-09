@@ -1,0 +1,47 @@
+{
+  "id": "math-g3t1",
+  "subject": "math",
+  "grade": 3,
+  "term": 1,
+  "edition": "人教",
+  "units": [
+    { "id": "u1", "title": "第一单元 时、分、秒", "focus": "时间单位换算" },
+    { "id": "u2", "title": "第二单元 万以内的加法和减法（一）", "focus": "口算" },
+    { "id": "u3", "title": "第三单元 测量", "focus": "毫米、分米、千米、吨" },
+    { "id": "u4", "title": "第四单元 万以内的加法和减法（二）", "focus": "笔算与验算" },
+    { "id": "u5", "title": "第五单元 倍的认识", "focus": "求一个数的几倍" },
+    { "id": "u6", "title": "第六单元 多位数乘一位数", "focus": "笔算乘法" },
+    { "id": "u7", "title": "第七单元 长方形和正方形", "focus": "周长" },
+    { "id": "u8", "title": "第八单元 分数的初步认识", "focus": "几分之一" },
+    { "id": "u9", "title": "第九单元 数学广角——集合", "focus": "重叠问题" }
+  ],
+  "questions": [
+    { "id": "math-g3t1-u1-s1", "unit": "u1", "skill": "时间单位", "type": "fill", "input": "number", "stem": "1 分 = ? 秒", "answer": ["60"], "explain": "1 分 = 60 秒。", "difficulty": 1 },
+    { "id": "math-g3t1-u1-s2", "unit": "u1", "skill": "时间计算", "type": "fill", "input": "number", "stem": "小明 7:40 出门，走 15 分钟到学校，几点到？填分钟数（7:? ）。", "answer": ["55"], "explain": "40 + 15 = 55，所以 7:55 到校。", "difficulty": 2 },
+    { "id": "math-g3t1-u2-s1", "unit": "u2", "skill": "口算", "type": "fill", "input": "number", "stem": "320 + 460 = ?", "answer": ["780"], "explain": "32 个十加 46 个十是 78 个十，就是 780。", "difficulty": 2 },
+    { "id": "math-g3t1-u3-s1", "unit": "u3", "skill": "长度单位", "type": "fill", "input": "number", "stem": "1 千米 = ? 米", "answer": ["1000"], "explain": "1 千米 = 1000 米。", "difficulty": 1 },
+    { "id": "math-g3t1-u3-s2", "unit": "u3", "skill": "长度单位", "type": "single", "stem": "一支铅笔大约长 18（ ）。", "options": ["厘米", "米", "千米"], "answer": ["厘米"], "explain": "铅笔一般十几厘米，18 厘米最合适。", "difficulty": 1 },
+    { "id": "math-g3t1-u4-s1", "unit": "u4", "skill": "笔算减法", "type": "fill", "input": "number", "stem": "503 - 268 = ?", "answer": ["235"], "explain": "个位 3 不够减 8，向十位借，十位是 0 再向百位借；503 - 268 = 235。", "difficulty": 3 },
+    { "id": "math-g3t1-u5-s1", "unit": "u5", "skill": "倍的认识", "type": "fill", "input": "number", "stem": "8 的 4 倍是多少？", "answer": ["32"], "explain": "8 × 4 = 32。", "difficulty": 2 },
+    { "id": "math-g3t1-u6-s1", "unit": "u6", "skill": "笔算乘法", "type": "fill", "input": "number", "stem": "24 × 3 = ?", "answer": ["72"], "explain": "20 × 3 = 60，4 × 3 = 12，60 + 12 = 72。", "difficulty": 2 },
+    { "id": "math-g3t1-u7-s1", "unit": "u7", "skill": "周长", "type": "fill", "input": "number", "stem": "一个正方形的边长是 5 厘米，周长是多少厘米？", "answer": ["20"], "explain": "5 × 4 = 20（厘米）", "difficulty": 2 },
+    { "id": "math-g3t1-u8-s1", "unit": "u8", "skill": "分数", "type": "single", "stem": "把一个饼平均分成 4 份，其中 1 份是这个饼的几分之几？", "options": ["1/4", "1/3", "4/1"], "answer": ["1/4"], "explain": "平均分成 4 份，每份就是 1/4。", "difficulty": 2 },
+    { "id": "math-g3t1-u9-s1", "unit": "u9", "skill": "集合", "type": "fill", "input": "number", "stem": "参加语文小组 12 人，数学小组 10 人，两个都参加的 4 人，一共有多少人？", "answer": ["18"], "explain": "12 + 10 - 4 = 18（人），重复的 4 人只算一次。", "difficulty": 3 },
+    { "id": "math-g3t1-u9-s2", "unit": "u9", "skill": "集合", "type": "fill", "input": "number", "stem": "班里 30 人，喜欢足球的 18 人，喜欢篮球的 15 人，两样都喜欢的 6 人，两样都不喜欢的有几人？", "answer": ["3"], "explain": "18 + 15 - 6 = 27 人至少喜欢一样，30 - 27 = 3（人）。", "difficulty": 3 },
+    { "id": "math-g3t1-u9-s3", "unit": "u9", "skill": "集合", "type": "single", "stem": "求「至少参加一项」的人数，应该怎样算？", "options": ["A 的人数 + B 的人数 - 两项都参加的人数", "A 的人数 + B 的人数", "A 的人数 - B 的人数"], "answer": ["A 的人数 + B 的人数 - 两项都参加的人数"], "explain": "重复计算的那部分要减掉一次。", "difficulty": 2 }
+  ],
+  "templates": [
+    { "id": "t-u1", "unit": "u1", "skill": "时间换算", "gen": "unit", "count": 6, "params": { "pairs": [["分", "秒", 60], ["时", "分", 60]] }, "difficulty": 2 },
+    { "id": "t-u2", "unit": "u2", "skill": "整百加减", "gen": "arith", "count": 8, "params": { "op": "+", "min": 120, "max": 890 }, "difficulty": 2 },
+    { "id": "t-u3", "unit": "u3", "skill": "长度换算", "gen": "unit", "count": 8, "params": { "pairs": [["米", "厘米", 100], ["千米", "米", 1000], ["分米", "厘米", 10]] }, "difficulty": 2 },
+    { "id": "t-u4", "unit": "u4", "skill": "三位数加减", "gen": "arith", "count": 10, "params": { "op": "-", "min": 200, "max": 900 }, "difficulty": 3 },
+    { "id": "t-u4b", "unit": "u4", "skill": "三位数加法", "gen": "arith", "count": 8, "params": { "op": "+", "min": 100, "max": 800 }, "difficulty": 3 },
+    { "id": "t-u5", "unit": "u5", "skill": "倍数", "gen": "multiple", "count": 8, "params": { "maxBase": 9, "maxTimes": 9 }, "difficulty": 2 },
+    { "id": "t-u6", "unit": "u6", "skill": "两位数乘一位数", "gen": "arith", "count": 10, "params": { "op": "×", "factorMin": 2, "factorMax": 9 }, "difficulty": 2 },
+    { "id": "t-u7", "unit": "u7", "skill": "长方形周长", "gen": "perimeter", "count": 8, "params": { "shape": "rect" }, "difficulty": 2 },
+    { "id": "t-u7b", "unit": "u7", "skill": "正方形周长", "gen": "perimeter", "count": 6, "params": { "shape": "square" }, "difficulty": 2 },
+    { "id": "t-u8", "unit": "u8", "skill": "同分母加法", "gen": "fraction", "count": 8, "params": { "den": 6 }, "difficulty": 2 },
+    { "id": "t-w1", "unit": "u2", "skill": "应用题", "gen": "word", "count": 6, "params": { "variant": "dimsum" }, "difficulty": 2 },
+    { "id": "t-w2", "unit": "u6", "skill": "应用题", "gen": "word", "count": 6, "params": { "variant": "buy" }, "difficulty": 2 }
+  ]
+}

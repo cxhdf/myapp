@@ -1,0 +1,38 @@
+{
+  "id": "english-gz-g3t1",
+  "subject": "english",
+  "grade": 3,
+  "term": 1,
+  "edition": "gz",
+  "editionName": "广州版（教科版）",
+  "note": "广州版按话题组织模块，具体单元顺序以学校教材为准；词汇与句型与教材话题一致。",
+  "units": [
+    { "id": "u1", "title": "Module 1 Greetings", "focus": "问候与介绍" },
+    { "id": "u2", "title": "Module 2 Colours", "focus": "颜色" },
+    { "id": "u3", "title": "Module 3 Numbers", "focus": "数字 1~10" },
+    { "id": "u4", "title": "Module 4 My family", "focus": "家庭成员" },
+    { "id": "u5", "title": "Module 5 School things", "focus": "文具" },
+    { "id": "u6", "title": "Module 6 Food and drinks", "focus": "食物与饮料" }
+  ],
+  "questions": [
+    { "id": "en-gz-3a-u1-01", "unit": "u1", "skill": "问候", "type": "single", "stem": "下午见到同学，应该说：", "options": ["Good afternoon!", "Good morning!", "Good night!"], "answer": ["Good afternoon!"], "explain": "下午问好用 Good afternoon!。", "difficulty": 1 },
+    { "id": "en-gz-3a-u1-02", "unit": "u1", "skill": "介绍", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["My", "name", "is", "Ben", "."], "answer": ["My", "name", "is", "Ben", "."], "explain": "My name is Ben. 我叫本。", "difficulty": 2 },
+    { "id": "en-gz-3a-u1-03", "unit": "u1", "skill": "听力", "type": "listen", "audio": "Nice to meet you.", "stem": "听一听，选出你听到的句子", "options": ["Nice to meet you.", "Nice to see you.", "How are you?"], "answer": ["Nice to meet you."], "explain": "录音说 Nice to meet you.（很高兴见到你。）", "difficulty": 2 },
+    { "id": "en-gz-3a-u2-01", "unit": "u2", "skill": "颜色", "type": "single", "stem": "「绿色」的英文是：", "options": ["green", "grey", "blue"], "answer": ["green"], "explain": "green 绿色，grey 灰色，blue 蓝色。", "difficulty": 1 },
+    { "id": "en-gz-3a-u2-02", "unit": "u2", "skill": "颜色", "type": "match", "stem": "把颜色和中文配起来", "pairs": [["pink", "粉色"], ["orange", "橙色"], ["purple", "紫色"]], "answer": ["pink→粉色", "orange→橙色", "purple→紫色"], "explain": "pink 粉色，orange 橙色，purple 紫色。", "difficulty": 2 },
+    { "id": "en-gz-3a-u2-03", "unit": "u2", "skill": "听力", "type": "listen", "audio": "My bag is blue.", "stem": "听一听，选出你听到的颜色", "options": ["blue", "black", "brown"], "answer": ["blue"], "explain": "录音说 My bag is blue.（我的书包是蓝色的。）", "difficulty": 2 },
+    { "id": "en-gz-3a-u3-01", "unit": "u3", "skill": "数字", "type": "single", "stem": "「十」的英文是：", "options": ["ten", "two", "twelve"], "answer": ["ten"], "explain": "ten 十，two 二，twelve 十二。", "difficulty": 1 },
+    { "id": "en-gz-3a-u3-02", "unit": "u3", "skill": "数字", "type": "fill", "input": "letters", "stem": "补全：five + five = ___（写英文数字）", "answer": ["ten"], "explain": "5 + 5 = 10，英文是 ten。", "difficulty": 2 },
+    { "id": "en-gz-3a-u3-03", "unit": "u3", "skill": "听力", "type": "listen", "audio": "I have three books.", "stem": "听一听，选出听到的数量", "options": ["3", "2", "5"], "answer": ["3"], "explain": "录音说 three（3）books。", "difficulty": 2 },
+    { "id": "en-gz-3a-u4-01", "unit": "u4", "skill": "家庭", "type": "single", "stem": "「爷爷」的英文是：", "options": ["grandpa", "grandma", "uncle"], "answer": ["grandpa"], "explain": "grandpa 爷爷/外公，grandma 奶奶/外婆，uncle 叔叔。", "difficulty": 2 },
+    { "id": "en-gz-3a-u4-02", "unit": "u4", "skill": "家庭", "type": "match", "stem": "把家庭成员和中文配起来", "pairs": [["dad", "爸爸"], ["mum", "妈妈"], ["brother", "兄弟"]], "answer": ["dad→爸爸", "mum→妈妈", "brother→兄弟"], "explain": "dad 爸爸，mum 妈妈，brother 兄弟。", "difficulty": 1 },
+    { "id": "en-gz-3a-u4-03", "unit": "u4", "skill": "句型", "type": "single", "stem": "想介绍「这是我的妈妈」，应说：", "options": ["This is my mum.", "This is my dad.", "That is my mum."], "answer": ["This is my mum."], "explain": "This is my mum. 这是我的妈妈。", "difficulty": 2 },
+    { "id": "en-gz-3a-u5-01", "unit": "u5", "skill": "文具", "type": "single", "stem": "「铅笔」的英文是：", "options": ["pencil", "pen", "ruler"], "answer": ["pencil"], "explain": "pencil 铅笔，pen 钢笔，ruler 尺子。", "difficulty": 1 },
+    { "id": "en-gz-3a-u5-02", "unit": "u5", "skill": "文具", "type": "match", "stem": "把文具和中文配起来", "pairs": [["book", "书"], ["bag", "书包"], ["crayon", "蜡笔"]], "answer": ["book→书", "bag→书包", "crayon→蜡笔"], "explain": "book 书，bag 书包，crayon 蜡笔。", "difficulty": 1 },
+    { "id": "en-gz-3a-u5-03", "unit": "u5", "skill": "听力", "type": "listen", "audio": "Show me your ruler.", "stem": "听一听，选出你听到的文具", "options": ["ruler", "rubber", "pencil"], "answer": ["ruler"], "explain": "录音说 ruler（尺子）。", "difficulty": 2 },
+    { "id": "en-gz-3a-u6-01", "unit": "u6", "skill": "食物", "type": "single", "stem": "广东早茶里的「点心」，英文常说是：", "options": ["dim sum", "rice", "soup"], "answer": ["dim sum"], "explain": "dim sum 就是粤语「点心」的英文说法。", "difficulty": 2 },
+    { "id": "en-gz-3a-u6-02", "unit": "u6", "skill": "食物", "type": "single", "stem": "「面条」的英文是：", "options": ["noodles", "bread", "cake"], "answer": ["noodles"], "explain": "noodles 面条，bread 面包，cake 蛋糕。", "difficulty": 1 },
+    { "id": "en-gz-3a-u6-03", "unit": "u6", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["I", "like", "milk", "."], "answer": ["I", "like", "milk", "."], "explain": "I like milk. 我喜欢牛奶。", "difficulty": 2 }
+  ],
+  "templates": []
+}

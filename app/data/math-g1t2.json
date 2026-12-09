@@ -1,0 +1,40 @@
+{
+  "id": "math-g1t2",
+  "subject": "math",
+  "grade": 1,
+  "term": 2,
+  "edition": "人教",
+  "units": [
+    { "id": "u1", "title": "第一单元 认识图形（二）", "focus": "平面图形" },
+    { "id": "u2", "title": "第二单元 20 以内的退位减法", "focus": "破十法" },
+    { "id": "u3", "title": "第三单元 分类与整理", "focus": "按标准分类" },
+    { "id": "u4", "title": "第四单元 100 以内数的认识", "focus": "数的组成" },
+    { "id": "u5", "title": "第五单元 认识人民币", "focus": "元角分" },
+    { "id": "u6", "title": "第六单元 100 以内的加法和减法（一）", "focus": "整十数加减" },
+    { "id": "u7", "title": "第七单元 找规律", "focus": "图形与数字规律" }
+  ],
+  "questions": [
+    { "id": "math-g1t2-u1-s1", "unit": "u1", "skill": "平面图形", "type": "single", "stem": "下面哪个图形有 4 条边？", "options": ["三角形", "正方形", "圆"], "answer": ["正方形"], "explain": "正方形有 4 条边，三角形 3 条，圆没有直的边。", "difficulty": 1 },
+    { "id": "math-g1t2-u2-s1", "unit": "u2", "skill": "退位减法", "type": "fill", "input": "number", "stem": "15 - 8 = ?", "answer": ["7"], "explain": "把 15 拆成 10 和 5，10 - 8 = 2，2 + 5 = 7。", "difficulty": 2 },
+    { "id": "math-g1t2-u3-s1", "unit": "u3", "skill": "分类", "type": "single", "stem": "苹果、香蕉、铅笔，哪一个不是水果？", "options": ["苹果", "香蕉", "铅笔"], "answer": ["铅笔"], "explain": "铅笔是文具，不是水果。", "difficulty": 1 },
+    { "id": "math-g1t2-u4-s1", "unit": "u4", "skill": "数的组成", "type": "fill", "input": "number", "stem": "48 里面有几个十和几个一？填一的个数。", "answer": ["8"], "explain": "48 = 4 个十 + 8 个一。", "difficulty": 2 },
+    { "id": "math-g1t2-u5-s1", "unit": "u5", "skill": "人民币", "type": "fill", "input": "number", "stem": "1 元 = ? 角", "answer": ["10"], "explain": "1 元 = 10 角。", "difficulty": 1 },
+    { "id": "math-g1t2-u5-s2", "unit": "u5", "skill": "人民币", "type": "fill", "input": "number", "stem": "一支笔 3 元，给老板 5 元，应找回多少元？", "answer": ["2"], "explain": "5 - 3 = 2（元）", "difficulty": 2 },
+    { "id": "math-g1t2-u6-s1", "unit": "u6", "skill": "整十数", "type": "fill", "input": "number", "stem": "30 + 40 = ?", "answer": ["70"], "explain": "3 个十加 4 个十是 7 个十，就是 70。", "difficulty": 1 },
+    { "id": "math-g1t2-u7-s1", "unit": "u7", "skill": "找规律", "type": "fill", "input": "number", "stem": "2、4、6、8、? 后面是几？", "answer": ["10"], "explain": "每次加 2，所以是 10。", "difficulty": 1 },
+    { "id": "math-g1t2-u7-s2", "unit": "u7", "skill": "找规律", "type": "single", "stem": "🔴🔵🔴🔵🔴 下一个是什么颜色？", "options": ["红色", "蓝色", "黄色"], "answer": ["蓝色"], "explain": "红蓝交替，红后面就是蓝。", "difficulty": 1 },
+    { "id": "math-g1t2-u1-s2", "unit": "u1", "skill": "平面图形", "type": "fill", "input": "number", "stem": "三角形有几条边？", "answer": ["3"], "explain": "三角形有 3 条边、3 个角。", "difficulty": 1 },
+    { "id": "math-g1t2-u1-s3", "unit": "u1", "skill": "平面图形", "type": "single", "stem": "用两个完全一样的三角形，可以拼成下面哪个图形？", "options": ["正方形", "圆", "球"], "answer": ["正方形"], "explain": "两个一样的直角三角形可以拼成正方形或长方形。", "difficulty": 2 }
+  ],
+  "templates": [
+    { "id": "t-u2", "unit": "u2", "skill": "20 以内退位减法", "gen": "arith", "count": 10, "params": { "op": "-", "min": 11, "max": 18 }, "difficulty": 2 },
+    { "id": "t-u3", "unit": "u3", "skill": "补未知数", "gen": "missing", "count": 5, "params": { "max": 20 }, "difficulty": 2 },
+    { "id": "t-u4", "unit": "u4", "skill": "比大小", "gen": "compare", "count": 6, "params": { "min": 20, "max": 100 }, "difficulty": 2 },
+    { "id": "t-u5", "unit": "u5", "skill": "元角换算", "gen": "unit", "count": 6, "params": { "pairs": [["元", "角", 10], ["角", "分", 10]] }, "difficulty": 2 },
+    { "id": "t-u6", "unit": "u6", "skill": "整十数加减", "gen": "arith", "count": 8, "params": { "op": "+", "min": 10, "max": 80 }, "difficulty": 1 },
+    { "id": "t-u6b", "unit": "u6", "skill": "整十数减法", "gen": "arith", "count": 6, "params": { "op": "-", "min": 20, "max": 90 }, "difficulty": 2 },
+    { "id": "t-u7", "unit": "u7", "skill": "找规律", "gen": "missing", "count": 5, "params": { "max": 50 }, "difficulty": 2 },
+    { "id": "t-w1", "unit": "u5", "skill": "购物应用", "gen": "word", "count": 6, "params": { "variant": "buy" }, "difficulty": 2 },
+    { "id": "t-w2", "unit": "u6", "skill": "应用题", "gen": "word", "count": 5, "params": { "variant": "metro" }, "difficulty": 2 }
+  ]
+}

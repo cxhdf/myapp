@@ -1,0 +1,38 @@
+{
+  "id": "english-gz-g3t2",
+  "subject": "english",
+  "grade": 3,
+  "term": 2,
+  "edition": "gz",
+  "editionName": "广州版（教科版）",
+  "note": "广州版按话题组织模块，具体单元顺序以学校教材为准；词汇与句型与教材话题一致。",
+  "units": [
+    { "id": "u1", "title": "Module 1 My body", "focus": "身体部位" },
+    { "id": "u2", "title": "Module 2 Animals", "focus": "动物" },
+    { "id": "u3", "title": "Module 3 Toys", "focus": "玩具与方位" },
+    { "id": "u4", "title": "Module 4 Fruits", "focus": "水果与喜好" },
+    { "id": "u5", "title": "Module 5 Clothes", "focus": "衣物" },
+    { "id": "u6", "title": "Module 6 Weather", "focus": "天气" }
+  ],
+  "questions": [
+    { "id": "en-gz-3b-u1-01", "unit": "u1", "skill": "身体", "type": "single", "stem": "「鼻子」的英文是：", "options": ["nose", "mouth", "ear"], "answer": ["nose"], "explain": "nose 鼻子，mouth 嘴，ear 耳朵。", "difficulty": 1 },
+    { "id": "en-gz-3b-u1-02", "unit": "u1", "skill": "身体", "type": "match", "stem": "把身体部位和中文配起来", "pairs": [["head", "头"], ["arm", "手臂"], ["leg", "腿"]], "answer": ["head→头", "arm→手臂", "leg→腿"], "explain": "head 头，arm 手臂，leg 腿。", "difficulty": 1 },
+    { "id": "en-gz-3b-u1-03", "unit": "u1", "skill": "听力", "type": "listen", "audio": "Touch your nose.", "stem": "听一听，选出你听到的身体部位", "options": ["nose", "mouth", "eye"], "answer": ["nose"], "explain": "录音说 Touch your nose.（摸摸你的鼻子。）", "difficulty": 2 },
+    { "id": "en-gz-3b-u2-01", "unit": "u2", "skill": "动物", "type": "single", "stem": "「鱼」的英文是：", "options": ["fish", "bird", "lion"], "answer": ["fish"], "explain": "fish 鱼，bird 鸟，lion 狮子。", "difficulty": 1 },
+    { "id": "en-gz-3b-u2-02", "unit": "u2", "skill": "动物", "type": "match", "stem": "把动物和中文配起来", "pairs": [["rabbit", "兔子"], ["horse", "马"], ["cow", "奶牛"]], "answer": ["rabbit→兔子", "horse→马", "cow→奶牛"], "explain": "rabbit 兔子，horse 马，cow 奶牛。", "difficulty": 2 },
+    { "id": "en-gz-3b-u2-03", "unit": "u2", "skill": "听力", "type": "listen", "audio": "The cat is small.", "stem": "听一听，选出你听到的动物", "options": ["cat", "dog", "pig"], "answer": ["cat"], "explain": "录音说 The cat is small.（猫很小。）", "difficulty": 2 },
+    { "id": "en-gz-3b-u3-01", "unit": "u3", "skill": "玩具", "type": "single", "stem": "「玩具熊」的英文是：", "options": ["teddy bear", "doll", "robot"], "answer": ["teddy bear"], "explain": "teddy bear 玩具熊，doll 洋娃娃，robot 机器人。", "difficulty": 2 },
+    { "id": "en-gz-3b-u3-02", "unit": "u3", "skill": "方位", "type": "single", "stem": "The toy is ___ the box.（玩具在盒子里）", "options": ["in", "on", "under"], "answer": ["in"], "explain": "在盒子里面用 in。", "difficulty": 2 },
+    { "id": "en-gz-3b-u3-03", "unit": "u3", "skill": "听力", "type": "listen", "audio": "Where is my ball?", "stem": "听一听，选出你听到的玩具", "options": ["ball", "doll", "kite"], "answer": ["ball"], "explain": "录音说 ball（球）。", "difficulty": 1 },
+    { "id": "en-gz-3b-u4-01", "unit": "u4", "skill": "水果", "type": "single", "stem": "「葡萄」的英文是：", "options": ["grape", "pear", "peach"], "answer": ["grape"], "explain": "grape 葡萄，pear 梨，peach 桃子。", "difficulty": 1 },
+    { "id": "en-gz-3b-u4-02", "unit": "u4", "skill": "句型", "type": "single", "stem": "你想说「我喜欢苹果」，应说：", "options": ["I like apples.", "I like apple.", "I am apples."], "answer": ["I like apples."], "explain": "表示喜欢一类东西，apple 要用复数 apples。", "difficulty": 2 },
+    { "id": "en-gz-3b-u4-03", "unit": "u4", "skill": "听力", "type": "listen", "audio": "Do you like bananas?", "stem": "听一听，选出你听到的水果", "options": ["bananas", "oranges", "apples"], "answer": ["bananas"], "explain": "录音说 bananas（香蕉）。", "difficulty": 2 },
+    { "id": "en-gz-3b-u5-01", "unit": "u5", "skill": "衣物", "type": "single", "stem": "「鞋子」的英文是：", "options": ["shoes", "socks", "shorts"], "answer": ["shoes"], "explain": "shoes 鞋子，socks 袜子，shorts 短裤。", "difficulty": 1 },
+    { "id": "en-gz-3b-u5-02", "unit": "u5", "skill": "衣物", "type": "match", "stem": "把衣物和中文配起来", "pairs": [["T-shirt", "T 恤"], ["dress", "连衣裙"], ["coat", "外套"]], "answer": ["T-shirt→T 恤", "dress→连衣裙", "coat→外套"], "explain": "T-shirt T 恤，dress 连衣裙，coat 外套。", "difficulty": 2 },
+    { "id": "en-gz-3b-u5-03", "unit": "u5", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["This", "is", "my", "new", "coat", "."], "answer": ["This", "is", "my", "new", "coat", "."], "explain": "This is my new coat. 这是我的新外套。", "difficulty": 2 },
+    { "id": "en-gz-3b-u6-01", "unit": "u6", "skill": "天气", "type": "single", "stem": "「下雨的」的英文是：", "options": ["rainy", "sunny", "windy"], "answer": ["rainy"], "explain": "rainy 下雨的，sunny 晴朗的，windy 有风的。", "difficulty": 2 },
+    { "id": "en-gz-3b-u6-02", "unit": "u6", "skill": "天气", "type": "single", "stem": "广州夏天经常很热，「热的」英文是：", "options": ["hot", "cold", "cool"], "answer": ["hot"], "explain": "hot 热的，cold 冷的，cool 凉爽的。", "difficulty": 1 },
+    { "id": "en-gz-3b-u6-03", "unit": "u6", "skill": "听力", "type": "listen", "audio": "It is sunny today.", "stem": "听一听，选出你听到的天气", "options": ["sunny", "rainy", "cloudy"], "answer": ["sunny"], "explain": "录音说 It is sunny today.（今天晴天。）", "difficulty": 2 }
+  ],
+  "templates": []
+}

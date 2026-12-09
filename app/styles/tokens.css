@@ -1,0 +1,155 @@
+/* 设计令牌：颜色 / 字号 / 间距 / 圆角 / 阴影 / 动效 */
+:root {
+  color-scheme: light dark;
+
+  /* 主色板 */
+  --c-brand: #12b886;
+  --c-brand-strong: #0ca678;
+  --c-brand-soft: #d7f7ec;
+  --c-accent: #ff922b;
+  --c-accent-soft: #fff0dd;
+  --c-info: #4c6ef5;
+  --c-info-soft: #e3e9ff;
+  --c-danger: #f03e3e;
+  --c-danger-soft: #ffe3e3;
+  --c-warn: #f59f00;
+  --c-ok: #2fb344;
+
+  /* 表面与文字 */
+  --c-bg: #f4f7fb;
+  --c-bg-2: #e9eef7;
+  --c-surface: #ffffff;
+  --c-surface-2: #f7f9fc;
+  --c-text: #17212e;
+  --c-text-2: #46586e;
+  --c-muted: #78879c;
+  --c-line: #e2e8f1;
+  --c-overlay: rgba(16, 23, 32, .45);
+
+  /* 科目色 */
+  --c-chinese: #e8590c;
+  --c-chinese-soft: #ffe8d9;
+  --c-math: #1c7ed6;
+  --c-math-soft: #e0efff;
+  --c-english: #6741d9;
+  --c-english-soft: #ece4ff;
+
+  /* 圆角 */
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 30px;
+  --r-pill: 999px;
+
+  /* 间距 */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-7: 32px;
+  --s-8: 40px;
+
+  /* 字号（根字号可调：--fs-root 由设置写入 html 行内样式） */
+  --fs-root: 16px;
+  --fs-xs: .75rem;
+  --fs-sm: .875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: 2.25rem;
+
+  /* 阴影 */
+  --sh-1: 0 1px 2px rgba(23, 33, 46, .06), 0 2px 8px rgba(23, 33, 46, .05);
+  --sh-2: 0 6px 18px rgba(23, 33, 46, .09);
+  --sh-3: 0 18px 42px rgba(23, 33, 46, .16);
+  --sh-brand: 0 10px 24px rgba(18, 184, 134, .32);
+
+  /* 触控与布局 */
+  --tap: 44px;
+  --tabbar-h: 64px;
+  --page-max: 720px;
+  --dur: 180ms;
+  --ease: cubic-bezier(.2, .8, .3, 1);
+}
+
+:root[data-theme="dark"] {
+  --c-brand: #22c795;
+  --c-brand-strong: #12b886;
+  --c-brand-soft: #123a30;
+  --c-accent: #ffa94d;
+  --c-accent-soft: #3a2a14;
+  --c-info: #7b90ff;
+  --c-info-soft: #1d2547;
+  --c-danger: #ff6b6b;
+  --c-danger-soft: #3a1c1c;
+  --c-ok: #51cf66;
+
+  --c-bg: #0e131a;
+  --c-bg-2: #131b25;
+  --c-surface: #17202b;
+  --c-surface-2: #1c2634;
+  --c-text: #e8eef6;
+  --c-text-2: #b3c0d1;
+  --c-muted: #8695a9;
+  --c-line: #26313f;
+  --c-overlay: rgba(4, 8, 12, .62);
+
+  --c-chinese: #ff922b;
+  --c-chinese-soft: #3a2614;
+  --c-math: #4dabf7;
+  --c-math-soft: #10283d;
+  --c-english: #9775fa;
+  --c-english-soft: #241a3d;
+
+  --sh-1: 0 1px 2px rgba(0, 0, 0, .4);
+  --sh-2: 0 8px 22px rgba(0, 0, 0, .45);
+  --sh-3: 0 20px 48px rgba(0, 0, 0, .55);
+  --sh-brand: 0 10px 24px rgba(34, 199, 149, .22);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --c-brand: #22c795;
+    --c-brand-strong: #12b886;
+    --c-brand-soft: #123a30;
+    --c-accent: #ffa94d;
+    --c-accent-soft: #3a2a14;
+    --c-info: #7b90ff;
+    --c-info-soft: #1d2547;
+    --c-danger: #ff6b6b;
+    --c-danger-soft: #3a1c1c;
+    --c-ok: #51cf66;
+
+    --c-bg: #0e131a;
+    --c-bg-2: #131b25;
+    --c-surface: #17202b;
+    --c-surface-2: #1c2634;
+    --c-text: #e8eef6;
+    --c-text-2: #b3c0d1;
+    --c-muted: #8695a9;
+    --c-line: #26313f;
+    --c-overlay: rgba(4, 8, 12, .62);
+
+    --c-chinese: #ff922b;
+    --c-chinese-soft: #3a2614;
+    --c-math: #4dabf7;
+    --c-math-soft: #10283d;
+    --c-english: #9775fa;
+    --c-english-soft: #241a3d;
+
+    --sh-1: 0 1px 2px rgba(0, 0, 0, .4);
+    --sh-2: 0 8px 22px rgba(0, 0, 0, .45);
+    --sh-3: 0 20px 48px rgba(0, 0, 0, .55);
+    --sh-brand: 0 10px 24px rgba(34, 199, 149, .22);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur: 1ms;
+  }
+}

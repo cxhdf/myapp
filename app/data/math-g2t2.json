@@ -1,0 +1,41 @@
+{
+  "id": "math-g2t2",
+  "subject": "math",
+  "grade": 2,
+  "term": 2,
+  "edition": "人教",
+  "units": [
+    { "id": "u1", "title": "第一单元 数据收集整理", "focus": "统计表" },
+    { "id": "u2", "title": "第二单元 表内除法（一）", "focus": "平均分" },
+    { "id": "u3", "title": "第三单元 图形的运动（一）", "focus": "对称与平移" },
+    { "id": "u4", "title": "第四单元 表内除法（二）", "focus": "用口诀求商" },
+    { "id": "u5", "title": "第五单元 混合运算", "focus": "先乘除后加减" },
+    { "id": "u6", "title": "第六单元 有余数的除法", "focus": "余数要比除数小" },
+    { "id": "u7", "title": "第七单元 万以内数的认识", "focus": "数的读写" },
+    { "id": "u8", "title": "第八单元 克和千克", "focus": "质量单位" }
+  ],
+  "questions": [
+    { "id": "math-g2t2-u1-s1", "unit": "u1", "skill": "统计", "type": "fill", "input": "number", "stem": "记录：苹果 5 个，香蕉 3 个，梨 2 个。一共有多少个水果？", "answer": ["10"], "explain": "5 + 3 + 2 = 10（个）", "difficulty": 1 },
+    { "id": "math-g2t2-u2-s1", "unit": "u2", "skill": "平均分", "type": "fill", "input": "number", "stem": "12 个苹果平均分给 3 个小朋友，每人几个？", "answer": ["4"], "explain": "12 ÷ 3 = 4（个）", "difficulty": 2 },
+    { "id": "math-g2t2-u3-s1", "unit": "u3", "skill": "对称", "type": "single", "stem": "下面哪个字是轴对称图形？", "options": ["中", "上", "下"], "answer": ["中"], "explain": "「中」左右对称，沿中间对折两边能重合。", "difficulty": 2 },
+    { "id": "math-g2t2-u4-s1", "unit": "u4", "skill": "用口诀求商", "type": "fill", "input": "number", "stem": "56 ÷ 8 = ?", "answer": ["7"], "explain": "七八五十六，所以 56 ÷ 8 = 7。", "difficulty": 2 },
+    { "id": "math-g2t2-u5-s1", "unit": "u5", "skill": "混合运算", "type": "fill", "input": "number", "stem": "6 + 3 × 4 = ?", "answer": ["18"], "explain": "先算乘法 3 × 4 = 12，再算 6 + 12 = 18。", "difficulty": 2 },
+    { "id": "math-g2t2-u6-s1", "unit": "u6", "skill": "有余数除法", "type": "fill", "input": "number", "stem": "17 ÷ 5 = 3 余几？", "answer": ["2"], "explain": "3 × 5 = 15，17 - 15 = 2，余数是 2。", "difficulty": 2 },
+    { "id": "math-g2t2-u6-s2", "unit": "u6", "skill": "余数规则", "type": "single", "stem": "除数是 6，余数最大可以是几？", "options": ["5", "6", "7"], "answer": ["5"], "explain": "余数一定要比除数小，所以最大是 5。", "difficulty": 2 },
+    { "id": "math-g2t2-u7-s1", "unit": "u7", "skill": "万以内的数", "type": "fill", "input": "number", "stem": "3 个千、5 个百、0 个十、8 个一组成的数是多少？", "answer": ["3508"], "explain": "千位 3、百位 5、十位 0、个位 8，就是 3508。", "difficulty": 2 },
+    { "id": "math-g2t2-u8-s1", "unit": "u8", "skill": "克和千克", "type": "fill", "input": "number", "stem": "1 千克 = ? 克", "answer": ["1000"], "explain": "1 千克 = 1000 克。", "difficulty": 1 },
+    { "id": "math-g2t2-u1-s2", "unit": "u1", "skill": "统计", "type": "single", "stem": "统计表里，喜欢苹果的 7 人、喜欢梨的 5 人，喜欢苹果的比喜欢梨的多几人？", "options": ["2 人", "12 人", "3 人"], "answer": ["2 人"], "explain": "7 - 5 = 2（人）", "difficulty": 2 },
+    { "id": "math-g2t2-u1-s3", "unit": "u1", "skill": "统计", "type": "fill", "input": "number", "stem": "记录天气：晴 12 天、雨 8 天、阴 5 天，一共记录了多少天？", "answer": ["25"], "explain": "12 + 8 + 5 = 25（天）", "difficulty": 2 }
+  ],
+  "templates": [
+    { "id": "t-u2", "unit": "u2", "skill": "表内除法", "gen": "arith", "count": 10, "params": { "op": "÷" }, "difficulty": 1 },
+    { "id": "t-u3", "unit": "u3", "skill": "补未知数", "gen": "missing", "count": 5, "params": { "max": 100 }, "difficulty": 2 },
+    { "id": "t-u4", "unit": "u4", "skill": "用口诀求商", "gen": "multiple", "count": 8, "params": { "ask": "quotient", "maxBase": 9, "maxTimes": 9 }, "difficulty": 2 },
+    { "id": "t-u5", "unit": "u5", "skill": "混合运算", "gen": "arith", "count": 8, "params": { "op": "×", "factorMin": 2, "factorMax": 9 }, "difficulty": 2 },
+    { "id": "t-u6", "unit": "u6", "skill": "有余数", "gen": "arith", "count": 6, "params": { "op": "+", "min": 10, "max": 60 }, "difficulty": 2 },
+    { "id": "t-u7", "unit": "u7", "skill": "比大小", "gen": "compare", "count": 6, "params": { "min": 100, "max": 9999 }, "difficulty": 2 },
+    { "id": "t-u8", "unit": "u8", "skill": "质量单位", "gen": "unit", "count": 6, "params": { "pairs": [["千克", "克", 1000]] }, "difficulty": 2 },
+    { "id": "t-w1", "unit": "u2", "skill": "平均分应用", "gen": "word", "count": 6, "params": { "variant": "share" }, "difficulty": 2 },
+    { "id": "t-w2", "unit": "u4", "skill": "应用题", "gen": "word", "count": 5, "params": { "variant": "buy" }, "difficulty": 2 }
+  ]
+}

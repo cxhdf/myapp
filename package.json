@@ -1,0 +1,20 @@
+{
+  "name": "studyquest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "小步闯关 —— 小学一到三年级语文/数学/英语闯关练习 PWA",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "serve": "node tools/serve.mjs",
+    "test": "node --test --experimental-test-isolation=none \"tests/*.test.mjs\"",
+    "check": "node tools/check-bank.mjs && node tools/check-static.mjs",
+    "icons": "python tools/make-icons.py"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}

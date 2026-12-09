@@ -1,0 +1,43 @@
+{
+  "id": "math-g2t1",
+  "subject": "math",
+  "grade": 2,
+  "term": 1,
+  "edition": "人教",
+  "units": [
+    { "id": "u1", "title": "第一单元 长度单位", "focus": "厘米与米" },
+    { "id": "u2", "title": "第二单元 100 以内的加法和减法（二）", "focus": "竖式计算" },
+    { "id": "u3", "title": "第三单元 角的初步认识", "focus": "角的各部分" },
+    { "id": "u4", "title": "第四单元 表内乘法（一）", "focus": "2~6 的乘法口诀" },
+    { "id": "u5", "title": "第五单元 观察物体", "focus": "从不同方向看" },
+    { "id": "u6", "title": "第六单元 表内乘法（二）", "focus": "7~9 的乘法口诀" },
+    { "id": "u7", "title": "第七单元 认识时间", "focus": "分与时" },
+    { "id": "u8", "title": "第八单元 数学广角——搭配", "focus": "简单的排列组合" }
+  ],
+  "questions": [
+    { "id": "math-g2t1-u1-s1", "unit": "u1", "skill": "长度单位", "type": "fill", "input": "number", "stem": "1 米 = ? 厘米", "answer": ["100"], "explain": "1 米 = 100 厘米。", "difficulty": 1 },
+    { "id": "math-g2t1-u2-s1", "unit": "u2", "skill": "竖式加法", "type": "fill", "input": "number", "stem": "46 + 37 = ?", "answer": ["83"], "explain": "个位 6 + 7 = 13，写 3 进 1；十位 4 + 3 + 1 = 8，所以是 83。", "difficulty": 2 },
+    { "id": "math-g2t1-u3-s1", "unit": "u3", "skill": "角", "type": "fill", "input": "number", "stem": "一个角有几个顶点？", "answer": ["1"], "explain": "一个角有 1 个顶点、2 条边。", "difficulty": 1 },
+    { "id": "math-g2t1-u4-s1", "unit": "u4", "skill": "乘法口诀", "type": "fill", "input": "number", "stem": "三四十二，3 × 4 = ?", "answer": ["12"], "explain": "口诀三四十二，所以 3 × 4 = 12。", "difficulty": 1 },
+    { "id": "math-g2t1-u5-s1", "unit": "u5", "skill": "观察物体", "type": "single", "stem": "从正面看一个球，看到的是什么形状？", "options": ["圆", "正方形", "三角形"], "answer": ["圆"], "explain": "球从任何方向看都是圆。", "difficulty": 1 },
+    { "id": "math-g2t1-u6-s1", "unit": "u6", "skill": "乘法口诀", "type": "fill", "input": "number", "stem": "七八五十六，7 × 8 = ?", "answer": ["56"], "explain": "口诀七八五十六。", "difficulty": 1 },
+    { "id": "math-g2t1-u7-s1", "unit": "u7", "skill": "认识时间", "type": "fill", "input": "number", "stem": "1 时 = ? 分", "answer": ["60"], "explain": "1 时 = 60 分。", "difficulty": 1 },
+    { "id": "math-g2t1-u7-s2", "unit": "u7", "skill": "认识时间", "type": "single", "stem": "分针指向 6，时针在 3 和 4 之间，是几时几分？", "options": ["3 时 30 分", "6 时 15 分", "3 时 6 分"], "answer": ["3 时 30 分"], "explain": "分针指 6 是 30 分，时针在 3、4 之间是 3 时多。", "difficulty": 2 },
+    { "id": "math-g2t1-u8-s1", "unit": "u8", "skill": "搭配", "type": "fill", "input": "number", "stem": "2 件上衣和 3 条裤子，一件上衣配一条裤子，有几种搭配？", "answer": ["6"], "explain": "2 × 3 = 6（种）", "difficulty": 2 },
+    { "id": "math-g2t1-u5-s2", "unit": "u5", "skill": "观察物体", "type": "fill", "input": "number", "stem": "一个正方体有几个面？", "answer": ["6"], "explain": "正方体有 6 个面，每个面都是正方形。", "difficulty": 1 },
+    { "id": "math-g2t1-u5-s3", "unit": "u5", "skill": "观察物体", "type": "single", "stem": "从上面看一个圆柱，看到的是什么形状？", "options": ["圆", "长方形", "三角形"], "answer": ["圆"], "explain": "从上面看圆柱，看到的是一个圆。", "difficulty": 2 },
+    { "id": "math-g2t1-u7-s3", "unit": "u7", "skill": "认识时间", "type": "fill", "input": "number", "stem": "8 时 20 分，分针指向几？", "answer": ["4"], "explain": "每大格 5 分，20 分就是分针指向 4。", "difficulty": 2 }
+  ],
+  "templates": [
+    { "id": "t-u1", "unit": "u1", "skill": "厘米与米", "gen": "unit", "count": 6, "params": { "pairs": [["米", "厘米", 100]] }, "difficulty": 1 },
+    { "id": "t-u2", "unit": "u2", "skill": "两位数加减", "gen": "arith", "count": 10, "params": { "op": "+", "min": 11, "max": 89 }, "difficulty": 2 },
+    { "id": "t-u2b", "unit": "u2", "skill": "两位数减法", "gen": "arith", "count": 8, "params": { "op": "-", "min": 20, "max": 99 }, "difficulty": 2 },
+    { "id": "t-u3", "unit": "u3", "skill": "补未知数", "gen": "missing", "count": 5, "params": { "max": 100 }, "difficulty": 2 },
+    { "id": "t-u4", "unit": "u4", "skill": "表内乘法", "gen": "arith", "count": 10, "params": { "op": "×", "factorMin": 2, "factorMax": 6 }, "difficulty": 1 },
+    { "id": "t-u6", "unit": "u6", "skill": "表内乘法", "gen": "arith", "count": 10, "params": { "op": "×", "factorMin": 6, "factorMax": 9 }, "difficulty": 1 },
+    { "id": "t-u6b", "unit": "u6", "skill": "倍数", "gen": "multiple", "count": 6, "params": { "maxBase": 9, "maxTimes": 9 }, "difficulty": 2 },
+    { "id": "t-u8", "unit": "u8", "skill": "搭配", "gen": "word", "count": 5, "params": { "variant": "share" }, "difficulty": 2 },
+    { "id": "t-w1", "unit": "u2", "skill": "应用题", "gen": "word", "count": 6, "params": { "variant": "dimsum" }, "difficulty": 2 },
+    { "id": "t-w2", "unit": "u6", "skill": "应用题", "gen": "word", "count": 5, "params": { "variant": "metro" }, "difficulty": 2 }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "math-g1t1",
+  "subject": "math",
+  "grade": 1,
+  "term": 1,
+  "edition": "人教",
+  "units": [
+    { "id": "u1", "title": "第一单元 数一数", "focus": "10 以内的数" },
+    { "id": "u2", "title": "第二单元 比多少", "focus": "比较大小" },
+    { "id": "u3", "title": "第三单元 1~5 的认识和加减法", "focus": "5 以内加减" },
+    { "id": "u4", "title": "第四单元 认识图形", "focus": "立体图形" },
+    { "id": "u5", "title": "第五单元 6~10 的认识和加减法", "focus": "10 以内加减" },
+    { "id": "u6", "title": "第六单元 11~20 各数的认识", "focus": "数的组成" },
+    { "id": "u7", "title": "第七单元 认识钟表", "focus": "整时" },
+    { "id": "u8", "title": "第八单元 20 以内的进位加法", "focus": "凑十法" }
+  ],
+  "questions": [
+    { "id": "math-g1t1-u1-s1", "unit": "u1", "skill": "数一数", "type": "fill", "input": "number", "stem": "数一数：🍎🍎🍎🍎🍎 一共有几个苹果？", "answer": ["5"], "explain": "一个一个数：1、2、3、4、5，一共 5 个。", "difficulty": 1 },
+    { "id": "math-g1t1-u1-s2", "unit": "u1", "skill": "数一数", "type": "fill", "input": "number", "stem": "数一数：⭐⭐⭐⭐⭐⭐⭐ 一共有几颗星星？", "answer": ["7"], "explain": "从头数到尾，一共 7 颗。", "difficulty": 1 },
+    { "id": "math-g1t1-u2-s1", "unit": "u2", "skill": "比多少", "type": "single", "stem": "🍎🍎🍎 和 🍌🍌 比一比，哪个多？", "options": ["苹果多", "香蕉多", "一样多"], "answer": ["苹果多"], "explain": "3 个苹果比 2 根香蕉多。", "difficulty": 1 },
+    { "id": "math-g1t1-u3-s1", "unit": "u3", "skill": "加减法", "type": "fill", "input": "number", "stem": "小明有 2 颗糖，妈妈又给了 3 颗，一共有几颗？", "answer": ["5"], "explain": "2 + 3 = 5（颗）", "difficulty": 1 },
+    { "id": "math-g1t1-u4-s1", "unit": "u4", "skill": "认识图形", "type": "single", "stem": "下面哪个图形可以滚动？", "options": ["球", "正方体", "长方体"], "answer": ["球"], "explain": "球是曲面，放在桌上会滚动。", "difficulty": 1 },
+    { "id": "math-g1t1-u5-s1", "unit": "u5", "skill": "10 以内加法", "type": "fill", "input": "number", "stem": "树上有 6 只小鸟，又飞来 3 只，现在有几只？", "answer": ["9"], "explain": "6 + 3 = 9（只）", "difficulty": 1 },
+    { "id": "math-g1t1-u6-s1", "unit": "u6", "skill": "数的组成", "type": "fill", "input": "number", "stem": "15 里面有 1 个十和几个一？", "answer": ["5"], "explain": "15 = 10 + 5，所以是 1 个十和 5 个一。", "difficulty": 2 },
+    { "id": "math-g1t1-u7-s1", "unit": "u7", "skill": "认识钟表", "type": "single", "stem": "钟面上时针指向 3，分针指向 12，这是几点？", "options": ["3 时", "12 时", "6 时"], "answer": ["3 时"], "explain": "分针指 12、时针指 3 就是 3 时整。", "difficulty": 1 },
+    { "id": "math-g1t1-u8-s1", "unit": "u8", "skill": "进位加法", "type": "fill", "input": "number", "stem": "9 + 4 = ?", "answer": ["13"], "explain": "把 4 分成 1 和 3，9 + 1 = 10，10 + 3 = 13。", "difficulty": 2 },
+    { "id": "math-g1t1-u8-s2", "unit": "u8", "skill": "进位加法", "type": "fill", "input": "number", "stem": "8 + 7 = ?", "answer": ["15"], "explain": "8 + 2 = 10，10 + 5 = 15。", "difficulty": 2 }
+  ],
+  "templates": [
+    { "id": "t-u1", "unit": "u1", "skill": "数一数", "gen": "arith", "count": 6, "params": { "op": "+", "min": 1, "max": 4 }, "difficulty": 1 },
+    { "id": "t-u2", "unit": "u2", "skill": "比多少", "gen": "compare", "count": 6, "params": { "min": 1, "max": 10 }, "difficulty": 1 },
+    { "id": "t-u3", "unit": "u3", "skill": "5 以内加减", "gen": "arith", "count": 8, "params": { "op": "+", "min": 1, "max": 4 }, "difficulty": 1 },
+    { "id": "t-u3b", "unit": "u3", "skill": "5 以内减法", "gen": "arith", "count": 6, "params": { "op": "-", "min": 1, "max": 5 }, "difficulty": 1 },
+    { "id": "t-u4", "unit": "u4", "skill": "补未知数", "gen": "missing", "count": 5, "params": { "max": 5 }, "difficulty": 2 },
+    { "id": "t-u5", "unit": "u5", "skill": "10 以内加法", "gen": "arith", "count": 8, "params": { "op": "+", "min": 2, "max": 9 }, "difficulty": 1 },
+    { "id": "t-u5b", "unit": "u5", "skill": "10 以内减法", "gen": "arith", "count": 6, "params": { "op": "-", "min": 2, "max": 10 }, "difficulty": 1 },
+    { "id": "t-u6", "unit": "u6", "skill": "比大小", "gen": "compare", "count": 5, "params": { "min": 10, "max": 20 }, "difficulty": 2 },
+    { "id": "t-u7", "unit": "u7", "skill": "整时", "gen": "missing", "count": 4, "params": { "max": 12 }, "difficulty": 2 },
+    { "id": "t-u8", "unit": "u8", "skill": "20 以内进位加法", "gen": "arith", "count": 10, "params": { "op": "+", "min": 6, "max": 9 }, "difficulty": 2 },
+    { "id": "t-w1", "unit": "u8", "skill": "应用题", "gen": "word", "count": 6, "params": { "variant": "share" }, "difficulty": 2 }
+  ]
+}
