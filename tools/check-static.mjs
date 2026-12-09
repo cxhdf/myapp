@@ -73,7 +73,7 @@ function checkHtml(errors, warnings) {
   }
   if (!/Content-Security-Policy/i.test(html)) errors.push('index.html 缺少 CSP');
   if (/unsafe-eval/i.test(html)) errors.push('CSP 不允许出现 unsafe-eval');
-  if (/on[a-z]+\s*=\s*"/i.test(html.replace(/<!--[\s\S]*?-->/g, ''))) {
+  if (/(^|\s)on[a-z]+\s*=\s*"/i.test(html.replace(/<!--[\s\S]*?-->/g, ''))) {
     warnings.push('index.html 含内联事件属性');
   }
 }
