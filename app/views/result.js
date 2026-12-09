@@ -23,10 +23,8 @@ export async function render(ctx) {
 
   const rate = session.total ? session.correct / session.total : 0;
   const wrong = session.items.filter((item) => !item.ok);
-  const lastTerm = settings.lastSession;
   const backTarget = session.unit === 'review' ? '#/review'
-    : session.unit === 'all' ? `#/subject/${session.subject}/${session.term}`
-      : `#/subject/${session.subject}/${session.term}`;
+    : `#/subject/${session.subject}/${session.term}`;
   const againTarget = session.unit === 'review'
     ? '#/review'
     : `#/quiz/${session.subject}/${session.term}/${session.unit}`;

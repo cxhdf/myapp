@@ -297,7 +297,7 @@ export async function render(ctx) {
           <div class="small" style="color:var(--c-text-2)">你的答案：${esc(result.given)}</div>`}
         ${explain}
         <div class="row" style="gap:8px">
-          <button class="btn btn--primary grow" data-act="next">${S.index === S.questions.length - 1 ? '看结果' : '继续'}</button>
+          <button class="btn btn--primary grow" data-act="next">${S.index === S.questions.length - 1 || S.lives <= 0 ? '看结果' : '继续'}</button>
           ${ok ? '' : '<button class="btn btn--ghost" data-act="retry">再试一次</button>'}
         </div>
       </div>`;
@@ -362,7 +362,10 @@ export async function render(ctx) {
   }
 
   checkBtn.addEventListener('click', () => {
-    if (checkBtn.dataset.mode === 'next') return;
+    if (checkBtn.dataset.mode === 'next') {
+      feedbackEl.querySelector('[data-act="next"]')?.click();
+      return;
+    }
     const question = S.current;
     const payload = question.type === 'order'
       ? { order: S.response.orderKeys.map((tokenIndex) => question.tokens[tokenIndex]) }

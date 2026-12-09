@@ -189,7 +189,7 @@ domTest('统计页渲染三个图表区块', async () => {
   const node = await stats.render();
   assert.match(node.textContent, /正确率趋势/);
   assert.match(node.textContent, /三科掌握度/);
-  assert.match(node.textContent, /学习热力/);
+  assert.match(node.textContent, /学习日历/);
   assert.ok(node.querySelectorAll('svg').length >= 2);
 });
 

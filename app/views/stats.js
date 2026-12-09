@@ -92,7 +92,7 @@ export async function render() {
     </section>
 
     <section class="card chart-card">
-      <h2>最近 4 周学习热力</h2>
+      <h2>最近 4 周学习日历</h2>
       ${heatGrid(history)}
       <div class="row row--between mt-2">
         <span class="legend"><span class="legend__swatch" style="background:var(--c-bg-2)"></span>没练</span>
