@@ -117,6 +117,52 @@ domTest('英语科目页可以切换教材版本', async () => {
   assert.equal(buttons[0].getAttribute('aria-pressed'), 'true');
 });
 
+domTest('科目页有期末考试入口', async () => {
+  const subject = await import('../app/views/subject.js');
+  const node = await subject.render(ctx({ subject: 'math', term: 'math-g3t1' }));
+  assert.match(node.textContent, /期末考试/);
+  assert.match(node.textContent, /90%/);
+  const examBtn = node.querySelector('[data-nav*="/exam"]');
+  assert.ok(examBtn, '应该有考试按钮');
+  assert.match(examBtn.dataset.nav, /#\/quiz\/math\/math-g3t1\/exam\?mode=exam/);
+});
+
+domTest('考试模式抽 20 题且没有生命值', async () => {
+  const quiz = await import('../app/views/quiz.js');
+  const node = await quiz.render(ctx({ subject: 'math', term: 'math-g3t1', unit: 'exam' }, { mode: 'exam' }));
+  assert.match(node.querySelector('.quiz__top').textContent, /考试 20 题/);
+  assert.equal(node.querySelector('#lives'), null, '考试不显示生命值');
+  assert.match(node.textContent, /第 1\/20 题/);
+  quiz.leave();
+});
+
+domTest('考试结果页显示通过奖励', async () => {
+  const { setLastSession } = await import('../app/core/session.js');
+  setLastSession({
+    id: 'exam-1', at: Date.now(), subject: 'math', term: 'math-g3t1', unit: 'exam',
+    unitName: '三年级上册期末考试', total: 20, correct: 19, ms: 120000, stars: 3,
+    bestCombo: 6, items: [], exam: true, examPassed: true, passedNow: true, passRate: 0.9, need: 18,
+  });
+  const result = await import('../app/views/result.js');
+  const node = await result.render(ctx({ sessionId: 'exam-1' }));
+  assert.match(node.textContent, /期末成绩/);
+  assert.match(node.textContent, /奖励全解锁/);
+  assert.match(node.textContent, /再考一次/);
+});
+
+domTest('考试没通过时提示还差几题', async () => {
+  const { setLastSession } = await import('../app/core/session.js');
+  setLastSession({
+    id: 'exam-2', at: Date.now(), subject: 'math', term: 'math-g3t1', unit: 'exam',
+    unitName: '三年级上册期末考试', total: 20, correct: 15, ms: 120000, stars: 1,
+    bestCombo: 2, items: [], exam: true, examPassed: false, passedNow: false, passRate: 0.9, need: 18,
+  });
+  const result = await import('../app/views/result.js');
+  const node = await result.render(ctx({ sessionId: 'exam-2' }));
+  assert.match(node.textContent, /还差 3 题/);
+  assert.doesNotMatch(node.textContent, /奖励全解锁/);
+});
+
 domTest('答题页：答对给出正确反馈并进入结算', async () => {
   const { setPendingReview, getLastSession } = await import('../app/core/session.js');
   setPendingReview({

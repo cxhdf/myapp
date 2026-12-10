@@ -36,10 +36,13 @@ export async function render() {
       lastSession: settings.lastSession,
     });
     const units = term?.units || 0;
-    const doneUnits = new Set(
-      history.filter((item) => item.subject === key && item.stars > 0).map((item) => item.unit),
+    const passed = term ? Boolean(profile.exams?.[term.id]?.passed) : false;
+    const doneUnits = passed ? units : new Set(
+      history
+        .filter((item) => item.subject === key && item.stars > 0 && item.unit !== 'exam')
+        .map((item) => item.unit),
     ).size;
-    return { key, term, units, doneUnits };
+    return { key, term, units, doneUnits, passed };
   });
 
   const last = settings.lastSession;
@@ -97,7 +100,7 @@ export async function render() {
           <span class="subject-card__icon" aria-hidden="true">${meta.icon}</span>
           <span class="subject-card__body">
             <span class="subject-card__name">${meta.name}</span>
-            <span class="subject-card__meta">${item.term ? termLabel(item.term) : '暂无内容'} · 已完成 ${item.doneUnits}/${item.units} 单元</span>
+            <span class="subject-card__meta">${item.term ? termLabel(item.term) : '暂无内容'} · ${item.passed ? '🏆 已通关' : `已完成 ${item.doneUnits}/${item.units} 单元`}</span>
             <span class="subject-card__bar progress"><span class="progress__bar" style="width:${percent}%"></span></span>
           </span>
         </button>`;

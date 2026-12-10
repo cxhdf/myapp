@@ -60,6 +60,7 @@ export function totalStars(history = [], subject, term) {
   for (const item of history) {
     if (item.subject !== subject) continue;
     if (term && item.term !== term) continue;
+    if (item.unit === 'exam') continue;
     seen.set(item.unit, Math.max(seen.get(item.unit) || 0, item.stars || 0));
   }
   let sum = 0;

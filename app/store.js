@@ -55,6 +55,7 @@ export function createProfile({ name = '小朋友', avatar = '🐣', id = makeId
     createdAt: Date.now(),
     streak: { days: 0, lastDay: null },
     progress: {},
+    exams: {},
     history: [],
   };
 }
@@ -150,8 +151,20 @@ export function migrate(raw) {
         lastDay: profile.streak?.lastDay ?? null,
       },
       progress: {},
+      exams: {},
       history: [],
     };
+    for (const [termId, record] of Object.entries(profile.exams || {})) {
+      if (!isPlainObject(record)) continue;
+      next.exams[termId] = {
+        passed: Boolean(record.passed),
+        at: Number(record.at) || 0,
+        correct: Number(record.correct) || 0,
+        total: Number(record.total) || 0,
+        rate: Number(record.rate) || 0,
+        attempts: Number(record.attempts) || 0,
+      };
+    }
     for (const [qid, entry] of Object.entries(profile.progress || {})) {
       if (!isPlainObject(entry)) continue;
       next.progress[qid] = {
@@ -332,6 +345,28 @@ export function createStore({ backend = detectBackend(), key = STORAGE_KEY } = {
     return streak;
   }
 
+  /** 期末考试结果：通过后永久保留（再考砸也不会撤销） */
+  function recordExam(termId, { correct = 0, total = 0, at = Date.now(), passRate = 0.9 } = {}) {
+    const rate = total ? correct / total : 0;
+    const passedNow = rate >= passRate;
+    let record = null;
+    update((state) => {
+      const profile = state.profiles.find((p) => p.id === state.activeProfileId) || state.profiles[0];
+      if (!isPlainObject(profile.exams)) profile.exams = {};
+      const prev = profile.exams[termId] || { passed: false, attempts: 0 };
+      record = {
+        passed: Boolean(prev.passed) || passedNow,
+        at,
+        correct,
+        total,
+        rate,
+        attempts: (Number(prev.attempts) || 0) + 1,
+      };
+      profile.exams[termId] = record;
+    });
+    return { ...record, passedNow };
+  }
+
   function exportJSON() {
     const s = get();
     const payload = {
@@ -374,7 +409,7 @@ export function createStore({ backend = detectBackend(), key = STORAGE_KEY } = {
   return {
     init, get, subscribe, update, save,
     activeProfile, setActiveProfile, addProfile, removeProfile, patchProfile,
-    setSettings, addHistory, recordSession, markStudyDay,
+    setSettings, addHistory, recordSession, recordExam, markStudyDay,
     exportJSON, importJSON, reset,
     get ephemeral() { return ephemeral; },
     get lastError() { return lastError; },

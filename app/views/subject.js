@@ -2,7 +2,8 @@
 
 import { store } from '../store.js';
 import { loadIndex, loadBank, termsFor, unitQuestions } from '../core/bank.js';
-import { unitBest, unlockedUnits, totalStars, starsPercent } from '../core/stars.js';
+import { starsPercent } from '../core/stars.js';
+import { termProgress, EXAM_SIZE } from '../core/exam.js';
 import { icon, starsText, esc, toast, ring } from '../ui.js';
 import { SUBJECTS, termLabel, pageHead, errorCard, bindNav } from './parts.js';
 
@@ -28,16 +29,21 @@ export async function render(ctx) {
 
   const term = list.find((item) => item.id === ctx.params.term) || list[list.length - 1];
   const bank = await loadBank(term);
-  const unlocked = unlockedUnits(bank.units, profile.history, subject, term.id);
-  const stars = totalStars(profile.history, subject, term.id);
+  const progress = termProgress(profile, {
+    subject,
+    termId: term.id,
+    history: profile.history,
+    units: bank.units,
+  });
+  const stars = progress.stars;
 
   const units = bank.units.map((unit, index2) => {
     const questions = unitQuestions(bank, unit.id);
     return {
       ...unit,
       count: questions.length,
-      best: unitBest(profile.history, subject, term.id, unit.id),
-      locked: !unlocked.has(unit.id),
+      best: { stars: progress.unitStars(unit.id) },
+      locked: !progress.unlocked.has(unit.id),
       order: index2 + 1,
     };
   });
@@ -67,11 +73,28 @@ export async function render(ctx) {
         <div class="goal-ring__text" style="font-size:14px">${stars}<small>/ ${units.length * 3}</small></div>
       </div>
       <div class="grow stack" style="gap:4px">
-        <p class="bold">本册收集 ${stars} 颗星</p>
-        <p class="small muted">完成一个单元最多 3 颗；够 1 颗星解锁下一关</p>
+        <p class="bold">${progress.passed ? '本册已全通关' : `本册收集 ${stars} 颗星`}</p>
+        <p class="small muted">${progress.passed
+    ? '期末考试已通过，所有单元都是 3 颗星'
+    : '完成一个单元最多 3 颗；够 1 颗星解锁下一关'}</p>
         <button class="btn btn--accent btn--sm" data-nav="#/quiz/${subject}/${term.id}/all" style="align-self:flex-start">
           ${icon('sparkle', 16)} 自由练习（跨单元）
         </button>
+      </div>
+    </section>
+
+    <section class="card card--pad exam-card ${progress.passed ? 'exam-card--passed' : ''}">
+      <div class="row row--between" style="gap:12px">
+        <div class="grow stack" style="gap:2px">
+          <p class="bold">${progress.passed ? '🎉 期末考试已通过' : '📝 期末考试'}</p>
+          <p class="small muted">${progress.passed
+    ? '本册全部单元已满星，可以随时再考一次'
+    : `${EXAM_SIZE} 题 · 正确率 ≥90% 直接通关本册，所有单元一次性满星`}</p>
+          ${progress.exam && !progress.passed
+    ? `<p class="small muted">上次考了 ${Math.round(progress.exam.rate * 100)}%，再来一次就到 90% 了</p>` : ''}
+        </div>
+        <button class="btn ${progress.passed ? '' : 'btn--primary'} btn--sm nowrap"
+          data-nav="#/quiz/${subject}/${term.id}/exam?mode=exam">${progress.passed ? '再考一次' : '开始考试'}</button>
       </div>
     </section>
 

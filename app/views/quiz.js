@@ -1,15 +1,16 @@
 /** 答题页：题型渲染、判分、连击、生命、结算数据 */
 
 import { store } from '../store.js';
-import { loadIndex, loadBank, buildRound, buildFreeRound } from '../core/bank.js';
+import { loadIndex, loadBank, buildRound, buildFreeRound, buildExamRound } from '../core/bank.js';
 import { judge, hasResponse, TYPE_LABEL } from '../core/grade.js';
 import { recordReview } from '../core/srs.js';
 import { starsFor } from '../core/stars.js';
+import { EXAM_SIZE, EXAM_PASS_RATE, examVerdict } from '../core/exam.js';
 import { takePendingReview, setLastSession } from '../core/session.js';
 import { shuffle } from '../core/text.js';
 import { icon, esc, toast, confirmSheet } from '../ui.js';
 import { play, speak, stopSpeak, setSoundEnabled } from '../core/sound.js';
-import { errorCard } from './parts.js';
+import { errorCard, termLabel } from './parts.js';
 
 const LETTERS = 'abcdefghijklmnopqrstuvwxyz'.split('');
 let S = null;
@@ -33,6 +34,7 @@ export async function render(ctx) {
   let questions = [];
   let meta = { subject: ctx.params.subject, term: ctx.params.term, unit: ctx.params.unit, unitName: '' };
   let isReview = false;
+  let isExam = false;
 
   if (ctx.query.mode === 'review') {
     const pending = takePendingReview();
@@ -49,7 +51,13 @@ export async function render(ctx) {
     const term = index.terms.find((item) => item.id === ctx.params.term);
     if (!term) return errorCard('找不到这一册题库');
     const bank = await loadBank(term);
-    if (ctx.params.unit === 'all') {
+    if (ctx.query.mode === 'exam' || ctx.params.unit === 'exam') {
+      isExam = true;
+      questions = buildExamRound({ bank, size: EXAM_SIZE });
+      meta.unit = 'exam';
+      meta.unitName = `${termLabel(term)}期末考试`;
+      meta.termLabel = termLabel(term);
+    } else if (ctx.params.unit === 'all') {
       questions = buildFreeRound({ bank, size: 12, progress: profile.progress });
       meta.unitName = '自由练习';
     } else {
@@ -74,18 +82,21 @@ export async function render(ctx) {
     current: null,
     meta,
     isReview,
+    isExam,
   };
 
   const root = document.createElement('div');
   root.className = 'quiz fade-in';
   root.innerHTML = `
     <div class="quiz__top">
-      <button class="quiz__close" data-act="close" aria-label="退出练习">${icon('close', 22)}</button>
+      <button class="quiz__close" data-act="close" aria-label="${isExam ? '退出考试' : '退出练习'}">${icon('close', 22)}</button>
       <div class="quiz__progress">
         <div class="progress"><div class="progress__bar" id="bar"></div></div>
       </div>
       <span class="chip chip--accent" id="combo" hidden>🔥 0</span>
-      <span class="chip chip--danger" id="lives" aria-label="剩余机会">❤❤❤</span>
+      ${isExam
+    ? `<span class="chip chip--info">考试 ${EXAM_SIZE} 题</span>`
+    : '<span class="chip chip--danger" id="lives" aria-label="剩余机会">❤❤❤</span>'}
     </div>
     <div class="quiz__body" id="body"></div>
     <div id="feedback" aria-live="polite"></div>
@@ -102,7 +113,9 @@ export async function render(ctx) {
 
   function updateChrome() {
     bar.style.width = `${Math.round((S.index / S.questions.length) * 100)}%`;
-    livesEl.textContent = '❤'.repeat(Math.max(0, S.lives)) + '♡'.repeat(Math.max(0, 3 - S.lives));
+    if (livesEl) {
+      livesEl.textContent = '❤'.repeat(Math.max(0, S.lives)) + '♡'.repeat(Math.max(0, 3 - S.lives));
+    }
     comboEl.hidden = S.combo < 2;
     comboEl.textContent = `🔥 ${S.combo}`;
   }
@@ -139,8 +152,9 @@ export async function render(ctx) {
       const letters = question.input === 'letters';
       const keys = letters ? LETTERS : ['1', '2', '3', '4', '5', '6', '7', '8', '9', '0', '.', '-'];
       input.innerHTML = `
-        <div class="answer-box" aria-label="你的答案">${esc(resp.text) || '<span class="muted" style="font-size:16px">在这里输入</span>'}
-          <span class="answer-box__caret" aria-hidden="true"></span>
+        <div class="answer-box" aria-label="你的答案">${resp.text
+    ? `${esc(resp.text)}<span class="answer-box__caret" aria-hidden="true"></span>`
+    : '<span class="muted" style="font-size:16px">在这里输入</span>'}
         </div>
         <div class="keypad ${letters ? 'keypad--letters' : ''} mt-4">
           ${keys.map((key) => `<button class="key" data-key="${key}">${key}</button>`).join('')}
@@ -299,13 +313,13 @@ export async function render(ctx) {
           <div class="small" style="color:var(--c-text-2)">你的答案：${esc(result.given)}</div>`}
         ${explain}
         <div class="row" style="gap:8px">
-          <button class="btn btn--primary grow" data-act="next">${S.index === S.questions.length - 1 || S.lives <= 0 ? '看结果' : '继续'}</button>
-          ${ok ? '' : '<button class="btn btn--ghost" data-act="retry">再试一次</button>'}
+          <button class="btn btn--primary grow" data-act="next">${S.index === S.questions.length - 1 || (!S.isExam && S.lives <= 0) ? '看结果' : '继续'}</button>
+          ${ok || S.isExam ? '' : '<button class="btn btn--ghost" data-act="retry">再试一次</button>'}
         </div>
       </div>`;
     feedbackEl.querySelector('[data-act="next"]').addEventListener('click', () => {
       S.index += 1;
-      if (S.index >= S.questions.length || (S.lives <= 0 && !ok)) finish();
+      if (S.index >= S.questions.length || (!S.isExam && S.lives <= 0 && !ok)) finish();
       else renderQuestion();
     });
     feedbackEl.querySelector('[data-act="retry"]')?.addEventListener('click', () => {
@@ -332,6 +346,7 @@ export async function render(ctx) {
       term: S.meta.term,
       unit: S.meta.unit,
       unitName: S.meta.unitName,
+      termLabel: S.meta.termLabel,
       total,
       correct,
       ms: Date.now() - S.startedAt,
@@ -339,6 +354,22 @@ export async function render(ctx) {
       bestCombo: S.bestCombo,
       items: results.slice(-20),
     };
+
+    if (S.isExam) {
+      const verdict = examVerdict(correct, total);
+      const record = store.recordExam(S.meta.term, {
+        correct,
+        total,
+        at: session.at,
+        passRate: EXAM_PASS_RATE,
+      });
+      session.exam = true;
+      session.examPassed = record.passed;
+      session.passedNow = record.passedNow;
+      session.passRate = EXAM_PASS_RATE;
+      session.need = verdict.need;
+    }
+
     setLastSession(session);
     store.recordSession({
       subject: session.subject,
@@ -349,7 +380,7 @@ export async function render(ctx) {
       ms: session.ms,
       stars,
     });
-    if (!S.isReview) {
+    if (!S.isReview && !S.isExam) {
       store.setSettings({
         lastSession: {
           subject: S.meta.subject,
@@ -359,7 +390,7 @@ export async function render(ctx) {
         },
       });
     }
-    play(correct / Math.max(1, total) >= 0.6 ? 'win' : 'bad');
+    play(S.isExam ? (session.examPassed ? 'win' : 'bad') : correct / Math.max(1, total) >= 0.6 ? 'win' : 'bad');
     location.hash = `#/result/${session.id}`;
   }
 
@@ -384,7 +415,7 @@ export async function render(ctx) {
         play('ok');
       } else {
         S.combo = 0;
-        S.lives -= 1;
+        if (!S.isExam) S.lives -= 1;
         play('bad');
       }
       if (navigator.vibrate) navigator.vibrate(result.ok ? 20 : [30, 40, 30]);
@@ -399,7 +430,7 @@ export async function render(ctx) {
       checkBtn.textContent = S.index === S.questions.length - 1 ? '看结果' : '继续';
       checkBtn.classList.add('btn--accent');
     } else {
-      checkBtn.textContent = '继续';
+      checkBtn.textContent = S.index === S.questions.length - 1 ? '看结果' : '继续';
       checkBtn.classList.add('btn--accent');
       checkBtn.disabled = false;
     }

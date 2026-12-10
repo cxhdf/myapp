@@ -23,29 +23,43 @@ export async function render(ctx) {
 
   const rate = session.total ? session.correct / session.total : 0;
   const wrong = session.items.filter((item) => !item.ok);
+  const isExam = Boolean(session.exam);
+  const examPassed = Boolean(session.examPassed);
+  const need = session.need ?? Math.ceil(session.total * (session.passRate || 0.9));
   const backTarget = session.unit === 'review' ? '#/review'
     : `#/subject/${session.subject}/${session.term}`;
   const againTarget = session.unit === 'review'
     ? '#/review'
     : `#/quiz/${session.subject}/${session.term}/${session.unit}`;
 
-  const praise = rate >= 0.95 ? '太厉害了，几乎全对！'
-    : rate >= 0.8 ? '很棒，继续保持！'
-      : rate >= 0.6 ? '不错，再练一轮就更稳了'
-        : '没关系，错题会进复习本，多练几次就会了';
+  const praise = isExam
+    ? (examPassed ? '期末考试通过，这一册全部通关！' : `还差 ${Math.max(0, need - session.correct)} 题就通过了`)
+    : rate >= 0.95 ? '太厉害了，几乎全对！'
+      : rate >= 0.8 ? '很棒，继续保持！'
+        : rate >= 0.6 ? '不错，再练一轮就更稳了'
+          : '没关系，错题会进复习本，多练几次就会了';
 
   const root = document.createElement('div');
   root.className = 'stack fade-in';
   root.innerHTML = `
-    ${pageHead('练习结果', { back: backTarget })}
+    ${pageHead(isExam ? '期末成绩' : '练习结果', { back: backTarget })}
 
     <section class="result-hero">
       <p class="small muted">${esc(session.unitName || '本轮练习')}</p>
       <p class="result-hero__score">${session.correct} / ${session.total}</p>
-      <div class="result-hero__stars" aria-label="${session.stars} 颗星">${starsText(session.stars)}</div>
+      ${isExam
+    ? `<p class="bold ${examPassed ? 'text-ok' : 'text-bad'}">正确率 ${Math.round(rate * 100)}% · ${examPassed ? '达到' : '要求'} 90%</p>`
+    : `<div class="result-hero__stars" aria-label="${session.stars} 颗星">${starsText(session.stars)}</div>`}
       <p class="bold">${praise}</p>
       <p class="small muted">用时 ${fmtDuration(session.ms)}${session.bestCombo >= 2 ? ` · 最高连击 ${session.bestCombo}` : ''}</p>
     </section>
+
+    ${isExam ? `<section class="card card--pad ${examPassed ? 'exam-pass' : ''}">
+      <p class="bold">${examPassed ? '🎉 奖励全解锁' : '📌 怎么才能通过'}</p>
+      <p class="small muted">${examPassed
+    ? '这一册的所有单元都点亮成 3 颗星，单元全部解锁，随时可以回来复习或再考一次。'
+    : `正确率达到 90%（${need}/${session.total} 题）就能直接通关本册，所有单元满星。错题已经进了复习本，练完再来考。`}</p>
+    </section>` : ''}
 
     <section class="result-grid">
       <div class="stat"><span class="stat__value">${Math.round(rate * 100)}%</span><span class="stat__label">正确率</span></div>
@@ -64,7 +78,7 @@ export async function render(ctx) {
     </section>` : ''}
 
     <div class="stack">
-      <button class="btn btn--primary btn--lg btn--block" data-act="again">${icon('review', 18)} 再来一轮</button>
+      <button class="btn btn--primary btn--lg btn--block" data-act="again">${icon('review', 18)} ${isExam ? '再考一次' : '再来一轮'}</button>
       <div class="row" style="gap:8px">
         <button class="btn grow" data-nav="#/review">看错题本</button>
         <button class="btn grow" data-nav="${backTarget}">回地图</button>

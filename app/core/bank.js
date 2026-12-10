@@ -128,8 +128,31 @@ export function buildFreeRound({ bank, size = 12, progress = {}, rng = Math.rand
   return shuffle(picked, rng).slice(0, size);
 }
 
-/** 复习：把到期/错题 id 映射成题目 */
-export function roundFromIds(banks, ids, { size = 999, rng = Math.random } = {}) {
+/** 期末考试：整册抽题，每个单元都照顾到 */
+export function buildExamRound({ bank, size = 20, rng = Math.random }) {
+  const byUnit = new Map();
+  for (const question of bank.all) {
+    if (!byUnit.has(question.unit)) byUnit.set(question.unit, []);
+    byUnit.get(question.unit).push(question);
+  }
+  if (!byUnit.size) return [];
+  const unitIds = [...byUnit.keys()];
+  const perUnit = Math.max(1, Math.floor(size / unitIds.length));
+  const picked = [];
+  const used = new Set();
+  for (const unitId of unitIds) {
+    const list = shuffle(byUnit.get(unitId), rng);
+    for (const question of list.slice(0, perUnit)) {
+      picked.push(question);
+      used.add(question.id);
+    }
+  }
+  const rest = shuffle(bank.all.filter((question) => !used.has(question.id)), rng);
+  while (picked.length < size && rest.length) picked.push(rest.pop());
+  return shuffle(picked, rng).slice(0, size);
+}
+
+/** 复习：把到期/错题 id 映射成题目 */export function roundFromIds(banks, ids, { size = 999, rng = Math.random } = {}) {
   const map = new Map();
   for (const bank of banks) {
     for (const question of bank.all) map.set(question.id, question);

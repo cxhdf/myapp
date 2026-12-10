@@ -282,6 +282,26 @@
   color: var(--c-line);
 }
 
+/* 期末考试入口 */
+.exam-card {
+  border: 1px dashed color-mix(in srgb, var(--c-accent) 55%, var(--c-line));
+  background: color-mix(in srgb, var(--c-accent) 7%, var(--c-surface));
+}
+
+.exam-card--passed {
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--c-brand) 55%, var(--c-line));
+  background: color-mix(in srgb, var(--c-brand) 9%, var(--c-surface));
+}
+
+.text-ok {
+  color: var(--c-ok);
+}
+
+.text-bad {
+  color: var(--c-danger);
+}
+
 /* ---------- 答题页 ---------- */
 .quiz {
   display: flex;
