@@ -2,6 +2,7 @@
 
 import { store } from '../store.js';
 import { pageHead, bindNav } from './parts.js';
+import { APP_VERSION, BUILD_NOTE } from '../version.js';
 import { icon, esc, toast, confirmSheet, promptSheet, fmtClock } from '../ui.js';
 
 const AVATARS = ['🐣', '🐼', '🦊', '🐯', '🐨', '🐵', '🐰', '🦄', '🐶', '🐱'];
@@ -103,7 +104,7 @@ export async function render() {
     </section>
 
     <p class="small muted text-center">
-      小步闯关 v1.0 · 离线可用 · 不联网、不上传<br>
+      小步闯关 v${esc(APP_VERSION)} · ${esc(BUILD_NOTE)}<br>
       ${esc(profile.name)} 的进度已保存在本机浏览器
     </p>
     <input type="file" accept="application/json,.json" id="import-file" hidden>

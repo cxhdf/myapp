@@ -59,11 +59,14 @@ export function greeting(now = new Date()) {
   return '晚上好';
 }
 
+/** 绑定所有 data-nav 跳转；兼容 "${'#'}/path" 与 "/path" 两种写法 */
 export function bindNav(root) {
   root.querySelectorAll('[data-nav]').forEach((node) => {
     node.addEventListener('click', (ev) => {
       ev.preventDefault();
-      location.hash = '#' + node.dataset.nav;
+      const target = String(node.dataset.nav || '').trim();
+      if (!target) return;
+      location.hash = target.startsWith('#') ? target : `#${target}`;
     });
   });
 }

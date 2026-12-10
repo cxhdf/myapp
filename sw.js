@@ -1,6 +1,6 @@
 /** Service Worker：预缓存全部静态资源，离线可用。PRECACHE 由 tools/check-static.mjs --fix 生成 */
 
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.1.0';
 const CACHE = `studyquest-${VERSION}`;
 const PRECACHE = [
     "./app/core/bank.js",
@@ -37,6 +37,7 @@ const PRECACHE = [
     "./app/styles/tokens.css",
     "./app/styles/views.css",
     "./app/ui.js",
+    "./app/version.js",
     "./app/views/home.js",
     "./app/views/me.js",
     "./app/views/parts.js",

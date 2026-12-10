@@ -129,12 +129,22 @@ async function registerSW() {
   if (!('serviceWorker' in navigator)) return;
   if (location.protocol !== 'https:' && location.hostname !== '127.0.0.1' && location.hostname !== 'localhost') return;
   try {
-    const reg = await navigator.serviceWorker.register('./sw.js');
+    const reg = await navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' });
+    reg.update().catch(() => {});
+    let reloading = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (reloading) return;
+      if (sessionStorage.getItem('xxd.reloaded')) return;
+      reloading = true;
+      sessionStorage.setItem('xxd.reloaded', '1');
+      location.reload();
+    });
+    setTimeout(() => sessionStorage.removeItem('xxd.reloaded'), 8000);
     reg.addEventListener('updatefound', () => {
       const worker = reg.installing;
       worker?.addEventListener('statechange', () => {
         if (worker.state === 'installed' && navigator.serviceWorker.controller) {
-          toast('已更新到新版本，重新打开即可使用', 3200);
+          toast('正在更新到新版本…', 2600);
         }
       });
     });

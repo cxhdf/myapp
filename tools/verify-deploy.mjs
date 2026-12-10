@@ -36,10 +36,14 @@ for (const item of precache) {
 
 const views = await get(`${base}app/styles/views.css`);
 const stats = await get(`${base}app/views/stats.js`);
+const parts = await get(`${base}app/views/parts.js`);
+const version = await get(`${base}app/version.js`);
 const checks = [
   ['册次标签换行', views.text.includes('flex-wrap: wrap')],
   ['答题页顶部对齐', views.text.includes('justify-content: flex-start')],
   ['统计空状态图标', stats.text.includes("'clock'")],
+  ['导航 # 兼容修复', parts.text.includes("startsWith('#')")],
+  ['版本文件已部署', /APP_VERSION/.test(version.text)],
 ];
 
 for (const [name, pass] of checks) {
