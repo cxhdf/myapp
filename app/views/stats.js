@@ -74,9 +74,9 @@ export async function render() {
 
     <section class="card chart-card">
       <h2>每天做了多少题（今天 ${todayTotal} 题）</h2>
-      <svg class="chart" viewBox="0 0 320 96" role="img" aria-label="每日题量">
+      ${series.some((item) => item.total > 0) ? `<svg class="chart" viewBox="0 0 320 96" role="img" aria-label="每日题量">
         ${bars.map((bar) => `<rect class="chart__bar" x="${bar.x.toFixed(1)}" y="${bar.y.toFixed(1)}" width="${bar.w.toFixed(1)}" height="${bar.h.toFixed(1)}" rx="3"><title>${esc(bar.day)}：${bar.value} 题</title></rect>`).join('')}
-      </svg>
+      </svg>` : emptyState('这几天还没做题', '做完一轮，这里就有柱状图')}
     </section>
 
     <section class="card chart-card">

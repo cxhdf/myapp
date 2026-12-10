@@ -76,10 +76,12 @@
 .subject-card {
   position: relative;
   display: flex;
-  flex-direction: column;
-  gap: 6px;
-  padding: var(--s-4);
-  min-height: 132px;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--s-3);
+  width: 100%;
+  min-height: 96px;
+  padding: var(--s-3) var(--s-4);
   border-radius: var(--r-lg);
   background: var(--c-surface);
   border: 1px solid var(--c-line);
@@ -92,21 +94,26 @@
   transform: scale(.98);
 }
 
-.subject-card--wide {
-  grid-column: span 2;
-}
-
 .subject-card__icon {
   display: grid;
   place-items: center;
-  width: 40px;
-  height: 40px;
+  flex: none;
+  width: 44px;
+  height: 44px;
   border-radius: var(--r-md);
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 800;
 }
 
-.subject-card__title {
+.subject-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.subject-card__name {
   font-size: var(--fs-lg);
   font-weight: 800;
 }
@@ -117,7 +124,8 @@
 }
 
 .subject-card__bar {
-  margin-top: auto;
+  width: 100%;
+  margin-top: 4px;
 }
 
 .subject--chinese { --sub: var(--c-chinese); --sub-soft: var(--c-chinese-soft); }
@@ -165,6 +173,7 @@
   overflow-x: auto;
   padding-bottom: var(--s-2);
   scrollbar-width: none;
+  scroll-padding-inline: 16px;
 }
 
 .term-switch::-webkit-scrollbar {
@@ -318,6 +327,7 @@
   flex: 1;
   display: flex;
   flex-direction: column;
+  justify-content: safe center;
   gap: var(--s-4);
   width: 100%;
   max-width: 640px;
@@ -800,10 +810,13 @@
 }
 
 .setting-row__label {
+  display: block;
   font-weight: 600;
 }
 
 .setting-row__hint {
+  display: block;
+  margin-top: 2px;
   font-size: var(--fs-xs);
   color: var(--c-muted);
 }
@@ -866,8 +879,26 @@
     grid-template-columns: repeat(3, 1fr);
   }
 
-  .subject-card--wide {
-    grid-column: span 3;
+  .subject-card {
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 132px;
+    padding: var(--s-4);
+  }
+
+  .subject-card__name {
+    margin-top: 6px;
+  }
+
+  .subject-card__bar {
+    margin-top: auto;
+  }
+}
+
+/* 手机上三科用整行卡片，点起来更稳，也不会落单 */
+@media (max-width: 759px) {
+  .subject-grid {
+    grid-template-columns: 1fr;
   }
 }
 

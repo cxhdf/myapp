@@ -95,9 +95,11 @@ export async function render() {
         const percent = item.units ? Math.round((item.doneUnits / item.units) * 100) : 0;
         return `<button class="subject-card subject--${item.key}" data-nav="#/subject/${item.key}/${item.term?.id || ''}">
           <span class="subject-card__icon" aria-hidden="true">${meta.icon}</span>
-          <span class="subject-card__title">${meta.name}</span>
-          <span class="subject-card__meta">${item.term ? termLabel(item.term) : '暂无内容'} · 已完成 ${item.doneUnits}/${item.units} 单元</span>
-          <span class="subject-card__bar progress"><span class="progress__bar" style="width:${percent}%"></span></span>
+          <span class="subject-card__body">
+            <span class="subject-card__name">${meta.name}</span>
+            <span class="subject-card__meta">${item.term ? termLabel(item.term) : '暂无内容'} · 已完成 ${item.doneUnits}/${item.units} 单元</span>
+            <span class="subject-card__bar progress"><span class="progress__bar" style="width:${percent}%"></span></span>
+          </span>
         </button>`;
       }).join('')}
     </section>

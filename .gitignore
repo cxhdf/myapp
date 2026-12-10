@@ -3,6 +3,7 @@ node_modules/
 .DS_Store
 Thumbs.db
 .tmp/
+.shots/
 backup-*.json
 .gh/
 .gitconfig-global
