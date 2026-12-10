@@ -61,6 +61,7 @@ pnpm install          # 只装测试用的 jsdom，应用本身零依赖
 node --test --experimental-test-isolation=none "tests/*.test.mjs"
 node tools/check-bank.mjs     # 题库结构与答案校验
 node tools/check-static.mjs   # 资源、PWA、CSP、缓存清单校验
+node tools/verify-deploy.mjs  # 校验线上地址的 50 个资源是否都能打开
 ```
 
 ## 使用方法
