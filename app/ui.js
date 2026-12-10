@@ -142,9 +142,9 @@ export function starsText(count, total = 3) {
   return `<span class="stars">${filled}</span><span class="stars stars--empty">${empty}</span>`;
 }
 
-export function emptyState(title, sub = '') {
+export function emptyState(title, sub = '', iconName = 'sparkle') {
   return `<div class="empty">
-    ${icon('sparkle', 72)}
+    ${icon(iconName, 64)}
     <p class="bold">${esc(title)}</p>
     ${sub ? `<p class="small">${esc(sub)}</p>` : ''}
   </div>`;

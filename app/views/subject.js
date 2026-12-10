@@ -90,11 +90,6 @@ export async function render(ctx) {
   `;
 
   bindNav(root);
-  const activeTerm = root.querySelector('.term-switch__btn[aria-pressed="true"]');
-  if (activeTerm && activeTerm.parentElement) {
-    const wrap = activeTerm.parentElement;
-    wrap.scrollLeft = Math.max(0, activeTerm.offsetLeft - wrap.clientWidth / 2 + activeTerm.offsetWidth / 2);
-  }
   root.querySelectorAll('[data-term]').forEach((btn) => {
     btn.addEventListener('click', () => {
       location.hash = `#/subject/${subject}/${btn.dataset.term}`;

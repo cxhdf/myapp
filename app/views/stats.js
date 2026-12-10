@@ -62,7 +62,7 @@ export async function render() {
 
     <section class="card chart-card">
       <h2>正确率趋势</h2>
-      ${line.empty ? emptyState('还没有练习记录', '做一轮题，这里就有曲线了') : `
+      ${line.empty ? emptyState('还没有练习记录', '做一轮题，这里就有曲线了', 'stats') : `
       <svg class="chart" viewBox="0 0 ${line.width} ${line.height}" role="img" aria-label="最近 ${range} 天正确率">
         ${[0.25, 0.5, 0.75].map((ratio) => `<line class="chart__grid" x1="0" x2="${line.width}" y1="${line.padY + (1 - ratio) * (line.height - line.padY * 2)}" y2="${line.padY + (1 - ratio) * (line.height - line.padY * 2)}"/>`).join('')}
         <path class="chart__area" d="${areaPath(line.points.filter((p) => p.rate !== null && p.total > 0), { height: line.height, padY: line.padY })}"/>
@@ -76,7 +76,7 @@ export async function render() {
       <h2>每天做了多少题（今天 ${todayTotal} 题）</h2>
       ${series.some((item) => item.total > 0) ? `<svg class="chart" viewBox="0 0 320 96" role="img" aria-label="每日题量">
         ${bars.map((bar) => `<rect class="chart__bar" x="${bar.x.toFixed(1)}" y="${bar.y.toFixed(1)}" width="${bar.w.toFixed(1)}" height="${bar.h.toFixed(1)}" rx="3"><title>${esc(bar.day)}：${bar.value} 题</title></rect>`).join('')}
-      </svg>` : emptyState('这几天还没做题', '做完一轮，这里就有柱状图')}
+      </svg>` : emptyState('这几天还没做题', '做完一轮，这里就有柱状图', 'clock')}
     </section>
 
     <section class="card chart-card">
