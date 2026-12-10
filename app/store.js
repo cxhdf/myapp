@@ -162,6 +162,7 @@ export function migrate(raw) {
         dueAt: Number(entry.dueAt) || 0,
         lastAt: Number(entry.lastAt) || 0,
         mastered: Boolean(entry.mastered),
+        ...(typeof entry.subject === 'string' && entry.subject ? { subject: entry.subject } : {}),
       };
     }
     next.history = (profile.history || [])

@@ -1,7 +1,7 @@
 /** 复习页：今日到期队列 + 错题本（可标记掌握、删除） */
 
 import { store } from '../store.js';
-import { loadIndex, loadBank } from '../core/bank.js';
+import { loadIndex, loadBank, termsNeeded } from '../core/bank.js';
 import { dueEntries, wrongEntries, boxLabel } from '../core/srs.js';
 import { setPendingReview } from '../core/session.js';
 import { icon, esc, toast, emptyState } from '../ui.js';
@@ -21,7 +21,9 @@ export async function render() {
     return errorCard(err.message);
   }
 
-  const banks = await Promise.all(index.terms.map((term) => loadBank(term).catch(() => null)));
+  const banks = await Promise.all(
+    termsNeeded(index, profile.progress).map((term) => loadBank(term).catch(() => null)),
+  );
   const questionMap = new Map();
   const subjectOf = new Map();
   for (const bank of banks.filter(Boolean)) {
@@ -29,6 +31,9 @@ export async function render() {
       questionMap.set(question.id, question);
       subjectOf.set(question.id, bank.subject);
     }
+  }
+  for (const [qid, entry] of Object.entries(profile.progress)) {
+    if (entry.subject && !subjectOf.has(qid)) subjectOf.set(qid, entry.subject);
   }
 
   const due = dueEntries(profile.progress).filter((item) => questionMap.has(item.qid));

@@ -91,6 +91,11 @@ domTest('首页渲染出今日目标与三科入口', async () => {
   assert.match(text, /英语/);
   assert.equal(node.querySelectorAll('.subject-card').length, 3);
   assert.ok(node.querySelector('.goal-ring svg'), '目标环应该渲染出 SVG');
+  assert.equal(
+    node.querySelector('.continue-card').dataset.nav,
+    '#/subject/chinese/chinese-g3t1',
+    '新用户应该从三年级上册开始',
+  );
 });
 
 domTest('科目页渲染出八个单元，只有第一关开放', async () => {

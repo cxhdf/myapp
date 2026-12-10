@@ -284,7 +284,9 @@ export async function render(ctx) {
   function recordAnswer(question, ok) {
     store.update((state) => {
       const profile2 = state.profiles.find((p) => p.id === state.activeProfileId) || state.profiles[0];
-      profile2.progress[question.id] = recordReview(profile2.progress[question.id], ok, Date.now());
+      const entry = recordReview(profile2.progress[question.id], ok, Date.now());
+      if (question.subject) entry.subject = question.subject;
+      profile2.progress[question.id] = entry;
     });
   }
 

@@ -54,7 +54,7 @@ export async function render() {
     : '开始今天的练习';
   const continueSub = last && lastTerm
     ? `上次练到 ${last.unitName || '这一单元'}`
-    : '从第一个单元开始，8 题一组';
+    : `${termLabel(subjects[0]?.term)} · 从第一单元开始，10 题一组`;
 
   const root = document.createElement('div');
   root.className = 'stack fade-in';

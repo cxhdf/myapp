@@ -40,7 +40,10 @@ export async function loadBank(term) {
   const generated = expandBank(bank);
   bank.all = [...bank.questions, ...generated];
   const map = new Map();
-  for (const question of bank.all) map.set(question.id, question);
+  for (const question of bank.all) {
+    question.subject = bank.subject;
+    map.set(question.id, question);
+  }
   bank.byId = map;
   bankCache.set(key, bank);
   return bank;
@@ -62,6 +65,20 @@ export function termsFor(index, subject, { edition = null } = {}) {
 
 export function unitQuestions(bank, unitId) {
   return bank.all.filter((question) => question.unit === unitId);
+}
+
+/** 只挑出进度里出现过的科目对应的册次，避免每次复习都下载全部题库 */
+export function termsNeeded(index, progress = {}) {
+  const entries = Object.values(progress || {});
+  if (!entries.length) return [];
+  const subjects = new Set();
+  let unknown = false;
+  for (const entry of entries) {
+    if (entry && typeof entry.subject === 'string' && entry.subject) subjects.add(entry.subject);
+    else unknown = true;
+  }
+  if (unknown) return index.terms;
+  return index.terms.filter((term) => subjects.has(term.subject));
 }
 
 export function questionsByIds(bank, ids = []) {

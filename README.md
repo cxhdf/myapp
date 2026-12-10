@@ -122,7 +122,7 @@ app/       main.js router.js store.js ui.js
            views/  home subject quiz result review stats me parts
            data/   index.json + 16 个题库文件
            styles/ tokens base views
-tests/     86 个测试（含 jsdom 页面渲染测试）
+tests/     94 个测试（含 jsdom 页面渲染测试）
 tools/     serve.mjs  check-bank.mjs  check-static.mjs  make-icons.py
 PRD.md     开发计划.md
 ```

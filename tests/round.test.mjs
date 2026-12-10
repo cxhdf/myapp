@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { buildRound, buildFreeRound, unitQuestions, roundFromIds } from '../app/core/bank.js';
+import { buildRound, buildFreeRound, unitQuestions, roundFromIds, termsNeeded } from '../app/core/bank.js';
 
 function fakeBank() {
   const units = ['u1', 'u2', 'u3'].map((id) => ({ id, title: id }));
@@ -70,4 +70,26 @@ test('按 id 组复习题，跨册也能找到', () => {
 test('不存在的 id 被忽略', () => {
   const round = roundFromIds([fakeBank()], ['nope']);
   assert.equal(round.length, 0);
+});
+
+test('复习只加载用到科目的册次', () => {
+  const index = {
+    terms: [
+      { id: 'chinese-g1t1', subject: 'chinese' },
+      { id: 'chinese-g2t1', subject: 'chinese' },
+      { id: 'math-g1t1', subject: 'math' },
+      { id: 'english-pep-g3t1', subject: 'english' },
+    ],
+  };
+  const progress = {
+    a: { subject: 'math' },
+    b: { subject: 'math' },
+  };
+  assert.deepEqual(termsNeeded(index, progress).map((t) => t.id), ['math-g1t1']);
+  assert.equal(termsNeeded(index, {}).length, 0);
+});
+
+test('进度里缺少科目时退回加载全部册次', () => {
+  const index = { terms: [{ id: 'a', subject: 'chinese' }, { id: 'b', subject: 'math' }] };
+  assert.equal(termsNeeded(index, { x: { seen: 1 } }).length, 2);
 });

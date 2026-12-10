@@ -21,16 +21,24 @@ export async function render() {
   } catch (err) {
     return errorCard(err.message);
   }
-  const banks = await Promise.all(index.terms.map((term) => loadBank(term).catch(() => null)));
-  const subjectOf = new Map();
-  for (const bank of banks.filter(Boolean)) {
-    for (const question of bank.all) subjectOf.set(question.id, bank.subject);
+
+  // 旧数据没有记录科目时，才需要加载题库反查；新数据直接用存下来的科目
+  const progress = profile.progress;
+  const needsLookup = Object.values(progress).some((entry) => !entry?.subject);
+  let lookup = null;
+  if (needsLookup) {
+    const banks = await Promise.all(index.terms.map((term) => loadBank(term).catch(() => null)));
+    lookup = new Map();
+    for (const bank of banks.filter(Boolean)) {
+      for (const question of bank.all) lookup.set(question.id, bank.subject);
+    }
   }
+  const subjectOf = (qid) => progress[qid]?.subject || lookup?.get(qid);
 
   const series = dailySeries(history, range);
   const line = linePoints(series, { width: 320, height: 140 });
   const bars = barRects(series.map((item) => ({ value: item.total, day: item.day })), { width: 320, height: 96 });
-  const breakdown = subjectBreakdown(profile.progress, (qid) => subjectOf.get(qid));
+  const breakdown = subjectBreakdown(progress, subjectOf);
   const accuracy = overallAccuracy(history);
   const minutes = totalMinutes(history);
   const activeDays = activeDayCount(history);
