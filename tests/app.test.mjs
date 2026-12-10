@@ -136,6 +136,21 @@ domTest('考试模式抽 20 题且没有生命值', async () => {
   quiz.leave();
 });
 
+domTest('考试通过后科目页全部单元满星解锁', async () => {
+  const { store } = await import('../app/store.js');
+  store.recordExam('math-g3t1', { correct: 19, total: 20 });
+  const subject = await import('../app/views/subject.js');
+  const node = await subject.render(ctx({ subject: 'math', term: 'math-g3t1' }));
+  const units = [...node.querySelectorAll('.unit-node')];
+  assert.equal(units.length, 9);
+  assert.equal(units.filter((unit) => unit.getAttribute('aria-disabled') === 'true').length, 0, '全部解锁');
+  assert.match(node.textContent, /本册已全通关/);
+  assert.match(node.textContent, /期末考试已通过/);
+  const firstStars = units[0].querySelector('.stars').textContent;
+  assert.equal(firstStars, '★★★', '每个单元都是 3 星');
+  store.update((state) => { delete state.profiles[0].exams['math-g3t1']; });
+});
+
 domTest('考试结果页显示通过奖励', async () => {
   const { setLastSession } = await import('../app/core/session.js');
   setLastSession({
