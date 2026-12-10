@@ -1,0 +1,37 @@
+{
+  "id": "english-pep-g6t1",
+  "subject": "english",
+  "grade": 6,
+  "term": 1,
+  "edition": "pep",
+  "editionName": "人教版 PEP",
+  "units": [
+    { "id": "u1", "title": "Unit 1 How can I get there?", "focus": "问路与方位" },
+    { "id": "u2", "title": "Unit 2 Ways to go to school", "focus": "交通方式与交通规则" },
+    { "id": "u3", "title": "Unit 3 My weekend plan", "focus": "周末计划与将来时" },
+    { "id": "u4", "title": "Unit 4 I have a pen pal", "focus": "爱好与第三人称单数" },
+    { "id": "u5", "title": "Unit 5 What does he do?", "focus": "职业" },
+    { "id": "u6", "title": "Unit 6 How do you feel?", "focus": "情绪与建议" }
+  ],
+  "questions": [
+    { "id": "en-pep-6a-u1-01", "unit": "u1", "skill": "问路", "type": "single", "stem": "「在电影院左转」应说：", "options": ["Turn left at the cinema.", "Turn right at the cinema.", "Go straight at the cinema."], "answer": ["Turn left at the cinema."], "explain": "left 左，right 右，go straight 直走。", "difficulty": 2 },
+    { "id": "en-pep-6a-u1-02", "unit": "u1", "skill": "听力", "type": "listen", "audio": "Go straight and turn right at the hospital.", "stem": "听一听，选出你听到的地点", "options": ["hospital", "cinema", "museum"], "answer": ["hospital"], "explain": "录音说 hospital（医院）。", "difficulty": 2 },
+    { "id": "en-pep-6a-u1-03", "unit": "u1", "skill": "方位介词", "type": "fill", "input": "letters", "stem": "补全句子：The museum is next ___ the library.（在……旁边）", "answer": ["to"], "explain": "next to 表示「紧挨着、在……旁边」。", "difficulty": 2 },
+    { "id": "en-pep-6a-u2-01", "unit": "u2", "skill": "交通方式", "type": "single", "stem": "「我通常骑自行车上学」应说：", "options": ["I usually go to school by bike.", "I usually go to school by bus.", "I usually go to school on foot."], "answer": ["I usually go to school by bike."], "explain": "by bike 骑自行车，by bus 乘公共汽车，on foot 步行。", "difficulty": 1 },
+    { "id": "en-pep-6a-u2-02", "unit": "u2", "skill": "听力", "type": "listen", "audio": "I go to school by subway every day.", "stem": "听一听，选出你听到的交通方式", "options": ["subway", "taxi", "ship"], "answer": ["subway"], "explain": "录音说 by subway（乘地铁）。", "difficulty": 2 },
+    { "id": "en-pep-6a-u2-03", "unit": "u2", "skill": "交通方式", "type": "match", "stem": "把交通方式和中文配起来", "pairs": [["by bus", "乘公共汽车"], ["by plane", "乘飞机"], ["on foot", "步行"]], "answer": ["by bus→乘公共汽车", "by plane→乘飞机", "on foot→步行"], "explain": "by 加交通工具表示乘坐方式，on foot 是步行。", "difficulty": 1 },
+    { "id": "en-pep-6a-u3-01", "unit": "u3", "skill": "将来时", "type": "single", "stem": "「这个周末你打算做什么？」应说：", "options": ["What are you going to do this weekend?", "What did you do this weekend?", "What do you do this weekend?"], "answer": ["What are you going to do this weekend?"], "explain": "be going to 表示打算，疑问句把 are 提到 you 前面。", "difficulty": 2 },
+    { "id": "en-pep-6a-u3-02", "unit": "u3", "skill": "听力", "type": "listen", "audio": "I am going to visit my grandparents tomorrow.", "stem": "听一听，选出你听到的活动", "options": ["visit my grandparents", "see a film", "take a trip"], "answer": ["visit my grandparents"], "explain": "录音说 visit my grandparents（看望祖父母）。", "difficulty": 2 },
+    { "id": "en-pep-6a-u3-03", "unit": "u3", "skill": "将来时", "type": "fill", "input": "text", "stem": "补全句子：This weekend I am going to ___ ___.（看电影）", "answer": ["see a film"], "explain": "see a film 看电影，也可以说 see a movie。", "difficulty": 2 },
+    { "id": "en-pep-6a-u4-01", "unit": "u4", "skill": "第三人称单数", "type": "single", "stem": "He ___ reading stories.（他喜欢读故事）", "options": ["likes", "like", "liking"], "answer": ["likes"], "explain": "主语 he 是第三人称单数，动词 like 要加 s。", "difficulty": 2 },
+    { "id": "en-pep-6a-u4-02", "unit": "u4", "skill": "听力", "type": "listen", "audio": "My pen pal lives in Australia and likes dancing.", "stem": "听一听，选出你听到的国家", "options": ["Australia", "Canada", "Germany"], "answer": ["Australia"], "explain": "录音说 Australia（澳大利亚）。", "difficulty": 2 },
+    { "id": "en-pep-6a-u4-03", "unit": "u4", "skill": "一般疑问句", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["Does", "he", "live", "in", "China", "?"], "answer": ["Does", "he", "live", "in", "China", "?"], "explain": "Does he live in China? 他住在中国吗？", "difficulty": 2 },
+    { "id": "en-pep-6a-u5-01", "unit": "u5", "skill": "职业", "type": "single", "stem": "「警察」的英文是：", "options": ["police officer", "pilot", "coach"], "answer": ["police officer"], "explain": "police officer 警察，pilot 飞行员，coach 教练。", "difficulty": 1 },
+    { "id": "en-pep-6a-u5-02", "unit": "u5", "skill": "听力", "type": "listen", "audio": "My mother is a head teacher.", "stem": "听一听，选出你听到的职业", "options": ["head teacher", "factory worker", "doctor"], "answer": ["head teacher"], "explain": "录音说 head teacher（校长）。", "difficulty": 2 },
+    { "id": "en-pep-6a-u5-03", "unit": "u5", "skill": "职业", "type": "fill", "input": "letters", "stem": "补全句子：She works in a hospital. She is a ___.（护士）", "answer": ["nurse"], "explain": "nurse 护士，一般在医院工作。", "difficulty": 2 },
+    { "id": "en-pep-6a-u6-01", "unit": "u6", "skill": "提建议", "type": "single", "stem": "朋友生病了，你应该说：", "options": ["You should see a doctor.", "You should run fast.", "You should eat more ice cream."], "answer": ["You should see a doctor."], "explain": "should 表示建议，生病了应该去看医生。", "difficulty": 2 },
+    { "id": "en-pep-6a-u6-02", "unit": "u6", "skill": "听力", "type": "listen", "audio": "I am angry. I should take a deep breath.", "stem": "听一听，选出你听到的情绪", "options": ["angry", "sad", "worried"], "answer": ["angry"], "explain": "录音说 angry（生气的）。", "difficulty": 2 },
+    { "id": "en-pep-6a-u6-03", "unit": "u6", "skill": "情绪", "type": "match", "stem": "把情绪和中文配起来", "pairs": [["happy", "高兴的"], ["sad", "难过的"], ["worried", "担心的"]], "answer": ["happy→高兴的", "sad→难过的", "worried→担心的"], "explain": "happy 高兴的，sad 难过的，worried 担心的。", "difficulty": 1 }
+  ],
+  "templates": []
+}

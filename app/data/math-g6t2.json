@@ -1,0 +1,37 @@
+{
+  "id": "math-g6t2",
+  "subject": "math",
+  "grade": 6,
+  "term": 2,
+  "edition": "人教",
+  "units": [
+    { "id": "u1", "title": "第一单元 负数", "focus": "正负数与数轴" },
+    { "id": "u2", "title": "第二单元 百分数（二）", "focus": "折扣、成数、税率、利率" },
+    { "id": "u3", "title": "第三单元 圆柱与圆锥", "focus": "表面积与体积" },
+    { "id": "u4", "title": "第四单元 比例", "focus": "比例的意义与基本性质" },
+    { "id": "u5", "title": "第五单元 数学广角——鸽巢问题", "focus": "抽屉原理" },
+    { "id": "u6", "title": "第六单元 整理和复习", "focus": "小学阶段综合" }
+  ],
+  "questions": [
+    { "id": "math-g6t2-u1-s1", "unit": "u1", "skill": "负数", "type": "single", "stem": "零下 5 摄氏度记作：", "options": ["-5℃", "5℃", "+5℃"], "answer": ["-5℃"], "explain": "零下用负数表示，记作 -5℃。", "difficulty": 1 },
+    { "id": "math-g6t2-u1-s2", "unit": "u1", "skill": "数轴", "type": "single", "stem": "在数轴上，-3 在 -1 的：", "options": ["左边", "右边", "同一个点"], "answer": ["左边"], "explain": "数轴上越往左数越小，-3 < -1。", "difficulty": 2 },
+    { "id": "math-g6t2-u2-s1", "unit": "u2", "skill": "折扣", "type": "fill", "input": "number", "stem": "一件衣服原价 200 元，打八折出售，现价多少元？", "answer": ["160"], "explain": "八折就是原价的 80%：200 × 80% = 160（元）。", "difficulty": 2 },
+    { "id": "math-g6t2-u2-s2", "unit": "u2", "skill": "税率", "type": "fill", "input": "number", "stem": "收入 5000 元，按 3% 缴税，应纳税多少元？", "answer": ["150"], "explain": "5000 × 3% = 150（元）。", "difficulty": 3 },
+    { "id": "math-g6t2-u3-s1", "unit": "u3", "skill": "圆柱体积", "type": "fill", "input": "number", "stem": "底面半径 2 分米、高 5 分米的圆柱，体积是多少立方分米？（π 取 3.14）", "answer": ["62.8"], "explain": "V = πr²h = 3.14 × 4 × 5 = 62.8（立方分米）", "difficulty": 3 },
+    { "id": "math-g6t2-u3-s2", "unit": "u3", "skill": "圆锥体积", "type": "single", "stem": "等底等高的圆锥体积是圆柱体积的：", "options": ["1/3", "1/2", "3 倍"], "answer": ["1/3"], "explain": "圆锥体积 = 底面积 × 高 ÷ 3。", "difficulty": 2 },
+    { "id": "math-g6t2-u4-s1", "unit": "u4", "skill": "比例", "type": "fill", "input": "number", "stem": "3 : 4 = 9 : ?，? 是多少？", "answer": ["12"], "explain": "前项扩大 3 倍，后项也扩大 3 倍：4 × 3 = 12。", "difficulty": 2 },
+    { "id": "math-g6t2-u4-s2", "unit": "u4", "skill": "比例尺", "type": "fill", "input": "number", "stem": "比例尺 1 : 1000，图上 3 厘米表示实际多少厘米？", "answer": ["3000"], "explain": "实际距离 = 图上距离 × 1000 = 3000 厘米。", "difficulty": 3 },
+    { "id": "math-g6t2-u5-s1", "unit": "u5", "skill": "鸽巢问题", "type": "fill", "input": "number", "stem": "把 5 个苹果放进 4 个抽屉，至少有一个抽屉放几个？", "answer": ["2"], "explain": "5 ÷ 4 = 1 余 1，所以至少有一个抽屉放 2 个。", "difficulty": 3 },
+    { "id": "math-g6t2-u6-s1", "unit": "u6", "skill": "综合", "type": "fill", "input": "number", "stem": "一个数的 1/4 是 12，这个数是多少？", "answer": ["48"], "explain": "12 ÷ 1/4 = 12 × 4 = 48。", "difficulty": 2 },
+    { "id": "math-g6t2-u6-s2", "unit": "u6", "skill": "综合", "type": "single", "stem": "把 0.75 化成最简分数是：", "options": ["3/4", "75/100", "3/5"], "answer": ["3/4"], "explain": "0.75 = 75/100 = 3/4。", "difficulty": 2 }
+  ],
+  "templates": [
+    { "id": "t-u1", "unit": "u1", "skill": "正负数比较", "gen": "compare", "count": 6, "params": { "min": 1, "max": 50 }, "difficulty": 2 },
+    { "id": "t-u2", "unit": "u2", "skill": "百分数应用", "gen": "unit", "count": 6, "params": { "pairs": [["元", "角", 10]] }, "difficulty": 2 },
+    { "id": "t-u3", "unit": "u3", "skill": "圆柱计算", "gen": "arith", "count": 6, "params": { "op": "×", "factorMin": 2, "factorMax": 12 }, "difficulty": 3 },
+    { "id": "t-u4", "unit": "u4", "skill": "比例", "gen": "multiple", "count": 6, "params": { "maxBase": 9, "maxTimes": 9 }, "difficulty": 2 },
+    { "id": "t-u5", "unit": "u5", "skill": "抽屉原理", "gen": "missing", "count": 5, "params": { "max": 50 }, "difficulty": 3 },
+    { "id": "t-u6", "unit": "u6", "skill": "综合计算", "gen": "arith", "count": 8, "params": { "op": "+", "min": 100, "max": 900 }, "difficulty": 3 },
+    { "id": "t-w1", "unit": "u2", "skill": "折扣应用", "gen": "word", "count": 6, "params": { "variant": "buy" }, "difficulty": 3 }
+  ]
+}

@@ -1,6 +1,6 @@
 /** 判分：按题型给出是否答对，以及标准答案与用户答案的可读文本 */
 
-import { isSameAnswer, normalizeAnswer, sameNumber } from './text.js';
+import { isSameAnswer, isSameAnswerLoose, normalizeAnswer, sameNumber } from './text.js';
 
 export const TYPES = ['single', 'multi', 'judge', 'fill', 'order', 'match', 'listen'];
 
@@ -59,7 +59,7 @@ export function judge(question, response = {}) {
       const expected = question.answer || [];
       const ok = question.input === 'number'
         ? expected.some((item) => sameNumber(text, item))
-        : expected.some((item) => isSameAnswer(text, item));
+        : expected.some((item) => isSameAnswerLoose(text, item));
       return { ok, expected: answerText(question), given: text.trim() || '未作答' };
     }
     case 'order': {

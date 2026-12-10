@@ -60,7 +60,13 @@ export function runBankChecks() {
   const allIds = new Set();
 
   for (const term of index.terms) {
-    const bank = readJSON(join(ROOT, term.file));
+    let bank;
+    try {
+      bank = readJSON(join(ROOT, term.file));
+    } catch (err) {
+      errors.push(`${term.id}：题库文件读不到（${term.file}）：${err.code || err.message}`);
+      continue;
+    }
     const where = term.id;
     if (bank.subject !== term.subject) errors.push(`${where}：subject 不一致`);
     if (bank.grade !== term.grade) errors.push(`${where}：grade 不一致`);

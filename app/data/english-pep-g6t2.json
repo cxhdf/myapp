@@ -1,0 +1,37 @@
+{
+  "id": "english-pep-g6t2",
+  "subject": "english",
+  "grade": 6,
+  "term": 2,
+  "edition": "pep",
+  "editionName": "人教版 PEP",
+  "units": [
+    { "id": "u1", "title": "Unit 1 How tall are you?", "focus": "身高体重与比较级" },
+    { "id": "u2", "title": "Unit 2 Last weekend", "focus": "上周末活动与一般过去时" },
+    { "id": "u3", "title": "Unit 3 Where did you go?", "focus": "假期旅行与过去时" },
+    { "id": "u4", "title": "Unit 4 Then and now", "focus": "过去与现在的对比" },
+    { "id": "u5", "title": "Recycle 1 复习", "focus": "综合复习：日常与出行" },
+    { "id": "u6", "title": "Recycle 2 复习", "focus": "综合复习：比较级与毕业话题" }
+  ],
+  "questions": [
+    { "id": "en-pep-6b-u1-01", "unit": "u1", "skill": "身高", "type": "single", "stem": "「你有多高？」应说：", "options": ["How tall are you?", "How heavy are you?", "How old are you?"], "answer": ["How tall are you?"], "explain": "How tall 问身高，How heavy 问体重，How old 问年龄。", "difficulty": 1 },
+    { "id": "en-pep-6b-u1-02", "unit": "u1", "skill": "听力", "type": "listen", "audio": "I am 1.65 metres tall. My brother is taller than me.", "stem": "听一听，选出你听到的身高", "options": ["1.65 metres", "1.56 metres", "1.75 metres"], "answer": ["1.65 metres"], "explain": "录音说 1.65 metres（1.65 米）。", "difficulty": 2 },
+    { "id": "en-pep-6b-u1-03", "unit": "u1", "skill": "比较级", "type": "fill", "input": "letters", "stem": "补全句子：An elephant is ___ than a monkey.（更重）", "answer": ["heavier"], "explain": "heavy 变比较级要把 y 改成 i 再加 er，即 heavier。", "difficulty": 3 },
+    { "id": "en-pep-6b-u2-01", "unit": "u2", "skill": "一般过去时", "type": "single", "stem": "「上周六我看了一场电影」应说：", "options": ["I saw a film last Saturday.", "I see a film last Saturday.", "I am going to see a film last Saturday."], "answer": ["I saw a film last Saturday."], "explain": "last Saturday 是过去时间，动词要用过去式 saw。", "difficulty": 2 },
+    { "id": "en-pep-6b-u2-02", "unit": "u2", "skill": "听力", "type": "listen", "audio": "I stayed at home and washed my clothes last Sunday.", "stem": "听一听，选出你听到的活动", "options": ["washed my clothes", "cleaned my room", "drank tea"], "answer": ["washed my clothes"], "explain": "录音说 washed my clothes（洗衣服）。", "difficulty": 2 },
+    { "id": "en-pep-6b-u2-03", "unit": "u2", "skill": "动词过去式", "type": "match", "stem": "把动词原形和过去式配起来", "pairs": [["see", "saw"], ["wash", "washed"], ["drink", "drank"]], "answer": ["see→saw", "wash→washed", "drink→drank"], "explain": "see 的过去式是 saw，wash 直接加 ed，drink 的过去式是 drank。", "difficulty": 2 },
+    { "id": "en-pep-6b-u3-01", "unit": "u3", "skill": "一般过去时", "type": "single", "stem": "「你去哪儿了？」应说：", "options": ["Where did you go?", "Where do you go?", "Where are you going?"], "answer": ["Where did you go?"], "explain": "问过去去了哪里，用 Where did you go? 提问。", "difficulty": 2 },
+    { "id": "en-pep-6b-u3-02", "unit": "u3", "skill": "听力", "type": "listen", "audio": "I went to Xinjiang by train and rode a horse.", "stem": "听一听，选出你听到的地点", "options": ["Xinjiang", "Hainan", "Beijing"], "answer": ["Xinjiang"], "explain": "录音说 Xinjiang（新疆）。", "difficulty": 2 },
+    { "id": "en-pep-6b-u3-03", "unit": "u3", "skill": "一般过去时", "type": "fill", "input": "text", "stem": "补全句子：I went to the park and ___ ___.（骑自行车）", "answer": ["rode a bike"], "explain": "ride a bike 的过去式是 rode a bike。", "difficulty": 3 },
+    { "id": "en-pep-6b-u4-01", "unit": "u4", "skill": "过去时", "type": "single", "stem": "「以前这里有一所学校」应说：", "options": ["There was a school here before.", "There is a school here before.", "There were a school here before."], "answer": ["There was a school here before."], "explain": "before 表示以前，a school 是单数，要用 There was。", "difficulty": 2 },
+    { "id": "en-pep-6b-u4-02", "unit": "u4", "skill": "听力", "type": "listen", "audio": "Before, I could not ride a bike. Now I can.", "stem": "听一听，选出你听到的句子", "options": ["Before, I could not ride a bike. Now I can.", "Before, I could ride a bike. Now I can't.", "Before, I could not swim. Now I can."], "answer": ["Before, I could not ride a bike. Now I can."], "explain": "录音说 Before, I could not ride a bike. Now I can.（以前我不会骑车，现在会了。）", "difficulty": 3 },
+    { "id": "en-pep-6b-u4-03", "unit": "u4", "skill": "过去时", "type": "fill", "input": "letters", "stem": "补全句子：Before, there ___ a small shop here.（有，单数）", "answer": ["was"], "explain": "there be 句型的过去时，单数用 was。", "difficulty": 2 },
+    { "id": "en-pep-6b-u5-01", "unit": "u5", "skill": "一般过去时", "type": "single", "stem": "「你昨天做了什么？」应说：", "options": ["What did you do yesterday?", "What do you do yesterday?", "What are you doing yesterday?"], "answer": ["What did you do yesterday?"], "explain": "yesterday 是过去时间，疑问句用 did 加动词原形。", "difficulty": 2 },
+    { "id": "en-pep-6b-u5-02", "unit": "u5", "skill": "听力", "type": "listen", "audio": "I usually get up at seven and go to school by bus.", "stem": "听一听，选出你听到的交通方式", "options": ["by bus", "by bike", "on foot"], "answer": ["by bus"], "explain": "录音说 by bus（乘公共汽车）。", "difficulty": 2 },
+    { "id": "en-pep-6b-u5-03", "unit": "u5", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["What", "did", "you", "do", "last", "weekend", "?"], "answer": ["What", "did", "you", "do", "last", "weekend", "?"], "explain": "What did you do last weekend? 你上周末做了什么？", "difficulty": 2 },
+    { "id": "en-pep-6b-u6-01", "unit": "u6", "skill": "比较级", "type": "single", "stem": "「我现在比以前高」应说：", "options": ["I am taller than before.", "I was taller than before.", "I am tall than before."], "answer": ["I am taller than before."], "explain": "说现在的情况用 am，比较级用 taller。", "difficulty": 2 },
+    { "id": "en-pep-6b-u6-02", "unit": "u6", "skill": "听力", "type": "listen", "audio": "Last summer holiday, I went to Sanya with my parents.", "stem": "听一听，选出你听到的时间", "options": ["last summer holiday", "last winter holiday", "this summer holiday"], "answer": ["last summer holiday"], "explain": "录音说 last summer holiday（去年暑假）。", "difficulty": 2 },
+    { "id": "en-pep-6b-u6-03", "unit": "u6", "skill": "词汇", "type": "match", "stem": "把英文和中文配起来", "pairs": [["graduate", "毕业"], ["middle school", "中学"], ["summer holiday", "暑假"]], "answer": ["graduate→毕业", "middle school→中学", "summer holiday→暑假"], "explain": "graduate 毕业，middle school 中学，summer holiday 暑假。", "difficulty": 1 }
+  ],
+  "templates": []
+}

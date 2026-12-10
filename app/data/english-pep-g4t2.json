@@ -1,0 +1,37 @@
+{
+  "id": "english-pep-g4t2",
+  "subject": "english",
+  "grade": 4,
+  "term": 2,
+  "edition": "pep",
+  "editionName": "人教版 PEP",
+  "units": [
+    { "id": "u1", "title": "Unit 1 My school", "focus": "学校场所与楼层" },
+    { "id": "u2", "title": "Unit 2 What time is it", "focus": "时间与作息安排" },
+    { "id": "u3", "title": "Unit 3 Weather", "focus": "天气与温度" },
+    { "id": "u4", "title": "Unit 4 At the farm", "focus": "农场动物与蔬菜" },
+    { "id": "u5", "title": "Unit 5 My clothes", "focus": "衣物与穿戴" },
+    { "id": "u6", "title": "Unit 6 Shopping", "focus": "购物与价格" }
+  ],
+  "questions": [
+    { "id": "en-pep-4b-u1-01", "unit": "u1", "skill": "场所词汇", "type": "single", "stem": "「图书馆」的英文是：", "options": ["library", "playground", "gym"], "answer": ["library"], "explain": "library 图书馆，playground 操场，gym 体育馆。", "difficulty": 1 },
+    { "id": "en-pep-4b-u1-02", "unit": "u1", "skill": "听力", "type": "listen", "audio": "The teachers' office is on the second floor.", "stem": "听一听，选出你听到的地点", "options": ["teachers' office", "art room", "music room"], "answer": ["teachers' office"], "explain": "录音说 teachers' office（教师办公室）。", "difficulty": 2 },
+    { "id": "en-pep-4b-u1-03", "unit": "u1", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["Is", "this", "the", "library", "?"], "answer": ["Is", "this", "the", "library", "?"], "explain": "Is this the library? 这是图书馆吗？", "difficulty": 2 },
+    { "id": "en-pep-4b-u2-01", "unit": "u2", "skill": "时间表达", "type": "single", "stem": "「九点半」用英语怎么说：", "options": ["nine thirty", "nine fifteen", "nine forty"], "answer": ["nine thirty"], "explain": "nine thirty 九点半，nine fifteen 九点十五，nine forty 九点四十。", "difficulty": 1 },
+    { "id": "en-pep-4b-u2-02", "unit": "u2", "skill": "听力", "type": "listen", "audio": "It's time for English class.", "stem": "听一听，选出你听到的课程", "options": ["English class", "music class", "PE class"], "answer": ["English class"], "explain": "录音说 English class（英语课）。", "difficulty": 2 },
+    { "id": "en-pep-4b-u2-03", "unit": "u2", "skill": "介词", "type": "fill", "input": "letters", "stem": "补全句子：It's time ___ lunch.（到吃午饭的时间了）", "answer": ["for"], "explain": "It's time for... 表示到做某事的时间了。", "difficulty": 2 },
+    { "id": "en-pep-4b-u3-01", "unit": "u3", "skill": "天气词汇", "type": "single", "stem": "「下雨的」的英文是：", "options": ["rainy", "sunny", "windy"], "answer": ["rainy"], "explain": "rainy 下雨的，sunny 晴朗的，windy 有风的。", "difficulty": 1 },
+    { "id": "en-pep-4b-u3-02", "unit": "u3", "skill": "听力", "type": "listen", "audio": "It's cold and snowy in Harbin.", "stem": "听一听，选出你听到的天气", "options": ["cold and snowy", "warm and sunny", "cool and windy"], "answer": ["cold and snowy"], "explain": "录音说 cold and snowy（寒冷又下雪）。", "difficulty": 2 },
+    { "id": "en-pep-4b-u3-03", "unit": "u3", "skill": "天气词汇", "type": "match", "stem": "把天气和中文配起来", "pairs": [["cloudy", "多云的"], ["sunny", "晴朗的"], ["windy", "有风的"]], "answer": ["cloudy→多云的", "sunny→晴朗的", "windy→有风的"], "explain": "cloudy 多云的，sunny 晴朗的，windy 有风的。", "difficulty": 1 },
+    { "id": "en-pep-4b-u4-01", "unit": "u4", "skill": "蔬菜词汇", "type": "single", "stem": "「西红柿」的英文是：", "options": ["tomato", "potato", "carrot"], "answer": ["tomato"], "explain": "tomato 西红柿，potato 土豆，carrot 胡萝卜。", "difficulty": 1 },
+    { "id": "en-pep-4b-u4-02", "unit": "u4", "skill": "听力", "type": "listen", "audio": "There are ten horses on the farm.", "stem": "听一听，选出你听到的动物", "options": ["horses", "cows", "sheep"], "answer": ["horses"], "explain": "录音说 horses（马）。", "difficulty": 2 },
+    { "id": "en-pep-4b-u4-03", "unit": "u4", "skill": "指示代词", "type": "fill", "input": "letters", "stem": "补全句子：Are ___ carrots?（这些是胡萝卜吗）", "answer": ["these"], "explain": "these 这些，Are these...? 用来询问近处的多个事物。", "difficulty": 2 },
+    { "id": "en-pep-4b-u5-01", "unit": "u5", "skill": "衣物词汇", "type": "single", "stem": "「裙子」的英文是：", "options": ["skirt", "shirt", "shorts"], "answer": ["skirt"], "explain": "skirt 裙子，shirt 衬衫，shorts 短裤。", "difficulty": 1 },
+    { "id": "en-pep-4b-u5-02", "unit": "u5", "skill": "听力", "type": "listen", "audio": "Put on your jacket.", "stem": "听一听，选出你听到的衣物", "options": ["jacket", "sweater", "dress"], "answer": ["jacket"], "explain": "录音说 jacket（夹克衫）。", "difficulty": 2 },
+    { "id": "en-pep-4b-u5-03", "unit": "u5", "skill": "衣物词汇", "type": "match", "stem": "把衣物和中文配起来", "pairs": [["socks", "袜子"], ["shoes", "鞋子"], ["hat", "帽子"]], "answer": ["socks→袜子", "shoes→鞋子", "hat→帽子"], "explain": "socks 袜子，shoes 鞋子，hat 帽子。", "difficulty": 1 },
+    { "id": "en-pep-4b-u6-01", "unit": "u6", "skill": "形容词", "type": "single", "stem": "「昂贵的」的英文是：", "options": ["expensive", "cheap", "pretty"], "answer": ["expensive"], "explain": "expensive 昂贵的，cheap 便宜的，pretty 漂亮的。", "difficulty": 1 },
+    { "id": "en-pep-4b-u6-02", "unit": "u6", "skill": "听力", "type": "listen", "audio": "How much is this scarf?", "stem": "听一听，选出你听到的句子", "options": ["How much is this scarf?", "How many scarves?", "How old is this scarf?"], "answer": ["How much is this scarf?"], "explain": "录音说：How much is this scarf?（这条围巾多少钱？）", "difficulty": 2 },
+    { "id": "en-pep-4b-u6-03", "unit": "u6", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["Can", "I", "help", "you", "?"], "answer": ["Can", "I", "help", "you", "?"], "explain": "Can I help you? 需要我帮忙吗？是购物时的常用语。", "difficulty": 2 }
+  ],
+  "templates": []
+}

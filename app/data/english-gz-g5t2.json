@@ -1,0 +1,38 @@
+{
+  "id": "english-gz-g5t2",
+  "subject": "english",
+  "grade": 5,
+  "term": 2,
+  "edition": "gz",
+  "editionName": "广州版（教科版）",
+  "note": "广州版按话题组织模块，具体单元顺序以学校教材为准；词汇与句型与教材话题一致。",
+  "units": [
+    { "id": "u1", "title": "Module 1 Seasons", "focus": "季节与天气" },
+    { "id": "u2", "title": "Module 2 Plans", "focus": "计划与将来时" },
+    { "id": "u3", "title": "Module 3 Invitations", "focus": "邀请与应答" },
+    { "id": "u4", "title": "Module 4 Travel", "focus": "旅行与交通方式" },
+    { "id": "u5", "title": "Module 5 Safety", "focus": "安全与规则" },
+    { "id": "u6", "title": "Module 6 Directions", "focus": "问路与指路" }
+  ],
+  "questions": [
+    { "id": "en-gz-5b-u1-01", "unit": "u1", "skill": "季节词汇", "type": "single", "stem": "「秋天」的英文是：", "options": ["autumn", "spring", "winter"], "answer": ["autumn"], "explain": "autumn 秋天，spring 春天，winter 冬天。", "difficulty": 1 },
+    { "id": "en-gz-5b-u1-02", "unit": "u1", "skill": "听力", "type": "listen", "audio": "My favourite season is autumn.", "stem": "听一听，选出你听到的季节", "options": ["autumn", "spring", "summer"], "answer": ["autumn"], "explain": "录音说 My favourite season is autumn.（我最喜欢的季节是秋天。）", "difficulty": 2 },
+    { "id": "en-gz-5b-u1-03", "unit": "u1", "skill": "季节句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["Which", "season", "do", "you", "like", "best", "?"], "answer": ["Which", "season", "do", "you", "like", "best", "?"], "explain": "Which season do you like best? 你最喜欢哪个季节？", "difficulty": 2 },
+    { "id": "en-gz-5b-u2-01", "unit": "u2", "skill": "将来时", "type": "single", "stem": "We ___ going to have a picnic tomorrow.", "options": ["are", "is", "am"], "answer": ["are"], "explain": "主语 We 是复数，be going to 中要用 are。", "difficulty": 2 },
+    { "id": "en-gz-5b-u2-02", "unit": "u2", "skill": "听力", "type": "listen", "audio": "We are going to visit the museum on Saturday.", "stem": "听一听，他们星期六要去哪里？", "options": ["the museum", "the zoo", "the library"], "answer": ["the museum"], "explain": "录音说 visit the museum（参观博物馆）。", "difficulty": 2 },
+    { "id": "en-gz-5b-u2-03", "unit": "u2", "skill": "将来时", "type": "fill", "input": "letters", "stem": "They ___ (be) going to play football after school.", "answer": ["are"], "explain": "主语 They 是复数，所以用 are going to。", "difficulty": 2 },
+    { "id": "en-gz-5b-u3-01", "unit": "u3", "skill": "邀请应答", "type": "single", "stem": "别人邀请你参加聚会，你想说「我很乐意」，应说：", "options": ["I'd love to.", "I'm sorry.", "You're welcome."], "answer": ["I'd love to."], "explain": "I'd love to. 表示我很乐意；I'm sorry 是抱歉，You're welcome 是不客气。", "difficulty": 2 },
+    { "id": "en-gz-5b-u3-02", "unit": "u3", "skill": "听力", "type": "listen", "audio": "Would you like to come to my birthday party?", "stem": "听一听，对方邀请你参加什么活动？", "options": ["a birthday party", "a school trip", "a football match"], "answer": ["a birthday party"], "explain": "录音说 birthday party（生日聚会）。", "difficulty": 2 },
+    { "id": "en-gz-5b-u3-03", "unit": "u3", "skill": "邀请词汇", "type": "match", "stem": "把单词和中文配起来", "pairs": [["invite", "邀请"], ["party", "聚会"], ["present", "礼物"]], "answer": ["invite→邀请", "party→聚会", "present→礼物"], "explain": "invite 邀请，party 聚会，present 礼物。", "difficulty": 2 },
+    { "id": "en-gz-5b-u4-01", "unit": "u4", "skill": "交通词汇", "type": "single", "stem": "「火车」的英文是：", "options": ["train", "plane", "ship"], "answer": ["train"], "explain": "train 火车，plane 飞机，ship 轮船。", "difficulty": 1 },
+    { "id": "en-gz-5b-u4-02", "unit": "u4", "skill": "听力", "type": "listen", "audio": "We will go to Hainan by plane.", "stem": "听一听，他们将怎样去海南？", "options": ["by plane", "by train", "by ship"], "answer": ["by plane"], "explain": "录音说 by plane（乘飞机）。", "difficulty": 2 },
+    { "id": "en-gz-5b-u4-03", "unit": "u4", "skill": "过去时", "type": "fill", "input": "letters", "stem": "Last summer I ___ (go) to Beijing with my parents.", "answer": ["went"], "explain": "Last summer 表示过去，go 的过去式是 went。", "difficulty": 3 },
+    { "id": "en-gz-5b-u5-01", "unit": "u5", "skill": "安全规则", "type": "single", "stem": "过马路时，我们应该：", "options": ["Wait for the green light.", "Run across the road.", "Play on the road."], "answer": ["Wait for the green light."], "explain": "过马路要等绿灯，不能奔跑或在路上玩耍。", "difficulty": 1 },
+    { "id": "en-gz-5b-u5-02", "unit": "u5", "skill": "听力", "type": "listen", "audio": "Please be careful when you cross the street.", "stem": "听一听，选出你听到的提醒", "options": ["Be careful when you cross the street.", "Be quiet in the library.", "Be careful with the hot water."], "answer": ["Be careful when you cross the street."], "explain": "录音提醒过马路时要小心。", "difficulty": 2 },
+    { "id": "en-gz-5b-u5-03", "unit": "u5", "skill": "安全句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["Don't", "play", "with", "fire", "."], "answer": ["Don't", "play", "with", "fire", "."], "explain": "Don't play with fire. 不要玩火。", "difficulty": 2 },
+    { "id": "en-gz-5b-u6-01", "unit": "u6", "skill": "问路", "type": "single", "stem": "想知道去图书馆怎么走，应问：", "options": ["Excuse me, how can I get to the library?", "How far is the library?", "Where do you live?"], "answer": ["Excuse me, how can I get to the library?"], "explain": "问路时可以说 Excuse me, how can I get to the library?", "difficulty": 2 },
+    { "id": "en-gz-5b-u6-02", "unit": "u6", "skill": "听力", "type": "listen", "audio": "Go straight ahead and turn left at the traffic lights.", "stem": "听一听，选出正确的路线", "options": ["Go straight and turn left at the traffic lights.", "Go straight and turn right at the traffic lights.", "Turn left at the first crossing."], "answer": ["Go straight and turn left at the traffic lights."], "explain": "录音说直走，在红绿灯处左转。", "difficulty": 2 },
+    { "id": "en-gz-5b-u6-03", "unit": "u6", "skill": "指路短语", "type": "match", "stem": "把指路短语和中文配起来", "pairs": [["go straight", "直走"], ["turn left", "左转"], ["traffic lights", "红绿灯"]], "answer": ["go straight→直走", "turn left→左转", "traffic lights→红绿灯"], "explain": "go straight 直走，turn left 左转，traffic lights 红绿灯。", "difficulty": 2 }
+  ],
+  "templates": []
+}

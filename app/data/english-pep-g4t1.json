@@ -1,0 +1,37 @@
+{
+  "id": "english-pep-g4t1",
+  "subject": "english",
+  "grade": 4,
+  "term": 1,
+  "edition": "pep",
+  "editionName": "人教版 PEP",
+  "units": [
+    { "id": "u1", "title": "Unit 1 My classroom", "focus": "教室物品与位置" },
+    { "id": "u2", "title": "Unit 2 My schoolbag", "focus": "书包与学习用品" },
+    { "id": "u3", "title": "Unit 3 My friends", "focus": "朋友的外貌与性格" },
+    { "id": "u4", "title": "Unit 4 My home", "focus": "房间与家中物品" },
+    { "id": "u5", "title": "Unit 5 Dinner's ready", "focus": "晚餐食物与用餐用语" },
+    { "id": "u6", "title": "Unit 6 Meet my family", "focus": "家庭成员与职业" }
+  ],
+  "questions": [
+    { "id": "en-pep-4a-u1-01", "unit": "u1", "skill": "教室词汇", "type": "single", "stem": "「教室」的英文是：", "options": ["classroom", "bedroom", "living room"], "answer": ["classroom"], "explain": "classroom 教室，bedroom 卧室，living room 客厅。", "difficulty": 1 },
+    { "id": "en-pep-4a-u1-02", "unit": "u1", "skill": "听力", "type": "listen", "audio": "Let's clean the classroom.", "stem": "听一听，选出你听到的句子", "options": ["Let's clean the classroom.", "Let's go to the playground.", "Let's read and write."], "answer": ["Let's clean the classroom."], "explain": "录音说：Let's clean the classroom.（我们打扫教室吧。）", "difficulty": 2 },
+    { "id": "en-pep-4a-u1-03", "unit": "u1", "skill": "教室词汇", "type": "match", "stem": "把教室里的物品和中文配起来", "pairs": [["window", "窗户"], ["door", "门"], ["blackboard", "黑板"]], "answer": ["window→窗户", "door→门", "blackboard→黑板"], "explain": "window 窗户，door 门，blackboard 黑板。", "difficulty": 1 },
+    { "id": "en-pep-4a-u2-01", "unit": "u2", "skill": "书本词汇", "type": "single", "stem": "「语文书」的英文是：", "options": ["Chinese book", "English book", "maths book"], "answer": ["Chinese book"], "explain": "Chinese book 语文书，English book 英语书，maths book 数学书。", "difficulty": 1 },
+    { "id": "en-pep-4a-u2-02", "unit": "u2", "skill": "听力", "type": "listen", "audio": "I have three storybooks.", "stem": "听一听，选出你听到的数量", "options": ["3", "2", "5"], "answer": ["3"], "explain": "录音说 three，也就是 3 本故事书。", "difficulty": 2 },
+    { "id": "en-pep-4a-u2-03", "unit": "u2", "skill": "学习用品", "type": "match", "stem": "把书包里的东西和中文配起来", "pairs": [["notebook", "笔记本"], ["candy", "糖果"], ["toy", "玩具"]], "answer": ["notebook→笔记本", "candy→糖果", "toy→玩具"], "explain": "notebook 笔记本，candy 糖果，toy 玩具。", "difficulty": 1 },
+    { "id": "en-pep-4a-u3-01", "unit": "u3", "skill": "形容词", "type": "single", "stem": "「安静的」的英文是：", "options": ["quiet", "friendly", "strong"], "answer": ["quiet"], "explain": "quiet 安静的，friendly 友好的，strong 强壮的。", "difficulty": 1 },
+    { "id": "en-pep-4a-u3-02", "unit": "u3", "skill": "听力", "type": "listen", "audio": "My friend has short hair.", "stem": "听一听，选出你听到的句子", "options": ["My friend has short hair.", "My friend has long hair.", "My friend has big eyes."], "answer": ["My friend has short hair."], "explain": "录音说：My friend has short hair.（我的朋友留着短发。）", "difficulty": 2 },
+    { "id": "en-pep-4a-u3-03", "unit": "u3", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["My", "friend", "is", "very", "friendly", "."], "answer": ["My", "friend", "is", "very", "friendly", "."], "explain": "My friend is very friendly. 我的朋友非常友好。", "difficulty": 2 },
+    { "id": "en-pep-4a-u4-01", "unit": "u4", "skill": "房间词汇", "type": "single", "stem": "「厨房」的英文是：", "options": ["kitchen", "bedroom", "bathroom"], "answer": ["kitchen"], "explain": "kitchen 厨房，bedroom 卧室，bathroom 浴室。", "difficulty": 1 },
+    { "id": "en-pep-4a-u4-02", "unit": "u4", "skill": "方位介词", "type": "listen", "audio": "The cat is under the table.", "stem": "听一听，选出你听到的位置", "options": ["under", "on", "in"], "answer": ["under"], "explain": "录音说 under the table（在桌子下面）。", "difficulty": 2 },
+    { "id": "en-pep-4a-u4-03", "unit": "u4", "skill": "家具词汇", "type": "match", "stem": "把家里的物品和中文配起来", "pairs": [["sofa", "沙发"], ["fridge", "冰箱"], ["phone", "电话"]], "answer": ["sofa→沙发", "fridge→冰箱", "phone→电话"], "explain": "sofa 沙发，fridge 冰箱，phone 电话。", "difficulty": 1 },
+    { "id": "en-pep-4a-u5-01", "unit": "u5", "skill": "食物词汇", "type": "single", "stem": "「牛肉」的英文是：", "options": ["beef", "chicken", "soup"], "answer": ["beef"], "explain": "beef 牛肉，chicken 鸡肉，soup 汤。", "difficulty": 1 },
+    { "id": "en-pep-4a-u5-02", "unit": "u5", "skill": "听力", "type": "listen", "audio": "I'd like some rice and vegetables.", "stem": "听一听，选出你听到的食物", "options": ["rice and vegetables", "bread and milk", "fish and soup"], "answer": ["rice and vegetables"], "explain": "录音说 rice and vegetables（米饭和蔬菜）。", "difficulty": 2 },
+    { "id": "en-pep-4a-u5-03", "unit": "u5", "skill": "句型", "type": "fill", "input": "letters", "stem": "补全句子：___ you like some soup?（你想要一些汤吗）", "answer": ["Would"], "explain": "Would you like...? 用来询问对方想要什么。", "difficulty": 2 },
+    { "id": "en-pep-4a-u6-01", "unit": "u6", "skill": "家庭成员", "type": "single", "stem": "「叔叔」的英文是：", "options": ["uncle", "aunt", "cousin"], "answer": ["uncle"], "explain": "uncle 叔叔，aunt 姑姑，cousin 堂表兄弟姐妹。", "difficulty": 1 },
+    { "id": "en-pep-4a-u6-02", "unit": "u6", "skill": "职业词汇", "type": "match", "stem": "把职业和中文配起来", "pairs": [["doctor", "医生"], ["driver", "司机"], ["farmer", "农民"]], "answer": ["doctor→医生", "driver→司机", "farmer→农民"], "explain": "doctor 医生，driver 司机，farmer 农民。", "difficulty": 2 },
+    { "id": "en-pep-4a-u6-03", "unit": "u6", "skill": "听力", "type": "listen", "audio": "My father is a football player.", "stem": "听一听，选出你听到的职业", "options": ["football player", "basketball player", "baseball player"], "answer": ["football player"], "explain": "录音说 football player（足球运动员）。", "difficulty": 2 }
+  ],
+  "templates": []
+}

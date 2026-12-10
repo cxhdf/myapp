@@ -1,0 +1,41 @@
+{
+  "id": "math-g5t2",
+  "subject": "math",
+  "grade": 5,
+  "term": 2,
+  "edition": "人教",
+  "units": [
+    { "id": "u1", "title": "第一单元 观察物体（三）", "focus": "根据平面图形还原立体图形" },
+    { "id": "u2", "title": "第二单元 因数与倍数", "focus": "质数、合数、2/3/5 的倍数特征" },
+    { "id": "u3", "title": "第三单元 长方体和正方体", "focus": "表面积与体积" },
+    { "id": "u4", "title": "第四单元 分数的意义和性质", "focus": "约分与通分" },
+    { "id": "u5", "title": "第五单元 图形的运动（三）", "focus": "旋转" },
+    { "id": "u6", "title": "第六单元 分数的加法和减法", "focus": "同分母、异分母加减" },
+    { "id": "u7", "title": "第七单元 折线统计图", "focus": "变化趋势" },
+    { "id": "u8", "title": "第八单元 数学广角——找次品", "focus": "最优策略" }
+  ],
+  "questions": [
+    { "id": "math-g5t2-u1-s1", "unit": "u1", "skill": "观察物体", "type": "fill", "input": "number", "stem": "用 4 个同样的小正方体摆成一个长方体，从正面最多能看到几个小正方形？", "answer": ["4"], "explain": "摆成一排或 2×2 时，正面最多能看到 4 个。", "difficulty": 3 },
+    { "id": "math-g5t2-u2-s1", "unit": "u2", "skill": "质数与合数", "type": "single", "stem": "下面哪个数是质数？", "options": ["17", "21", "27"], "answer": ["17"], "explain": "17 只有 1 和它本身两个因数；21、27 还有别的因数。", "difficulty": 2 },
+    { "id": "math-g5t2-u2-s2", "unit": "u2", "skill": "倍数特征", "type": "single", "stem": "下面哪个数既是 2 的倍数又是 5 的倍数？", "options": ["30", "25", "32"], "answer": ["30"], "explain": "同时是 2 和 5 的倍数，个位一定是 0。", "difficulty": 2 },
+    { "id": "math-g5t2-u3-s1", "unit": "u3", "skill": "长方体体积", "type": "fill", "input": "number", "stem": "长 5 分米、宽 4 分米、高 3 分米的长方体，体积是多少立方分米？", "answer": ["60"], "explain": "体积 = 长 × 宽 × 高 = 5 × 4 × 3 = 60。", "difficulty": 2 },
+    { "id": "math-g5t2-u3-s2", "unit": "u3", "skill": "表面积", "type": "fill", "input": "number", "stem": "棱长 3 厘米的正方体，表面积是多少平方厘米？", "answer": ["54"], "explain": "6 × 3 × 3 = 54（平方厘米）", "difficulty": 2 },
+    { "id": "math-g5t2-u4-s1", "unit": "u4", "skill": "约分", "type": "single", "stem": "把 8/12 约成最简分数是：", "options": ["2/3", "4/6", "1/2"], "answer": ["2/3"], "explain": "分子分母同时除以 4，得 2/3。", "difficulty": 2 },
+    { "id": "math-g5t2-u4-s2", "unit": "u4", "skill": "分数意义", "type": "single", "stem": "3/4 表示把单位「1」平均分成几份？", "options": ["4 份", "3 份", "7 份"], "answer": ["4 份"], "explain": "分母表示平均分的份数，取其中 3 份。", "difficulty": 1 },
+    { "id": "math-g5t2-u5-s1", "unit": "u5", "skill": "旋转", "type": "single", "stem": "钟表指针从 12 走到 3，是绕中心顺时针旋转了多少度？", "options": ["90°", "180°", "30°"], "answer": ["90°"], "explain": "每个大格 30°，走 3 个大格是 90°。", "difficulty": 2 },
+    { "id": "math-g5t2-u6-s1", "unit": "u6", "skill": "同分母加法", "type": "single", "stem": "2/7 + 3/7 = ?", "options": ["5/7", "5/14", "6/7"], "answer": ["5/7"], "explain": "分母不变，分子相加：2 + 3 = 5，得 5/7。", "difficulty": 2 },
+    { "id": "math-g5t2-u7-s1", "unit": "u7", "skill": "折线统计图", "type": "single", "stem": "折线统计图最适合用来表示：", "options": ["数量的变化趋势", "各部分占总数多少", "多少的比较"], "answer": ["数量的变化趋势"], "explain": "折线图重点看走势；扇形图看占比。", "difficulty": 2 },
+    { "id": "math-g5t2-u8-s1", "unit": "u8", "skill": "找次品", "type": "fill", "input": "number", "stem": "9 个零件中有 1 个轻一些，用天平至少称几次一定能找出？", "answer": ["2"], "explain": "分成 3、3、3，先称两组；再在可疑的 3 个里称一次，共 2 次。", "difficulty": 3 }
+  ],
+  "templates": [
+    { "id": "t-u1", "unit": "u1", "skill": "观察物体", "gen": "missing", "count": 4, "params": { "max": 30 }, "difficulty": 2 },
+    { "id": "t-u2", "unit": "u2", "skill": "因数倍数", "gen": "multiple", "count": 8, "params": { "maxBase": 9, "maxTimes": 9 }, "difficulty": 2 },
+    { "id": "t-u2b", "unit": "u2", "skill": "倍数判断", "gen": "arith", "count": 6, "params": { "op": "×", "factorMin": 3, "factorMax": 12 }, "difficulty": 2 },
+    { "id": "t-u3", "unit": "u3", "skill": "体积计算", "gen": "arith", "count": 6, "params": { "op": "×", "factorMin": 2, "factorMax": 9 }, "difficulty": 2 },
+    { "id": "t-u4", "unit": "u4", "skill": "分数比较", "gen": "compare", "count": 5, "params": { "min": 1, "max": 20 }, "difficulty": 2 },
+    { "id": "t-u5", "unit": "u5", "skill": "旋转角度", "gen": "missing", "count": 5, "params": { "max": 360 }, "difficulty": 2 },
+    { "id": "t-u6", "unit": "u6", "skill": "分数加减", "gen": "fraction", "count": 8, "params": { "den": 8 }, "difficulty": 2 },
+    { "id": "t-u7", "unit": "u7", "skill": "统计计算", "gen": "word", "count": 5, "params": { "variant": "dimsum" }, "difficulty": 2 },
+    { "id": "t-u8", "unit": "u8", "skill": "找次品", "gen": "word", "count": 4, "params": { "variant": "share" }, "difficulty": 3 }
+  ]
+}

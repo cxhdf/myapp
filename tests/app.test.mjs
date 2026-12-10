@@ -242,6 +242,27 @@ domTest('填空题可以用数字键盘输入', async () => {
   quiz.leave();
 });
 
+domTest('文字填空题用系统输入框作答', async () => {
+  const { setPendingReview } = await import('../app/core/session.js');
+  setPendingReview({
+    questions: [{
+      id: 'test-q-text', unit: 'u1', skill: '修辞', type: 'fill', input: 'text',
+      stem: '「白鹭是一首精巧的诗」用了什么修辞？（填两字）', answer: ['比喻'], explain: '把白鹭比作诗。',
+    }],
+  });
+  const quiz = await import('../app/views/quiz.js');
+  const node = await quiz.render(ctx({ subject: 'mix', term: 'review', unit: 'review' }, { mode: 'review' }));
+  const field = node.querySelector('input.answer-input');
+  assert.ok(field, '文字题要渲染原生输入框');
+  field.value = '比喻';
+  field.dispatchEvent(new Event('input', { bubbles: true }));
+  const check = node.querySelector('#check');
+  assert.equal(check.disabled, false, '输入后可以检查');
+  check.click();
+  assert.match(node.querySelector('#feedback').textContent, /答对了/);
+  quiz.leave();
+});
+
 domTest('复习页能列出到期题目', async () => {
   const review = await import('../app/views/review.js');
   const node = await review.render();

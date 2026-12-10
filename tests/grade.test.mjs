@@ -90,6 +90,21 @@ test('answerText 可读文本', () => {
   assert.equal(answerText({ type: 'match', pairs: [['a', 'b']] }), 'a→b');
 });
 
+test('填空：拼音带不带声调都算对', () => {
+  const q = { type: 'fill', input: 'text', answer: ['piàn'] };
+  assert.equal(judge(q, { text: 'piàn' }).ok, true);
+  assert.equal(judge(q, { text: 'pian' }).ok, true, '不打声调也接受');
+  assert.equal(judge(q, { text: 'PIAN' }).ok, true);
+  assert.equal(judge(q, { text: 'pia' }).ok, false);
+});
+
+test('填空：中文答案', () => {
+  const q = { type: 'fill', input: 'text', answer: ['比喻'] };
+  assert.equal(judge(q, { text: '比喻' }).ok, true);
+  assert.equal(judge(q, { text: ' 比喻 ' }).ok, true);
+  assert.equal(judge(q, { text: '拟人' }).ok, false);
+});
+
 test('文本工具：归一化与中文数字', () => {
   assert.equal(normalizeAnswer(' Ａ　Ｂ '), 'ab');
   assert.equal(isSameAnswer('Apple', ['apple']), true);

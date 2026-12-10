@@ -149,6 +149,25 @@ export async function render(ctx) {
     }
 
     if (question.type === 'fill') {
+      if (question.input === 'text') {
+        // 中文/拼音答案：用系统键盘（手机上可切中文输入法）
+        input.innerHTML = `
+          <input class="answer-input" type="text" inputmode="text" autocomplete="off"
+            autocapitalize="off" spellcheck="false" maxlength="20"
+            aria-label="你的答案" placeholder="在这里输入答案" value="${esc(resp.text)}">`;
+        const field = input.querySelector('input');
+        field.addEventListener('input', () => {
+          resp.text = field.value;
+          syncCheck();
+        });
+        field.addEventListener('keydown', (ev) => {
+          if (ev.key === 'Enter' && !checkBtn.disabled) {
+            ev.preventDefault();
+            checkBtn.click();
+          }
+        });
+        return;
+      }
       const letters = question.input === 'letters';
       const keys = letters ? LETTERS : ['1', '2', '3', '4', '5', '6', '7', '8', '9', '0', '.', '-'];
       input.innerHTML = `

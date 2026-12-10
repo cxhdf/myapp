@@ -1,0 +1,38 @@
+{
+  "id": "english-gz-g5t1",
+  "subject": "english",
+  "grade": 5,
+  "term": 1,
+  "edition": "gz",
+  "editionName": "广州版（教科版）",
+  "note": "广州版按话题组织模块，具体单元顺序以学校教材为准；词汇与句型与教材话题一致。",
+  "units": [
+    { "id": "u1", "title": "Module 1 Hobbies", "focus": "爱好与第三人称单数" },
+    { "id": "u2", "title": "Module 2 My day", "focus": "日常活动与现在进行时" },
+    { "id": "u3", "title": "Module 3 Sports", "focus": "运动" },
+    { "id": "u4", "title": "Module 4 Travel", "focus": "旅行与过去时" },
+    { "id": "u5", "title": "Module 5 Food and health", "focus": "饮食与健康" },
+    { "id": "u6", "title": "Module 6 Weather and seasons", "focus": "天气与季节" }
+  ],
+  "questions": [
+    { "id": "en-gz-5a-u1-01", "unit": "u1", "skill": "第三人称单数", "type": "single", "stem": "选择正确的形式：My brother ___ TV every evening.", "options": ["watches", "watch", "watching"], "answer": ["watches"], "explain": "主语 My brother 是第三人称单数，动词加 -es，用 watches。", "difficulty": 2 },
+    { "id": "en-gz-5a-u1-02", "unit": "u1", "skill": "听力", "type": "listen", "audio": "She often plays the piano after school.", "stem": "听一听，选出她常做的事", "options": ["play the piano", "play the violin", "play the guitar"], "answer": ["play the piano"], "explain": "录音说 She often plays the piano after school.（她放学后常弹钢琴。）", "difficulty": 3 },
+    { "id": "en-gz-5a-u1-03", "unit": "u1", "skill": "第三人称单数", "type": "fill", "input": "letters", "stem": "补全：He g___ to school by bus every day.", "answer": ["goes"], "explain": "主语 He 是第三人称单数，go 要变成 goes。", "difficulty": 3 },
+    { "id": "en-gz-5a-u2-01", "unit": "u2", "skill": "现在进行时", "type": "single", "stem": "选择正确的形式：Look! The boys ___ football now.", "options": ["are playing", "play", "played"], "answer": ["are playing"], "explain": "Look! 和 now 提示现在进行时，复数主语用 are playing。", "difficulty": 2 },
+    { "id": "en-gz-5a-u2-02", "unit": "u2", "skill": "听力", "type": "listen", "audio": "I am doing my homework now.", "stem": "听一听，选出说话人正在做什么", "options": ["doing my homework", "reading a book", "cleaning my room"], "answer": ["doing my homework"], "explain": "录音说 I am doing my homework now.（我正在做作业。）", "difficulty": 2 },
+    { "id": "en-gz-5a-u2-03", "unit": "u2", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["What", "are", "you", "doing", "now", "?"], "answer": ["What", "are", "you", "doing", "now", "?"], "explain": "What are you doing now? 你现在在做什么？", "difficulty": 3 },
+    { "id": "en-gz-5a-u3-01", "unit": "u3", "skill": "情态动词", "type": "single", "stem": "选择正确的形式：He can ___ very fast.", "options": ["run", "runs", "running"], "answer": ["run"], "explain": "can 后面用动词原形，所以是 can run。", "difficulty": 2 },
+    { "id": "en-gz-5a-u3-02", "unit": "u3", "skill": "听力", "type": "listen", "audio": "They are swimming in the pool.", "stem": "听一听，选出他们正在做的运动", "options": ["swimming", "running", "skating"], "answer": ["swimming"], "explain": "录音说 They are swimming in the pool.（他们正在池里游泳。）", "difficulty": 2 },
+    { "id": "en-gz-5a-u3-03", "unit": "u3", "skill": "运动", "type": "match", "stem": "把运动和中文配起来", "pairs": [["running", "跑步"], ["swimming", "游泳"], ["jumping", "跳跃"]], "answer": ["running→跑步", "swimming→游泳", "jumping→跳跃"], "explain": "running 跑步，swimming 游泳，jumping 跳跃。", "difficulty": 2 },
+    { "id": "en-gz-5a-u4-01", "unit": "u4", "skill": "一般过去时", "type": "single", "stem": "选择正确的形式：We ___ to Guangzhou last summer.", "options": ["went", "go", "goes"], "answer": ["went"], "explain": "last summer 表示过去，go 的过去式是 went。", "difficulty": 3 },
+    { "id": "en-gz-5a-u4-02", "unit": "u4", "skill": "听力", "type": "listen", "audio": "I visited my grandparents last weekend.", "stem": "听一听，选出上周末做了什么", "options": ["visited my grandparents", "visited my friends", "visited the museum"], "answer": ["visited my grandparents"], "explain": "录音说 I visited my grandparents last weekend.（我上周末看望了祖父母。）", "difficulty": 3 },
+    { "id": "en-gz-5a-u4-03", "unit": "u4", "skill": "一般过去时", "type": "fill", "input": "text", "stem": "补全句子：Last Sunday I ___ (go) to the park.", "answer": ["went"], "explain": "Last Sunday 是过去时间，go 要用过去式 went。", "difficulty": 3 },
+    { "id": "en-gz-5a-u5-01", "unit": "u5", "skill": "健康饮食", "type": "single", "stem": "想保持健康，应该多吃：", "options": ["vegetables", "candy", "cola"], "answer": ["vegetables"], "explain": "vegetables 蔬菜有益健康，candy 和 cola 要少吃。", "difficulty": 2 },
+    { "id": "en-gz-5a-u5-02", "unit": "u5", "skill": "听力", "type": "listen", "audio": "I would like a glass of water, please.", "stem": "听一听，选出说话人想要的东西", "options": ["a glass of water", "a cup of tea", "a bottle of juice"], "answer": ["a glass of water"], "explain": "录音说 a glass of water（一杯水）。", "difficulty": 2 },
+    { "id": "en-gz-5a-u5-03", "unit": "u5", "skill": "食物", "type": "match", "stem": "把单词和中文配起来", "pairs": [["healthy", "健康的"], ["delicious", "美味的"], ["sweet", "甜的"]], "answer": ["healthy→健康的", "delicious→美味的", "sweet→甜的"], "explain": "healthy 健康的，delicious 美味的，sweet 甜的。", "difficulty": 2 },
+    { "id": "en-gz-5a-u6-01", "unit": "u6", "skill": "天气", "type": "single", "stem": "选择正确的形式：In summer, it is hot and ___ in Guangzhou.", "options": ["rainy", "rain", "rains"], "answer": ["rainy"], "explain": "is 后面要用形容词，rainy 下雨的。", "difficulty": 2 },
+    { "id": "en-gz-5a-u6-02", "unit": "u6", "skill": "听力", "type": "listen", "audio": "It was sunny yesterday, but today it is cloudy.", "stem": "听一听，选出今天的天气", "options": ["cloudy", "sunny", "windy"], "answer": ["cloudy"], "explain": "录音说 today it is cloudy（今天多云）。", "difficulty": 3 },
+    { "id": "en-gz-5a-u6-03", "unit": "u6", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["What", "is", "the", "weather", "like", "today", "?"], "answer": ["What", "is", "the", "weather", "like", "today", "?"], "explain": "What is the weather like today? 今天天气怎么样？", "difficulty": 3 }
+  ],
+  "templates": []
+}

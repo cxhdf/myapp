@@ -1,0 +1,38 @@
+{
+  "id": "english-gz-g4t2",
+  "subject": "english",
+  "grade": 4,
+  "term": 2,
+  "edition": "gz",
+  "editionName": "广州版（教科版）",
+  "note": "广州版按话题组织模块，具体单元顺序以学校教材为准；词汇与句型与教材话题一致。",
+  "units": [
+    { "id": "u1", "title": "Module 1 Animals", "focus": "动物" },
+    { "id": "u2", "title": "Module 2 Clothes", "focus": "衣服" },
+    { "id": "u3", "title": "Module 3 Time", "focus": "时间与作息" },
+    { "id": "u4", "title": "Module 4 Hobbies", "focus": "爱好" },
+    { "id": "u5", "title": "Module 5 My home", "focus": "家与房间" },
+    { "id": "u6", "title": "Module 6 Travel", "focus": "出行与交通" }
+  ],
+  "questions": [
+    { "id": "en-gz-4b-u1-01", "unit": "u1", "skill": "动物", "type": "single", "stem": "「大象」的英文是：", "options": ["elephant", "tiger", "monkey"], "answer": ["elephant"], "explain": "elephant 大象，tiger 老虎，monkey 猴子。", "difficulty": 1 },
+    { "id": "en-gz-4b-u1-02", "unit": "u1", "skill": "听力", "type": "listen", "audio": "The panda is eating bamboo.", "stem": "听一听，选出你听到的动物", "options": ["panda", "monkey", "tiger"], "answer": ["panda"], "explain": "录音说 The panda is eating bamboo.（熊猫在吃竹子。）", "difficulty": 2 },
+    { "id": "en-gz-4b-u1-03", "unit": "u1", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["The", "monkey", "can", "climb", "trees", "."], "answer": ["The", "monkey", "can", "climb", "trees", "."], "explain": "The monkey can climb trees. 猴子会爬树。", "difficulty": 2 },
+    { "id": "en-gz-4b-u2-01", "unit": "u2", "skill": "衣服", "type": "single", "stem": "「连衣裙」的英文是：", "options": ["dress", "skirt", "shirt"], "answer": ["dress"], "explain": "dress 连衣裙，skirt 短裙，shirt 衬衫。", "difficulty": 2 },
+    { "id": "en-gz-4b-u2-02", "unit": "u2", "skill": "衣服", "type": "match", "stem": "把衣服和中文配起来", "pairs": [["T-shirt", "T恤衫"], ["skirt", "短裙"], ["shoes", "鞋子"]], "answer": ["T-shirt→T恤衫", "skirt→短裙", "shoes→鞋子"], "explain": "T-shirt T恤衫，skirt 短裙，shoes 鞋子。", "difficulty": 1 },
+    { "id": "en-gz-4b-u2-03", "unit": "u2", "skill": "听力", "type": "listen", "audio": "Put on your coat. It is cold today.", "stem": "听一听，选出要穿的衣服", "options": ["coat", "hat", "dress"], "answer": ["coat"], "explain": "录音说 Put on your coat.（穿上你的外套。）", "difficulty": 2 },
+    { "id": "en-gz-4b-u3-01", "unit": "u3", "skill": "时间", "type": "single", "stem": "7:30 用英语怎么说：", "options": ["seven thirty", "seven thirteen", "three seven"], "answer": ["seven thirty"], "explain": "7:30 读作 seven thirty。", "difficulty": 2 },
+    { "id": "en-gz-4b-u3-02", "unit": "u3", "skill": "听力", "type": "listen", "audio": "I get up at six o'clock every day.", "stem": "听一听，选出起床的时间", "options": ["6:00", "7:00", "5:00"], "answer": ["6:00"], "explain": "录音说 at six o'clock（六点）。", "difficulty": 2 },
+    { "id": "en-gz-4b-u3-03", "unit": "u3", "skill": "时间", "type": "fill", "input": "letters", "stem": "补全：I have lunch at twelve o___ .", "answer": ["o'clock"], "explain": "整点用 o'clock，twelve o'clock 就是十二点。", "difficulty": 2 },
+    { "id": "en-gz-4b-u4-01", "unit": "u4", "skill": "爱好", "type": "single", "stem": "I like ___ pictures.", "options": ["drawing", "draw", "draws"], "answer": ["drawing"], "explain": "like 后面接动词 -ing 形式，like drawing pictures。", "difficulty": 2 },
+    { "id": "en-gz-4b-u4-02", "unit": "u4", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["She", "likes", "reading", "books", "."], "answer": ["She", "likes", "reading", "books", "."], "explain": "She likes reading books. 她喜欢读书。", "difficulty": 3 },
+    { "id": "en-gz-4b-u4-03", "unit": "u4", "skill": "听力", "type": "listen", "audio": "My hobby is playing football.", "stem": "听一听，选出你听到的爱好", "options": ["playing football", "playing basketball", "playing baseball"], "answer": ["playing football"], "explain": "录音说 playing football（踢足球）。", "difficulty": 2 },
+    { "id": "en-gz-4b-u5-01", "unit": "u5", "skill": "句型", "type": "single", "stem": "选择正确的 there be 形式：___ two bedrooms in my home.", "options": ["There are", "There is", "There have"], "answer": ["There are"], "explain": "two bedrooms 是复数，用 There are。", "difficulty": 2 },
+    { "id": "en-gz-4b-u5-02", "unit": "u5", "skill": "听力", "type": "listen", "audio": "The cat is under the table.", "stem": "听一听，选出猫所在的位置", "options": ["under the table", "on the table", "in the box"], "answer": ["under the table"], "explain": "录音说 under the table（在桌子下面）。", "difficulty": 2 },
+    { "id": "en-gz-4b-u5-03", "unit": "u5", "skill": "房间", "type": "match", "stem": "把房间和中文配起来", "pairs": [["kitchen", "厨房"], ["bedroom", "卧室"], ["bathroom", "浴室"]], "answer": ["kitchen→厨房", "bedroom→卧室", "bathroom→浴室"], "explain": "kitchen 厨房，bedroom 卧室，bathroom 浴室。", "difficulty": 1 },
+    { "id": "en-gz-4b-u6-01", "unit": "u6", "skill": "交通", "type": "single", "stem": "「乘公交车」的英文是：", "options": ["by bus", "by bike", "by train"], "answer": ["by bus"], "explain": "by bus 乘公交车，by bike 骑自行车，by train 乘火车。", "difficulty": 2 },
+    { "id": "en-gz-4b-u6-02", "unit": "u6", "skill": "交通", "type": "fill", "input": "letters", "stem": "补全：I go to school by b___ .（骑自行车）", "answer": ["bike"], "explain": "bike 自行车，by bike 骑自行车。", "difficulty": 2 },
+    { "id": "en-gz-4b-u6-03", "unit": "u6", "skill": "听力", "type": "listen", "audio": "We go to Beijing by plane.", "stem": "听一听，选出出行方式", "options": ["by plane", "by train", "by ship"], "answer": ["by plane"], "explain": "录音说 by plane（乘飞机）。", "difficulty": 2 }
+  ],
+  "templates": []
+}

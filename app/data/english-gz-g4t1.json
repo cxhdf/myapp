@@ -1,0 +1,38 @@
+{
+  "id": "english-gz-g4t1",
+  "subject": "english",
+  "grade": 4,
+  "term": 1,
+  "edition": "gz",
+  "editionName": "广州版（教科版）",
+  "note": "广州版按话题组织模块，具体单元顺序以学校教材为准；词汇与句型与教材话题一致。",
+  "units": [
+    { "id": "u1", "title": "Module 1 Greetings", "focus": "问候与介绍" },
+    { "id": "u2", "title": "Module 2 My school", "focus": "学校与场所" },
+    { "id": "u3", "title": "Module 3 Numbers", "focus": "数字 11~100" },
+    { "id": "u4", "title": "Module 4 My family", "focus": "家庭与职业" },
+    { "id": "u5", "title": "Module 5 Food", "focus": "食物" },
+    { "id": "u6", "title": "Module 6 Weather", "focus": "天气" }
+  ],
+  "questions": [
+    { "id": "en-gz-4a-u1-01", "unit": "u1", "skill": "问候", "type": "single", "stem": "早上在校门口见到老师，应该说：", "options": ["Good morning!", "Good afternoon!", "Good evening!"], "answer": ["Good morning!"], "explain": "早上问好用 Good morning!。", "difficulty": 1 },
+    { "id": "en-gz-4a-u1-02", "unit": "u1", "skill": "介绍", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["Hello", ",", "I", "am", "Lily", "."], "answer": ["Hello", ",", "I", "am", "Lily", "."], "explain": "Hello, I am Lily. 你好，我是莉莉。", "difficulty": 1 },
+    { "id": "en-gz-4a-u1-03", "unit": "u1", "skill": "听力", "type": "listen", "audio": "This is my friend, Amy.", "stem": "听一听，选出你听到的句子", "options": ["This is my friend, Amy.", "This is my teacher, Amy.", "That is my sister, Amy."], "answer": ["This is my friend, Amy."], "explain": "录音说 This is my friend, Amy.（这是我的朋友艾米。）", "difficulty": 2 },
+    { "id": "en-gz-4a-u2-01", "unit": "u2", "skill": "学校", "type": "single", "stem": "「图书馆」的英文是：", "options": ["library", "playground", "classroom"], "answer": ["library"], "explain": "library 图书馆，playground 操场，classroom 教室。", "difficulty": 2 },
+    { "id": "en-gz-4a-u2-02", "unit": "u2", "skill": "学校", "type": "match", "stem": "把学校场所和中文配起来", "pairs": [["classroom", "教室"], ["playground", "操场"], ["library", "图书馆"]], "answer": ["classroom→教室", "playground→操场", "library→图书馆"], "explain": "classroom 教室，playground 操场，library 图书馆。", "difficulty": 1 },
+    { "id": "en-gz-4a-u2-03", "unit": "u2", "skill": "听力", "type": "listen", "audio": "There is a big playground in our school.", "stem": "听一听，选出你听到的场所", "options": ["playground", "library", "garden"], "answer": ["playground"], "explain": "录音说 There is a big playground in our school.（我们学校有一个大操场。）", "difficulty": 2 },
+    { "id": "en-gz-4a-u3-01", "unit": "u3", "skill": "数字", "type": "single", "stem": "「四十」的英文是：", "options": ["forty", "fourteen", "four"], "answer": ["forty"], "explain": "forty 四十，fourteen 十四，four 四。", "difficulty": 2 },
+    { "id": "en-gz-4a-u3-02", "unit": "u3", "skill": "数字", "type": "fill", "input": "letters", "stem": "补全：twelve + eight = ___（写英文数字）", "answer": ["twenty"], "explain": "12 + 8 = 20，英文是 twenty。", "difficulty": 2 },
+    { "id": "en-gz-4a-u3-03", "unit": "u3", "skill": "听力", "type": "listen", "audio": "There are thirty students in my class.", "stem": "听一听，选出听到的数量", "options": ["30", "13", "40"], "answer": ["30"], "explain": "录音说 thirty（30）students。", "difficulty": 2 },
+    { "id": "en-gz-4a-u4-01", "unit": "u4", "skill": "职业", "type": "single", "stem": "「医生」的英文是：", "options": ["doctor", "driver", "farmer"], "answer": ["doctor"], "explain": "doctor 医生，driver 司机，farmer 农民。", "difficulty": 1 },
+    { "id": "en-gz-4a-u4-02", "unit": "u4", "skill": "听力", "type": "listen", "audio": "What is your mother's job? She is a nurse.", "stem": "听一听，选出妈妈的工作", "options": ["nurse", "doctor", "teacher"], "answer": ["nurse"], "explain": "录音说 She is a nurse.（她是一名护士。）", "difficulty": 2 },
+    { "id": "en-gz-4a-u4-03", "unit": "u4", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["My", "mother", "is", "a", "teacher", "."], "answer": ["My", "mother", "is", "a", "teacher", "."], "explain": "My mother is a teacher. 我妈妈是一名老师。", "difficulty": 2 },
+    { "id": "en-gz-4a-u5-01", "unit": "u5", "skill": "食物", "type": "single", "stem": "「蔬菜」的英文是：", "options": ["vegetables", "fruit", "meat"], "answer": ["vegetables"], "explain": "vegetables 蔬菜，fruit 水果，meat 肉。", "difficulty": 2 },
+    { "id": "en-gz-4a-u5-02", "unit": "u5", "skill": "食物", "type": "match", "stem": "把食物和中文配起来", "pairs": [["tomato", "西红柿"], ["potato", "土豆"], ["carrot", "胡萝卜"]], "answer": ["tomato→西红柿", "potato→土豆", "carrot→胡萝卜"], "explain": "tomato 西红柿，potato 土豆，carrot 胡萝卜。", "difficulty": 1 },
+    { "id": "en-gz-4a-u5-03", "unit": "u5", "skill": "听力", "type": "listen", "audio": "I would like some noodles, please.", "stem": "听一听，选出你听到的食物", "options": ["noodles", "rice", "soup"], "answer": ["noodles"], "explain": "录音说 I would like some noodles, please.（我想要一些面条。）", "difficulty": 2 },
+    { "id": "en-gz-4a-u6-01", "unit": "u6", "skill": "天气", "type": "single", "stem": "「下雨的」的英文是：", "options": ["rainy", "sunny", "windy"], "answer": ["rainy"], "explain": "rainy 下雨的，sunny 晴朗的，windy 有风的。", "difficulty": 2 },
+    { "id": "en-gz-4a-u6-02", "unit": "u6", "skill": "天气", "type": "fill", "input": "letters", "stem": "补全单词：It is s___ today.（今天晴朗）", "answer": ["sunny"], "explain": "晴朗的英文是 sunny。", "difficulty": 2 },
+    { "id": "en-gz-4a-u6-03", "unit": "u6", "skill": "听力", "type": "listen", "audio": "It is windy today. Let us fly a kite.", "stem": "听一听，选出今天的天气", "options": ["windy", "rainy", "snowy"], "answer": ["windy"], "explain": "录音说 It is windy today.（今天有风。）", "difficulty": 2 }
+  ],
+  "templates": []
+}

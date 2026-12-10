@@ -1,0 +1,38 @@
+{
+  "id": "english-gz-g6t1",
+  "subject": "english",
+  "grade": 6,
+  "term": 1,
+  "edition": "gz",
+  "editionName": "广州版（教科版）",
+  "note": "广州版按话题组织模块，具体单元顺序以学校教材为准；词汇与句型与教材话题一致。",
+  "units": [
+    { "id": "u1", "title": "Module 1 Country Life", "focus": "乡村生活与农活" },
+    { "id": "u2", "title": "Module 2 City Life", "focus": "城市生活与家乡" },
+    { "id": "u3", "title": "Module 3 Health", "focus": "健康与疾病" },
+    { "id": "u4", "title": "Module 4 Past Experiences", "focus": "过去的经历" },
+    { "id": "u5", "title": "Module 5 Changes", "focus": "过去与现在的变化" },
+    { "id": "u6", "title": "Module 6 Festivals", "focus": "节日与习俗" }
+  ],
+  "questions": [
+    { "id": "en-gz-6a-u1-01", "unit": "u1", "skill": "比较级", "type": "single", "stem": "Life in the country is ___ than life in the city.", "options": ["quieter", "quiet", "quietest"], "answer": ["quieter"], "explain": "两者比较要用比较级，quiet 的比较级是 quieter。", "difficulty": 3 },
+    { "id": "en-gz-6a-u1-02", "unit": "u1", "skill": "听力", "type": "listen", "audio": "My grandpa feeds the chickens every morning.", "stem": "听一听，爷爷每天早上做什么？", "options": ["He feeds the chickens.", "He plants trees.", "He milks the cows."], "answer": ["He feeds the chickens."], "explain": "录音说 feeds the chickens（喂鸡）。", "difficulty": 2 },
+    { "id": "en-gz-6a-u1-03", "unit": "u1", "skill": "比较级句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["The", "country", "is", "quieter", "than", "the", "city", "."], "answer": ["The", "country", "is", "quieter", "than", "the", "city", "."], "explain": "The country is quieter than the city. 乡村比城市安静。", "difficulty": 3 },
+    { "id": "en-gz-6a-u2-01", "unit": "u2", "skill": "城市生活", "type": "single", "stem": "—Where are you from? —___", "options": ["I'm from Guangzhou.", "I'm going to Guangzhou.", "I like Guangzhou."], "answer": ["I'm from Guangzhou."], "explain": "Where are you from? 问来自哪里，回答用 I'm from 加地点名称。", "difficulty": 2 },
+    { "id": "en-gz-6a-u2-02", "unit": "u2", "skill": "听力", "type": "listen", "audio": "Guangzhou is bigger and busier than my hometown.", "stem": "听一听，广州和家乡相比怎么样？", "options": ["Guangzhou is bigger and busier.", "Guangzhou is smaller and quieter.", "Guangzhou is older and colder."], "answer": ["Guangzhou is bigger and busier."], "explain": "录音说广州更大、更繁忙。", "difficulty": 3 },
+    { "id": "en-gz-6a-u2-03", "unit": "u2", "skill": "城市词汇", "type": "match", "stem": "把单词和中文配起来", "pairs": [["crowded", "拥挤的"], ["modern", "现代的"], ["subway", "地铁"]], "answer": ["crowded→拥挤的", "modern→现代的", "subway→地铁"], "explain": "crowded 拥挤的，modern 现代的，subway 地铁。", "difficulty": 2 },
+    { "id": "en-gz-6a-u3-01", "unit": "u3", "skill": "情态动词", "type": "single", "stem": "You have a fever. You ___ see a doctor.", "options": ["should", "shouldn't", "can't"], "answer": ["should"], "explain": "should 表示应该，发烧了应该去看医生。", "difficulty": 2 },
+    { "id": "en-gz-6a-u3-02", "unit": "u3", "skill": "听力", "type": "listen", "audio": "You should drink more water and have a good rest.", "stem": "听一听，医生给了什么建议？", "options": ["Drink more water and have a rest.", "Eat more candy and watch TV.", "Run outside in the rain."], "answer": ["Drink more water and have a rest."], "explain": "录音建议多喝水、好好休息。", "difficulty": 2 },
+    { "id": "en-gz-6a-u3-03", "unit": "u3", "skill": "疾病词汇", "type": "fill", "input": "letters", "stem": "—What's the matter with you? —I have a ___（头痛）.", "answer": ["headache"], "explain": "headache 头痛，have a headache 表示头痛。", "difficulty": 2 },
+    { "id": "en-gz-6a-u4-01", "unit": "u4", "skill": "过去时", "type": "single", "stem": "Yesterday I ___ to the science museum with my classmates.", "options": ["went", "go", "going"], "answer": ["went"], "explain": "Yesterday 表示过去，go 的过去式是 went。", "difficulty": 2 },
+    { "id": "en-gz-6a-u4-02", "unit": "u4", "skill": "听力", "type": "listen", "audio": "Last weekend, Lily visited her grandparents in the countryside.", "stem": "听一听，Lily 上周末做了什么？", "options": ["She visited her grandparents.", "She went shopping.", "She cleaned her room."], "answer": ["She visited her grandparents."], "explain": "录音说 Lily visited her grandparents（看望祖父母）。", "difficulty": 3 },
+    { "id": "en-gz-6a-u4-03", "unit": "u4", "skill": "过去时叙述", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["Last", "summer", "we", "went", "to", "Hong Kong", "by", "train", "."], "answer": ["Last", "summer", "we", "went", "to", "Hong Kong", "by", "train", "."], "explain": "Last summer we went to Hong Kong by train. 去年夏天我们坐火车去了香港。", "difficulty": 3 },
+    { "id": "en-gz-6a-u5-01", "unit": "u5", "skill": "过去时", "type": "single", "stem": "I ___ short five years ago, but now I am tall.", "options": ["was", "were", "am"], "answer": ["was"], "explain": "five years ago 表示过去，主语 I 要用 was。", "difficulty": 2 },
+    { "id": "en-gz-6a-u5-02", "unit": "u5", "skill": "听力", "type": "listen", "audio": "There were only a few cars on the street thirty years ago.", "stem": "听一听，三十年前的街道是什么样？", "options": ["There were few cars.", "There are many cars.", "There were no roads."], "answer": ["There were few cars."], "explain": "录音说三十年前街上只有几辆车。", "difficulty": 3 },
+    { "id": "en-gz-6a-u5-03", "unit": "u5", "skill": "变化表达", "type": "match", "stem": "把单词和中文配起来", "pairs": [["then", "那时"], ["now", "现在"], ["change", "变化"]], "answer": ["then→那时", "now→现在", "change→变化"], "explain": "then 那时，now 现在，change 变化。", "difficulty": 2 },
+    { "id": "en-gz-6a-u6-01", "unit": "u6", "skill": "节日", "type": "single", "stem": "The Spring Festival is the most important ___ in China.", "options": ["festival", "season", "city"], "answer": ["festival"], "explain": "春节是中国最重要的节日，festival 意为节日。", "difficulty": 2 },
+    { "id": "en-gz-6a-u6-02", "unit": "u6", "skill": "听力", "type": "listen", "audio": "People eat mooncakes and watch the moon at the Mid-Autumn Festival.", "stem": "听一听，录音介绍的是哪个节日？", "options": ["the Mid-Autumn Festival", "the Spring Festival", "the Dragon Boat Festival"], "answer": ["the Mid-Autumn Festival"], "explain": "吃月饼、赏月是中秋节的习俗。", "difficulty": 2 },
+    { "id": "en-gz-6a-u6-03", "unit": "u6", "skill": "节日习俗", "type": "fill", "input": "letters", "stem": "We eat ___（饺子）at the Spring Festival.", "answer": ["dumplings"], "explain": "dumplings 饺子，春节有吃饺子的习俗。", "difficulty": 2 }
+  ],
+  "templates": []
+}

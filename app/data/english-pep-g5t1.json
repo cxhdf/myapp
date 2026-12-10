@@ -1,0 +1,37 @@
+{
+  "id": "english-pep-g5t1",
+  "subject": "english",
+  "grade": 5,
+  "term": 1,
+  "edition": "pep",
+  "editionName": "人教版 PEP",
+  "units": [
+    { "id": "u1", "title": "Unit 1 What's he like", "focus": "人物性格与外貌" },
+    { "id": "u2", "title": "Unit 2 My week", "focus": "一周课程与活动" },
+    { "id": "u3", "title": "Unit 3 What would you like", "focus": "食物与饮品" },
+    { "id": "u4", "title": "Unit 4 What can you do", "focus": "能力与才艺" },
+    { "id": "u5", "title": "Unit 5 There is a big bed", "focus": "房间物品与位置" },
+    { "id": "u6", "title": "Unit 6 In a nature park", "focus": "自然公园的景物" }
+  ],
+  "questions": [
+    { "id": "en-pep-5a-u1-01", "unit": "u1", "skill": "形容词", "type": "single", "stem": "「滑稽的」的英文是：", "options": ["funny", "kind", "strict"], "answer": ["funny"], "explain": "funny 滑稽的，kind 和善的，strict 严格的。", "difficulty": 1 },
+    { "id": "en-pep-5a-u1-02", "unit": "u1", "skill": "听力", "type": "listen", "audio": "She is very kind and helpful.", "stem": "听一听，选出你听到的形容词", "options": ["kind and helpful", "strict and quiet", "funny and young"], "answer": ["kind and helpful"], "explain": "录音说 kind and helpful（和善又乐于助人）。", "difficulty": 2 },
+    { "id": "en-pep-5a-u1-03", "unit": "u1", "skill": "性格", "type": "fill", "input": "letters", "stem": "补全句子：He is very ___ .（他很严格）", "answer": ["strict"], "explain": "strict 严格的，常用来描述老师的性格。", "difficulty": 2 },
+    { "id": "en-pep-5a-u2-01", "unit": "u2", "skill": "星期词汇", "type": "single", "stem": "「星期三」的英文是：", "options": ["Wednesday", "Tuesday", "Thursday"], "answer": ["Wednesday"], "explain": "Wednesday 星期三，Tuesday 星期二，Thursday 星期四。", "difficulty": 1 },
+    { "id": "en-pep-5a-u2-02", "unit": "u2", "skill": "听力", "type": "listen", "audio": "I often play football on Saturdays.", "stem": "听一听，选出你听到的活动", "options": ["play football", "read books", "wash my clothes"], "answer": ["play football"], "explain": "录音说 play football（踢足球）。", "difficulty": 2 },
+    { "id": "en-pep-5a-u2-03", "unit": "u2", "skill": "星期词汇", "type": "match", "stem": "把星期和中文配起来", "pairs": [["Monday", "星期一"], ["Friday", "星期五"], ["Sunday", "星期日"]], "answer": ["Monday→星期一", "Friday→星期五", "Sunday→星期日"], "explain": "Monday 星期一，Friday 星期五，Sunday 星期日。", "difficulty": 1 },
+    { "id": "en-pep-5a-u3-01", "unit": "u3", "skill": "食物词汇", "type": "single", "stem": "「三明治」的英文是：", "options": ["sandwich", "hamburger", "salad"], "answer": ["sandwich"], "explain": "sandwich 三明治，hamburger 汉堡包，salad 沙拉。", "difficulty": 1 },
+    { "id": "en-pep-5a-u3-02", "unit": "u3", "skill": "听力", "type": "listen", "audio": "I'd like some tea, please.", "stem": "听一听，选出你听到的饮品", "options": ["tea", "milk", "juice"], "answer": ["tea"], "explain": "录音说 tea（茶）。", "difficulty": 2 },
+    { "id": "en-pep-5a-u3-03", "unit": "u3", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["What", "would", "you", "like", "to", "eat", "?"], "answer": ["What", "would", "you", "like", "to", "eat", "?"], "explain": "What would you like to eat? 你想吃什么？", "difficulty": 2 },
+    { "id": "en-pep-5a-u4-01", "unit": "u4", "skill": "才艺词汇", "type": "single", "stem": "「弹琵琶」的英文是：", "options": ["play the pipa", "play the piano", "play basketball"], "answer": ["play the pipa"], "explain": "play the pipa 弹琵琶，play the piano 弹钢琴，play basketball 打篮球。", "difficulty": 1 },
+    { "id": "en-pep-5a-u4-02", "unit": "u4", "skill": "听力", "type": "listen", "audio": "I can draw cartoons.", "stem": "听一听，选出你听到的句子", "options": ["I can draw cartoons.", "I can sing English songs.", "I can do kung fu."], "answer": ["I can draw cartoons."], "explain": "录音说：I can draw cartoons.（我会画漫画。）", "difficulty": 2 },
+    { "id": "en-pep-5a-u4-03", "unit": "u4", "skill": "能力表达", "type": "fill", "input": "letters", "stem": "补全句子：I can ___ .（我会游泳）", "answer": ["swim"], "explain": "can 后面接动词原形，swim 是游泳。", "difficulty": 2 },
+    { "id": "en-pep-5a-u5-01", "unit": "u5", "skill": "房间物品", "type": "single", "stem": "「钟表」的英文是：", "options": ["clock", "plant", "photo"], "answer": ["clock"], "explain": "clock 钟表，plant 植物，photo 照片。", "difficulty": 1 },
+    { "id": "en-pep-5a-u5-02", "unit": "u5", "skill": "听力", "type": "listen", "audio": "There is a plant beside the window.", "stem": "听一听，选出你听到的物品", "options": ["plant", "clock", "bike"], "answer": ["plant"], "explain": "录音说 plant（植物），在窗户旁边。", "difficulty": 2 },
+    { "id": "en-pep-5a-u5-03", "unit": "u5", "skill": "家具词汇", "type": "match", "stem": "把物品和中文配起来", "pairs": [["bed", "床"], ["clock", "钟"], ["bike", "自行车"]], "answer": ["bed→床", "clock→钟", "bike→自行车"], "explain": "bed 床，clock 钟，bike 自行车。", "difficulty": 1 },
+    { "id": "en-pep-5a-u6-01", "unit": "u6", "skill": "自然景物", "type": "single", "stem": "「森林」的英文是：", "options": ["forest", "river", "lake"], "answer": ["forest"], "explain": "forest 森林，river 河流，lake 湖泊。", "difficulty": 1 },
+    { "id": "en-pep-5a-u6-02", "unit": "u6", "skill": "听力", "type": "listen", "audio": "There are many trees in the park.", "stem": "听一听，选出你听到的事物", "options": ["trees", "flowers", "houses"], "answer": ["trees"], "explain": "录音说 trees（树）。", "difficulty": 2 },
+    { "id": "en-pep-5a-u6-03", "unit": "u6", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["Is", "there", "a", "river", "in", "the", "park", "?"], "answer": ["Is", "there", "a", "river", "in", "the", "park", "?"], "explain": "Is there a river in the park? 公园里有河吗？", "difficulty": 2 }
+  ],
+  "templates": []
+}

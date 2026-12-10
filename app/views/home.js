@@ -34,6 +34,7 @@ export async function render() {
       edition: key === 'english' ? settings.englishEdition : null,
       history,
       lastSession: settings.lastSession,
+      gradeLevel: settings.gradeLevel,
     });
     const units = term?.units || 0;
     const passed = term ? Boolean(profile.exams?.[term.id]?.passed) : false;

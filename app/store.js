@@ -41,6 +41,7 @@ export function defaultSettings() {
     motion: true,
     fontScale: 1,
     theme: 'auto',
+    gradeLevel: 3,
     englishEdition: 'pep',
     reviewPerDay: 20,
     lastSession: null,

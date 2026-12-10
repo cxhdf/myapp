@@ -1,0 +1,43 @@
+{
+  "id": "math-g4t1",
+  "subject": "math",
+  "grade": 4,
+  "term": 1,
+  "edition": "人教",
+  "units": [
+    { "id": "u1", "title": "第一单元 大数的认识", "focus": "亿以内数的读写与改写" },
+    { "id": "u2", "title": "第二单元 公顷和平方千米", "focus": "面积单位换算" },
+    { "id": "u3", "title": "第三单元 角的度量", "focus": "直线、射线、角的分类" },
+    { "id": "u4", "title": "第四单元 三位数乘两位数", "focus": "笔算乘法与积的变化" },
+    { "id": "u5", "title": "第五单元 平行四边形和梯形", "focus": "平行、垂直与高的认识" },
+    { "id": "u6", "title": "第六单元 除数是两位数的除法", "focus": "试商与笔算除法" },
+    { "id": "u7", "title": "第七单元 条形统计图", "focus": "读图与比较" },
+    { "id": "u8", "title": "第八单元 数学广角——优化", "focus": "沏茶、烙饼问题" }
+  ],
+  "questions": [
+    { "id": "math-g4t1-u1-s1", "unit": "u1", "skill": "大数读写", "type": "single", "stem": "读数：3040000 读作？", "options": ["三百零四万", "三百四十万", "三千零四十万"], "answer": ["三百零四万"], "explain": "3040000 万级是 304，读作三百零四万。", "difficulty": 2 },
+    { "id": "math-g4t1-u1-s2", "unit": "u1", "skill": "数的改写", "type": "fill", "input": "number", "stem": "把 560000 改写成用「万」作单位的数，是多少万？", "answer": ["56"], "explain": "560000 = 56 万。", "difficulty": 1 },
+    { "id": "math-g4t1-u2-s1", "unit": "u2", "skill": "面积单位", "type": "fill", "input": "number", "stem": "1 公顷 = ? 平方米", "answer": ["10000"], "explain": "边长 100 米的正方形面积是 1 公顷，即 10000 平方米。", "difficulty": 2 },
+    { "id": "math-g4t1-u2-s2", "unit": "u2", "skill": "面积单位", "type": "single", "stem": "1 平方千米等于多少公顷？", "options": ["100 公顷", "10 公顷", "1000 公顷"], "answer": ["100 公顷"], "explain": "1 平方千米 = 100 公顷。", "difficulty": 2 },
+    { "id": "math-g4t1-u3-s1", "unit": "u3", "skill": "角的分类", "type": "fill", "input": "number", "stem": "一个平角是多少度？", "answer": ["180"], "explain": "平角 = 180°，周角 = 360°，直角 = 90°。", "difficulty": 1 },
+    { "id": "math-g4t1-u3-s2", "unit": "u3", "skill": "直线射线", "type": "single", "stem": "下面哪种线可以向两端无限延长？", "options": ["直线", "射线", "线段"], "answer": ["直线"], "explain": "直线两端都能无限延长；射线只有一端，线段有两个端点。", "difficulty": 2 },
+    { "id": "math-g4t1-u4-s1", "unit": "u4", "skill": "笔算乘法", "type": "fill", "input": "number", "stem": "125 × 24 = ?", "answer": ["3000"], "explain": "125 × 20 = 2500，125 × 4 = 500，合起来 3000。", "difficulty": 3 },
+    { "id": "math-g4t1-u5-s1", "unit": "u5", "skill": "平行四边形", "type": "single", "stem": "平行四边形的两组对边分别：", "options": ["平行且相等", "只平行不相等", "互相垂直"], "answer": ["平行且相等"], "explain": "平行四边形的两组对边分别平行并且相等。", "difficulty": 2 },
+    { "id": "math-g4t1-u5-s2", "unit": "u5", "skill": "梯形", "type": "single", "stem": "只有一组对边平行的四边形叫：", "options": ["梯形", "平行四边形", "长方形"], "answer": ["梯形"], "explain": "只有一组对边平行的四边形是梯形。", "difficulty": 2 },
+    { "id": "math-g4t1-u6-s1", "unit": "u6", "skill": "试商", "type": "fill", "input": "number", "stem": "96 ÷ 32 = ?", "answer": ["3"], "explain": "把 32 看作 30 试商，32 × 3 = 96，所以商 3。", "difficulty": 2 },
+    { "id": "math-g4t1-u6-s2", "unit": "u6", "skill": "有余数除法", "type": "fill", "input": "number", "stem": "250 ÷ 40 的商是几？", "answer": ["6"], "explain": "40 × 6 = 240，250 - 240 = 10，商 6 余 10。", "difficulty": 3 },
+    { "id": "math-g4t1-u7-s1", "unit": "u7", "skill": "条形统计图", "type": "single", "stem": "条形统计图中，一格代表 5 人，某班占 6 格，这个班有多少人？", "options": ["30 人", "11 人", "35 人"], "answer": ["30 人"], "explain": "6 × 5 = 30（人）", "difficulty": 2 },
+    { "id": "math-g4t1-u8-s1", "unit": "u8", "skill": "优化", "type": "fill", "input": "number", "stem": "沏茶：洗水壶 1 分、接水 1 分、烧水 8 分、洗茶杯 2 分、找茶叶 1 分、沏茶 1 分。合理安排最少要几分钟？", "answer": ["11"], "explain": "烧水的 8 分钟里同时洗茶杯、找茶叶，共用 1+1+8+1 = 11 分钟。", "difficulty": 3 }
+  ],
+  "templates": [
+    { "id": "t-u1", "unit": "u1", "skill": "大数比较", "gen": "compare", "count": 6, "params": { "min": 10000, "max": 999999 }, "difficulty": 2 },
+    { "id": "t-u1b", "unit": "u1", "skill": "亿以内数", "gen": "compare", "count": 4, "params": { "min": 1000000, "max": 9999999 }, "difficulty": 2 },
+    { "id": "t-u2", "unit": "u2", "skill": "面积换算", "gen": "unit", "count": 6, "params": { "pairs": [["公顷", "平方米", 10000], ["平方千米", "公顷", 100]] }, "difficulty": 2 },
+    { "id": "t-u3", "unit": "u3", "skill": "角度计算", "gen": "missing", "count": 5, "params": { "max": 180 }, "difficulty": 2 },
+    { "id": "t-u4", "unit": "u4", "skill": "两位数乘法", "gen": "arith", "count": 8, "params": { "op": "×", "factorMin": 11, "factorMax": 40 }, "difficulty": 3 },
+    { "id": "t-u5", "unit": "u5", "skill": "补未知数", "gen": "missing", "count": 5, "params": { "max": 500 }, "difficulty": 2 },
+    { "id": "t-u6", "unit": "u6", "skill": "两位数除法", "gen": "missing", "count": 6, "params": { "max": 900, "op": "-" }, "difficulty": 3 },
+    { "id": "t-u7", "unit": "u7", "skill": "统计计算", "gen": "word", "count": 5, "params": { "variant": "dimsum" }, "difficulty": 2 },
+    { "id": "t-u8", "unit": "u8", "skill": "优化问题", "gen": "word", "count": 4, "params": { "variant": "share" }, "difficulty": 3 }
+  ]
+}

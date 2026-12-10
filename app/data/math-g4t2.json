@@ -1,0 +1,42 @@
+{
+  "id": "math-g4t2",
+  "subject": "math",
+  "grade": 4,
+  "term": 2,
+  "edition": "人教",
+  "units": [
+    { "id": "u1", "title": "第一单元 四则运算", "focus": "运算顺序与括号" },
+    { "id": "u2", "title": "第二单元 观察物体（二）", "focus": "从不同方向看立体图形" },
+    { "id": "u3", "title": "第三单元 运算定律", "focus": "加法、乘法交换律与结合律" },
+    { "id": "u4", "title": "第四单元 小数的意义和性质", "focus": "小数读写与性质" },
+    { "id": "u5", "title": "第五单元 三角形", "focus": "三角形内角和与三边关系" },
+    { "id": "u6", "title": "第六单元 小数的加法和减法", "focus": "小数点对齐" },
+    { "id": "u7", "title": "第七单元 图形的运动（二）", "focus": "轴对称与平移" },
+    { "id": "u8", "title": "第八单元 平均数与条形统计图", "focus": "平均数" }
+  ],
+  "questions": [
+    { "id": "math-g4t2-u1-s1", "unit": "u1", "skill": "运算顺序", "type": "fill", "input": "number", "stem": "计算：12 + 8 × 5 = ?", "answer": ["52"], "explain": "先乘后加：8 × 5 = 40，12 + 40 = 52。", "difficulty": 2 },
+    { "id": "math-g4t2-u1-s2", "unit": "u1", "skill": "带括号", "type": "fill", "input": "number", "stem": "计算：(12 + 8) × 5 = ?", "answer": ["100"], "explain": "先算括号里：12 + 8 = 20，20 × 5 = 100。", "difficulty": 2 },
+    { "id": "math-g4t2-u2-s1", "unit": "u2", "skill": "观察物体", "type": "fill", "input": "number", "stem": "一个正方体从前面看，能看到几个面？", "answer": ["1"], "explain": "从正面只能看到朝向自己的那 1 个面。", "difficulty": 2 },
+    { "id": "math-g4t2-u3-s1", "unit": "u3", "skill": "运算定律", "type": "fill", "input": "number", "stem": "用简便方法：36 + 47 + 64 = ?", "answer": ["147"], "explain": "36 + 64 = 100，再加 47 得 147。", "difficulty": 2 },
+    { "id": "math-g4t2-u3-s2", "unit": "u3", "skill": "乘法结合律", "type": "fill", "input": "number", "stem": "25 × 4 × 8 = ?", "answer": ["800"], "explain": "25 × 4 = 100，100 × 8 = 800。", "difficulty": 2 },
+    { "id": "math-g4t2-u4-s1", "unit": "u4", "skill": "小数读写", "type": "single", "stem": "0.35 读作：", "options": ["零点三五", "三五", "零点三十五"], "answer": ["零点三五"], "explain": "小数部分依次读出每个数字：零点三五。", "difficulty": 1 },
+    { "id": "math-g4t2-u4-s2", "unit": "u4", "skill": "小数性质", "type": "single", "stem": "下面哪个数和 2.5 相等？", "options": ["2.50", "2.05", "25.0"], "answer": ["2.50"], "explain": "小数末尾添上 0，大小不变。", "difficulty": 2 },
+    { "id": "math-g4t2-u5-s1", "unit": "u5", "skill": "内角和", "type": "fill", "input": "number", "stem": "三角形的内角和是多少度？", "answer": ["180"], "explain": "任意三角形的内角和都是 180°。", "difficulty": 1 },
+    { "id": "math-g4t2-u5-s2", "unit": "u5", "skill": "三边关系", "type": "single", "stem": "下面哪组长度能围成三角形？", "options": ["3cm、4cm、5cm", "1cm、2cm、4cm", "2cm、2cm、6cm"], "answer": ["3cm、4cm、5cm"], "explain": "任意两边之和大于第三边，3+4>5 成立。", "difficulty": 2 },
+    { "id": "math-g4t2-u6-s1", "unit": "u6", "skill": "小数加法", "type": "fill", "input": "number", "stem": "3.6 + 2.45 = ?", "answer": ["6.05"], "explain": "小数点对齐：3.60 + 2.45 = 6.05。", "difficulty": 2 },
+    { "id": "math-g4t2-u7-s1", "unit": "u7", "skill": "轴对称", "type": "single", "stem": "下面哪个图形不是轴对称图形？", "options": ["平行四边形", "正方形", "等腰三角形"], "answer": ["平行四边形"], "explain": "一般的平行四边形对折后两边不能完全重合。", "difficulty": 2 },
+    { "id": "math-g4t2-u8-s1", "unit": "u8", "skill": "平均数", "type": "fill", "input": "number", "stem": "小明三次跳绳分别 120、130、140 个，平均每次多少个？", "answer": ["130"], "explain": "(120 + 130 + 140) ÷ 3 = 130（个）", "difficulty": 2 }
+  ],
+  "templates": [
+    { "id": "t-u1", "unit": "u1", "skill": "四则运算", "gen": "arith", "count": 8, "params": { "op": "+", "min": 10, "max": 200 }, "difficulty": 2 },
+    { "id": "t-u1b", "unit": "u1", "skill": "四则运算", "gen": "arith", "count": 6, "params": { "op": "-", "min": 50, "max": 300 }, "difficulty": 2 },
+    { "id": "t-u2", "unit": "u2", "skill": "观察物体", "gen": "missing", "count": 5, "params": { "max": 100 }, "difficulty": 2 },
+    { "id": "t-u3", "unit": "u3", "skill": "运算定律", "gen": "arith", "count": 8, "params": { "op": "×", "factorMin": 2, "factorMax": 25 }, "difficulty": 2 },
+    { "id": "t-u4", "unit": "u4", "skill": "小数意义", "gen": "unit", "count": 6, "params": { "pairs": [["元", "角", 10], ["米", "厘米", 100]] }, "difficulty": 2 },
+    { "id": "t-u5", "unit": "u5", "skill": "内角计算", "gen": "missing", "count": 5, "params": { "max": 180 }, "difficulty": 3 },
+    { "id": "t-u6", "unit": "u6", "skill": "小数加减", "gen": "unit", "count": 5, "params": { "pairs": [["元", "角", 10]] }, "difficulty": 2 },
+    { "id": "t-u7", "unit": "u7", "skill": "图形运动", "gen": "compare", "count": 4, "params": { "min": 1, "max": 100 }, "difficulty": 2 },
+    { "id": "t-u8", "unit": "u8", "skill": "平均数应用", "gen": "word", "count": 6, "params": { "variant": "share" }, "difficulty": 2 }
+  ]
+}

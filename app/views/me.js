@@ -38,6 +38,15 @@ export async function render() {
     </section>
 
     <section class="card">
+      <div class="setting-row"><span class="bold grow">当前年级</span><span class="small muted">首页默认从这一册开始</span></div>
+      <div class="setting-row">
+        <div class="seg-inline">
+          ${[1, 2, 3, 4, 5, 6].map((n) => `<button data-grade="${n}" aria-pressed="${settings.gradeLevel === n}">${n} 年级</button>`).join('')}
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
       <div class="setting-row"><span class="bold grow">每日目标</span><span class="small muted">做完才算达标</span></div>
       <div class="setting-row">
         <div class="seg-inline">
@@ -116,6 +125,11 @@ export async function render() {
 
   root.querySelectorAll('[data-goal]').forEach((btn) => btn.addEventListener('click', () => {
     setSetting({ dailyGoal: Number(btn.dataset.goal) });
+    refresh(root);
+  }));
+  root.querySelectorAll('[data-grade]').forEach((btn) => btn.addEventListener('click', () => {
+    setSetting({ gradeLevel: Number(btn.dataset.grade) });
+    toast(`已切换到${btn.textContent.trim()}`);
     refresh(root);
   }));
   root.querySelectorAll('[data-toggle]').forEach((btn) => btn.addEventListener('click', () => {

@@ -1,0 +1,38 @@
+{
+  "id": "english-gz-g6t2",
+  "subject": "english",
+  "grade": 6,
+  "term": 2,
+  "edition": "gz",
+  "editionName": "广州版（教科版）",
+  "note": "广州版按话题组织模块，具体单元顺序以学校教材为准；词汇与句型与教材话题一致。",
+  "units": [
+    { "id": "u1", "title": "Module 1 Stories", "focus": "寓言故事与道理" },
+    { "id": "u2", "title": "Module 2 Animals", "focus": "动物与保护" },
+    { "id": "u3", "title": "Module 3 Famous People", "focus": "名人与贡献" },
+    { "id": "u4", "title": "Module 4 Good Manners", "focus": "礼仪与公共行为" },
+    { "id": "u5", "title": "Module 5 Travel Abroad", "focus": "出国旅行与计划" },
+    { "id": "u6", "title": "Module 6 Travel and Directions", "focus": "旅行与问路" }
+  ],
+  "questions": [
+    { "id": "en-gz-6b-u1-01", "unit": "u1", "skill": "寓言故事", "type": "single", "stem": "Slow and steady ___ the race.", "options": ["wins", "win", "won"], "answer": ["wins"], "explain": "Slow and steady wins the race. 稳扎稳打才能赢得比赛。", "difficulty": 3 },
+    { "id": "en-gz-6b-u1-02", "unit": "u1", "skill": "听力", "type": "listen", "audio": "The hare was fast, but the tortoise won the race at last.", "stem": "听一听，最后谁赢了比赛？", "options": ["The tortoise.", "The hare.", "Both of them."], "answer": ["The tortoise."], "explain": "录音说 tortoise won the race（乌龟赢了）。", "difficulty": 3 },
+    { "id": "en-gz-6b-u1-03", "unit": "u1", "skill": "故事叙述", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["The", "tortoise", "kept", "walking", "and", "won", "the", "race", "."], "answer": ["The", "tortoise", "kept", "walking", "and", "won", "the", "race", "."], "explain": "The tortoise kept walking and won the race. 乌龟一直走，最终赢了比赛。", "difficulty": 3 },
+    { "id": "en-gz-6b-u2-01", "unit": "u2", "skill": "情态动词", "type": "single", "stem": "We ___ protect wild animals.", "options": ["should", "shouldn't", "don't"], "answer": ["should"], "explain": "should 表示应该，我们应该保护野生动物。", "difficulty": 2 },
+    { "id": "en-gz-6b-u2-02", "unit": "u2", "skill": "听力", "type": "listen", "audio": "Pandas are in danger because people cut down too many trees.", "stem": "听一听，熊猫为什么处于危险中？", "options": ["People cut down too many trees.", "People plant too many trees.", "Pandas have no water."], "answer": ["People cut down too many trees."], "explain": "录音说人们砍伐太多树木，熊猫因此处于危险中。", "difficulty": 3 },
+    { "id": "en-gz-6b-u2-03", "unit": "u2", "skill": "动物保护", "type": "match", "stem": "把短语和中文配起来", "pairs": [["wild animal", "野生动物"], ["in danger", "处于危险中"], ["protect", "保护"]], "answer": ["wild animal→野生动物", "in danger→处于危险中", "protect→保护"], "explain": "wild animal 野生动物，in danger 处于危险中，protect 保护。", "difficulty": 2 },
+    { "id": "en-gz-6b-u3-01", "unit": "u3", "skill": "名人", "type": "single", "stem": "Dr Sun Yatsen was born ___ Guangdong.", "options": ["in", "on", "at"], "answer": ["in"], "explain": "在某个地方出生用 born in，广东是大地点。", "difficulty": 2 },
+    { "id": "en-gz-6b-u3-02", "unit": "u3", "skill": "听力", "type": "listen", "audio": "Deng Jiaxian worked hard for China's science.", "stem": "听一听，邓稼先为哪个领域做出了贡献？", "options": ["science", "art", "music"], "answer": ["science"], "explain": "录音说 Deng Jiaxian worked hard for China's science（科学）。", "difficulty": 2 },
+    { "id": "en-gz-6b-u3-03", "unit": "u3", "skill": "名人贡献", "type": "fill", "input": "letters", "stem": "Dr Sun Yatsen tried to make China ___（强大）.", "answer": ["strong"], "explain": "strong 强大的，make China strong 意为使中国强大。", "difficulty": 2 },
+    { "id": "en-gz-6b-u4-01", "unit": "u4", "skill": "礼仪", "type": "single", "stem": "When you see an old man on the bus, you should ___.", "options": ["give your seat to him", "laugh at him", "push in"], "answer": ["give your seat to him"], "explain": "在公交车上应该给老人让座。", "difficulty": 2 },
+    { "id": "en-gz-6b-u4-02", "unit": "u4", "skill": "听力", "type": "listen", "audio": "It is impolite to talk loudly in the library.", "stem": "听一听，在图书馆大声说话怎么样？", "options": ["It is impolite.", "It is polite.", "It is helpful."], "answer": ["It is impolite."], "explain": "录音说在图书馆大声说话是不礼貌的（impolite）。", "difficulty": 2 },
+    { "id": "en-gz-6b-u4-03", "unit": "u4", "skill": "礼仪句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["We", "should", "wait", "in", "line", "at", "the", "bus stop", "."], "answer": ["We", "should", "wait", "in", "line", "at", "the", "bus stop", "."], "explain": "We should wait in line at the bus stop. 我们应该在公交站排队。", "difficulty": 2 },
+    { "id": "en-gz-6b-u5-01", "unit": "u5", "skill": "将来时", "type": "single", "stem": "—Where will you go this summer? —___", "options": ["I will go to Australia.", "I went to Australia.", "I go to Australia every year."], "answer": ["I will go to Australia."], "explain": "Where will you go? 问将来的计划，回答用 will。", "difficulty": 2 },
+    { "id": "en-gz-6b-u5-02", "unit": "u5", "skill": "听力", "type": "listen", "audio": "I will visit Big Ben and take photos in London.", "stem": "听一听，说话人要去哪里？", "options": ["London", "Sydney", "New York"], "answer": ["London"], "explain": "Big Ben 在伦敦，录音说 in London。", "difficulty": 2 },
+    { "id": "en-gz-6b-u5-03", "unit": "u5", "skill": "旅行词汇", "type": "fill", "input": "letters", "stem": "You need a ___（护照）when you travel abroad.", "answer": ["passport"], "explain": "passport 护照，出国旅行需要护照。", "difficulty": 2 },
+    { "id": "en-gz-6b-u6-01", "unit": "u6", "skill": "问路", "type": "single", "stem": "—Excuse me, how can I get to the train station? —___", "options": ["Go straight and turn right.", "I'm from Guangzhou.", "It's a big city."], "answer": ["Go straight and turn right."], "explain": "回答问路时可以说明路线：先直走，再右转。", "difficulty": 2 },
+    { "id": "en-gz-6b-u6-02", "unit": "u6", "skill": "听力", "type": "listen", "audio": "Go along this street and you will see the museum on your right.", "stem": "听一听，博物馆在哪里？", "options": ["On your right.", "On your left.", "Behind the bank."], "answer": ["On your right."], "explain": "录音说博物馆在你的右边（on your right）。", "difficulty": 3 },
+    { "id": "en-gz-6b-u6-03", "unit": "u6", "skill": "问路短语", "type": "match", "stem": "把指路短语和中文配起来", "pairs": [["turn right", "右转"], ["go along", "沿着……走"], ["next to", "在……旁边"]], "answer": ["turn right→右转", "go along→沿着……走", "next to→在……旁边"], "explain": "turn right 右转，go along 沿着……走，next to 在……旁边。", "difficulty": 2 }
+  ],
+  "templates": []
+}

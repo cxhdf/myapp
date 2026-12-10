@@ -1,0 +1,37 @@
+{
+  "id": "english-pep-g5t2",
+  "subject": "english",
+  "grade": 5,
+  "term": 2,
+  "edition": "pep",
+  "editionName": "人教版 PEP",
+  "units": [
+    { "id": "u1", "title": "Unit 1 My day", "focus": "日常作息与时间" },
+    { "id": "u2", "title": "Unit 2 My favourite season", "focus": "季节与活动" },
+    { "id": "u3", "title": "Unit 3 My school calendar", "focus": "月份与节日" },
+    { "id": "u4", "title": "Unit 4 When is the art show?", "focus": "日期与序数词" },
+    { "id": "u5", "title": "Unit 5 Whose dog is it?", "focus": "物主代词与动物" },
+    { "id": "u6", "title": "Unit 6 Work quietly!", "focus": "祈使句与行为规范" }
+  ],
+  "questions": [
+    { "id": "en-pep-5b-u1-01", "unit": "u1", "skill": "日常活动", "type": "single", "stem": "「吃早饭」的英文是：", "options": ["eat breakfast", "eat dinner", "eat lunch"], "answer": ["eat breakfast"], "explain": "eat breakfast 吃早饭，eat lunch 吃午饭，eat dinner 吃晚饭。", "difficulty": 1 },
+    { "id": "en-pep-5b-u1-02", "unit": "u1", "skill": "听力", "type": "listen", "audio": "I usually get up at six thirty.", "stem": "听一听，选出你听到的时间", "options": ["6:30", "7:30", "6:13"], "answer": ["6:30"], "explain": "录音说 six thirty，也就是 6:30。", "difficulty": 2 },
+    { "id": "en-pep-5b-u1-03", "unit": "u1", "skill": "日常活动", "type": "fill", "input": "letters", "stem": "补全句子：I often do morning ___ at seven.（做早操）", "answer": ["exercises"], "explain": "do morning exercises 做早操，这里的 exercise 要用复数形式。", "difficulty": 2 },
+    { "id": "en-pep-5b-u2-01", "unit": "u2", "skill": "季节", "type": "single", "stem": "「秋天」的英文是：", "options": ["autumn", "summer", "winter"], "answer": ["autumn"], "explain": "autumn 秋天，summer 夏天，winter 冬天。", "difficulty": 1 },
+    { "id": "en-pep-5b-u2-02", "unit": "u2", "skill": "听力", "type": "listen", "audio": "I like summer best because I can swim.", "stem": "听一听，选出你听到的季节", "options": ["summer", "spring", "autumn"], "answer": ["summer"], "explain": "录音说 summer（夏天）。", "difficulty": 2 },
+    { "id": "en-pep-5b-u2-03", "unit": "u2", "skill": "句型", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["Which", "season", "do", "you", "like", "best", "?"], "answer": ["Which", "season", "do", "you", "like", "best", "?"], "explain": "Which season do you like best? 你最喜欢哪个季节？", "difficulty": 2 },
+    { "id": "en-pep-5b-u3-01", "unit": "u3", "skill": "月份", "type": "single", "stem": "「一月」的英文是：", "options": ["January", "June", "July"], "answer": ["January"], "explain": "January 一月，June 六月，July 七月。", "difficulty": 1 },
+    { "id": "en-pep-5b-u3-02", "unit": "u3", "skill": "听力", "type": "listen", "audio": "The sports meet is in April.", "stem": "听一听，选出你听到的月份", "options": ["April", "August", "October"], "answer": ["April"], "explain": "录音说 April（四月）。", "difficulty": 2 },
+    { "id": "en-pep-5b-u3-03", "unit": "u3", "skill": "日期", "type": "fill", "input": "text", "stem": "补全句子：Tree Planting Day is on March ___.（12 日）", "answer": ["12th"], "explain": "12 日的序数词是 12th，读作 twelfth。", "difficulty": 2 },
+    { "id": "en-pep-5b-u4-01", "unit": "u4", "skill": "序数词", "type": "single", "stem": "「第十二」的英文是：", "options": ["twelfth", "twentieth", "second"], "answer": ["twelfth"], "explain": "twelfth 第十二，twentieth 第二十，second 第二。", "difficulty": 2 },
+    { "id": "en-pep-5b-u4-02", "unit": "u4", "skill": "听力", "type": "listen", "audio": "The art show is on September 10th.", "stem": "听一听，选出你听到的日期", "options": ["September 10th", "September 20th", "October 10th"], "answer": ["September 10th"], "explain": "录音说 September 10th（9 月 10 日）。", "difficulty": 2 },
+    { "id": "en-pep-5b-u4-03", "unit": "u4", "skill": "序数词", "type": "match", "stem": "把序数词和中文配起来", "pairs": [["first", "第一"], ["third", "第三"], ["fifth", "第五"]], "answer": ["first→第一", "third→第三", "fifth→第五"], "explain": "first 第一，third 第三，fifth 第五。", "difficulty": 1 },
+    { "id": "en-pep-5b-u5-01", "unit": "u5", "skill": "物主代词", "type": "single", "stem": "The book is ___.（这本书是我的）", "options": ["mine", "my", "me"], "answer": ["mine"], "explain": "mine 是名词性物主代词，可以单独放在 is 后面作表语。", "difficulty": 2 },
+    { "id": "en-pep-5b-u5-02", "unit": "u5", "skill": "听力", "type": "listen", "audio": "Whose dog is it? It's hers.", "stem": "听一听，选出你听到的物主代词", "options": ["hers", "his", "ours"], "answer": ["hers"], "explain": "录音说 hers（她的）。", "difficulty": 2 },
+    { "id": "en-pep-5b-u5-03", "unit": "u5", "skill": "物主代词", "type": "fill", "input": "letters", "stem": "补全句子：The yellow picture is ___.（他的）", "answer": ["his"], "explain": "his 既是形容词性物主代词，也能单独作名词性物主代词。", "difficulty": 2 },
+    { "id": "en-pep-5b-u6-01", "unit": "u6", "skill": "祈使句", "type": "single", "stem": "在图书馆里，你想提醒同学小声说话，应说：", "options": ["Talk quietly, please.", "Talk loudly, please.", "Talk quickly, please."], "answer": ["Talk quietly, please."], "explain": "quietly 安静地，loudly 大声地，quickly 快速地。", "difficulty": 2 },
+    { "id": "en-pep-5b-u6-02", "unit": "u6", "skill": "听力", "type": "listen", "audio": "Talk quietly in the library.", "stem": "听一听，选出你听到的副词", "options": ["quietly", "loudly", "quickly"], "answer": ["quietly"], "explain": "录音说 quietly（安静地）。", "difficulty": 2 },
+    { "id": "en-pep-5b-u6-03", "unit": "u6", "skill": "祈使句", "type": "order", "stem": "把单词排成一句通顺的话", "tokens": ["Keep", "your", "desk", "clean", "."], "answer": ["Keep", "your", "desk", "clean", "."], "explain": "Keep your desk clean. 保持你的桌面干净。", "difficulty": 1 }
+  ],
+  "templates": []
+}

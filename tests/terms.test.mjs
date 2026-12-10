@@ -15,6 +15,22 @@ test('新用户默认从三年级上册开始', () => {
   assert.equal(currentTermFor(index, 'english', { edition: 'pep' }).id, 'english-pep-g3t1');
 });
 
+test('设置里的年级决定默认册次', () => {
+  assert.equal(currentTermFor(index, 'chinese', { gradeLevel: 1 }).id, 'chinese-g1t1');
+  assert.equal(currentTermFor(index, 'math', { gradeLevel: 5 }).id, 'math-g5t1');
+  assert.equal(currentTermFor(index, 'chinese', { gradeLevel: 6 }).id, 'chinese-g6t1');
+});
+
+test('年级超出现有题库时退回最高年级上册', () => {
+  const small = {
+    terms: [
+      { id: 'math-g1t1', subject: 'math', grade: 1, term: 1 },
+      { id: 'math-g2t1', subject: 'math', grade: 2, term: 1 },
+    ],
+  };
+  assert.equal(currentTermFor(small, 'math', { gradeLevel: 6 }).id, 'math-g2t1');
+});
+
 test('英语跟随当前教材版本', () => {
   const gz = currentTermFor(index, 'english', { edition: 'gz' });
   assert.equal(gz.id, 'english-gz-g3t1');

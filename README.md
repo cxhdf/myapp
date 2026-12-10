@@ -4,7 +4,7 @@
 
 **线上地址（手机/平板直接打开）**：<https://cxhdf.github.io/myapp/>
 
-> 内容按人教版（语文、数学）三年级上册为主，覆盖一到三年级上下册；英语同时收录人教版 PEP 与广州版两套，设置里可切换。题目为自编，数学口算类由模板生成。
+> 内容按人教版（语文、数学）编排，覆盖**一至六年级上下册**；英语同时收录人教版 PEP 与广州版两套（三至六年级），设置里可切换。题目为自编，数学口算类由模板生成。
 
 ## 这个项目解决什么问题
 
@@ -27,7 +27,7 @@
 | 我的 | 多档案、每日目标、音效/朗读/动画开关、主题、字号、英语教材切换、**手动保存**、导出备份、导入恢复、清空 |
 | 数据 | localStorage 单键存储，导出为 JSON 备份，导入二次确认，容量不足自动降级并提示 |
 
-题目规模：共 **710 题**（语文 158、数学 480、英语 72），每个单元不少于 3 题；数学生成题由固定种子生成，同一道题的 id 永远对应同一道题，进度不会错位。
+题目规模：共 **1477 题**（语文 350、数学 839、英语 288），覆盖语文数学一至六年级、英语三至六年级两套教材；每个单元不少于 3 题；数学生成题由固定种子生成，同一道题的 id 永远对应同一道题，进度不会错位。
 
 ## 安装方法
 
@@ -122,7 +122,7 @@ index.html  manifest.webmanifest  sw.js
 app/       main.js router.js store.js ui.js
            core/   bank grade srs stars stats chart mathgen text sound session
            views/  home subject quiz result review stats me parts
-           data/   index.json + 16 个题库文件
+           data/   index.json + 40 个题库文件
            styles/ tokens base views
 tests/     94 个测试（含 jsdom 页面渲染测试）
 tools/     serve.mjs  check-bank.mjs  check-static.mjs  make-icons.py

@@ -13,6 +13,22 @@ export function normalizeAnswer(input) {
     .toLowerCase();
 }
 
+/** 忽略声调/重音符号（只用于填空作答，选择题仍区分声调） */
+export function normalizeLooseAnswer(input) {
+  return normalizeAnswer(
+    toHalfWidth(input)
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, ''),
+  );
+}
+
+export function isSameAnswerLoose(given, expected) {
+  const list = Array.isArray(expected) ? expected : [expected];
+  const target = normalizeLooseAnswer(given);
+  if (!target) return false;
+  return list.some((item) => normalizeLooseAnswer(item) === target);
+}
+
 export function normalizeLoose(input) {
   return toHalfWidth(input).normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
 }

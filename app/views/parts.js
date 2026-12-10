@@ -15,11 +15,14 @@ export function subjectMeta(key) {
 
 const CN_DIGITS = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
 
+export function cnNumber(value) {
+  const n = Number(value);
+  return n >= 1 && n <= 9 ? CN_DIGITS[n] : String(value ?? '');
+}
+
 export function termLabel(term) {
   if (!term) return '';
-  const grade = Number(term.grade);
-  const gradeText = grade >= 1 && grade <= 9 ? CN_DIGITS[grade] : String(term.grade ?? '');
-  return `${gradeText}年级${term.term === 1 ? '上' : '下'}册`;
+  return `${cnNumber(term.grade)}年级${term.term === 1 ? '上' : '下'}册`;
 }
 
 export function pageHead(title, { back = null, right = '' } = {}) {
@@ -31,8 +34,10 @@ export function pageHead(title, { back = null, right = '' } = {}) {
 }
 
 /** 当前应该展示的册次：优先上次练习，其次练得最多的，最后最高年级 */
-/** 当前应该展示的册次：上次练习 > 练得最多的 > 最高年级上册 > 最后一个 */
-export function currentTermFor(index, subject, { edition = null, history = [], lastSession = null } = {}) {
+/** 当前应该展示的册次：上次练习 > 练得最多的 > 设置里的年级上册 > 最高年级上册 */
+export function currentTermFor(index, subject, {
+  edition = null, history = [], lastSession = null, gradeLevel = 3,
+} = {}) {
   const list = termsFor(index, subject, { edition });
   if (!list.length) return null;
   if (lastSession && lastSession.subject === subject) {
@@ -46,6 +51,8 @@ export function currentTermFor(index, subject, { edition = null, history = [], l
     if (count > bestCount) { best = term; bestCount = count; }
   }
   if (best) return best;
+  const preferred = list.find((item) => item.grade === Number(gradeLevel) && item.term === 1);
+  if (preferred) return preferred;
   const topGrade = Math.max(...list.map((item) => item.grade));
   return list.find((item) => item.grade === topGrade && item.term === 1) || list[list.length - 1];
 }

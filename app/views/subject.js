@@ -5,7 +5,7 @@ import { loadIndex, loadBank, termsFor, unitQuestions } from '../core/bank.js';
 import { starsPercent } from '../core/stars.js';
 import { termProgress, EXAM_SIZE } from '../core/exam.js';
 import { icon, starsText, esc, toast, ring } from '../ui.js';
-import { SUBJECTS, termLabel, pageHead, errorCard, bindNav } from './parts.js';
+import { SUBJECTS, termLabel, cnNumber, pageHead, errorCard, bindNav } from './parts.js';
 
 export async function render(ctx) {
   const subject = ctx.params.subject;
@@ -49,14 +49,21 @@ export async function render(ctx) {
   });
 
   const isEnglish = subject === 'english';
+  const grades = [...new Set(list.map((item) => item.grade))].sort((a, b) => a - b);
+  const findTerm = (grade, termNo) => list.find((item) => item.grade === grade && item.term === termNo);
   const root = document.createElement('div');
   root.className = 'stack fade-in';
   root.innerHTML = `
     ${pageHead(`${meta.name} · ${termLabel(term)}`, { back: '/home' })}
 
     <div class="term-switch">
-      ${list.map((item) => `<button class="term-switch__btn" data-term="${item.id}"
-        aria-pressed="${item.id === term.id}">${termLabel(item)}</button>`).join('')}
+      ${grades.map((grade) => `<button class="term-switch__btn" data-grade="${grade}"
+        aria-pressed="${grade === term.grade}">${cnNumber(grade)}年级</button>`).join('')}
+    </div>
+
+    <div class="seg" style="max-width:240px">
+      ${[1, 2].map((termNo) => `<button class="seg__btn" data-term="${termNo}"
+        aria-pressed="${term.term === termNo}">${termNo === 1 ? '上册' : '下册'}</button>`).join('')}
     </div>
 
     ${isEnglish ? `<div class="row row--between card card--pad" style="padding:10px 12px">
@@ -113,10 +120,21 @@ export async function render(ctx) {
   `;
 
   bindNav(root);
+
+  function go(grade, termNo) {
+    const target = findTerm(grade, termNo);
+    if (!target) {
+      toast('这一册还没有题库');
+      return;
+    }
+    if (target.id !== term.id) location.hash = `#/subject/${subject}/${target.id}`;
+  }
+
+  root.querySelectorAll('[data-grade]').forEach((btn) => {
+    btn.addEventListener('click', () => go(Number(btn.dataset.grade), term.term));
+  });
   root.querySelectorAll('[data-term]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      location.hash = `#/subject/${subject}/${btn.dataset.term}`;
-    });
+    btn.addEventListener('click', () => go(term.grade, Number(btn.dataset.term)));
   });
   root.querySelectorAll('[data-edition]').forEach((btn) => {
     btn.addEventListener('click', () => {
